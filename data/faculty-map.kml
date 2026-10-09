@@ -1,0 +1,4565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>הפקולטה לחקלאות, מזון וסביבה</name>
+    <description/>
+    <Style id="icon-503-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-503-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-503-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-503-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-503-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-503-DB4436-labelson">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>בניינים</name>
+      <Placemark>
+        <name>דבורים</name>
+        <description><![CDATA[lat: 31.9074197<br>lng: 34.804336<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9074197</value>
+          </Data>
+          <Data name="lng">
+            <value>34.804336</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804336,31.9074197,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מרכז וייץ</name>
+        <description><![CDATA[lat:  31.906985<br>lng:  34.804886<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906985</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804886</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804886,31.906985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>לימודי חוץ</name>
+        <description><![CDATA[lat:  31.906894<br>lng:  34.805122<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906894</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.805122</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805122,31.906894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>יק״א</name>
+        <description><![CDATA[lat:  31.906812<br>lng:  34.805491<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906812</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.805491</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805491,31.906812,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 11</name>
+        <description><![CDATA[lat: 31.9067984<br>lng: 34.8034739<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9067984</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8034739</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8034739,31.9067984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 10</name>
+        <description><![CDATA[lat: 31.906687<br>lng: 34.8036249<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906687</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8036249</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8036249,31.906687,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 5</name>
+        <description><![CDATA[lat:  31.906666<br>lng:  34.804304<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906666</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804304</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804304,31.906666,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בתי מלאכה</name>
+        <description><![CDATA[lat:  31.906623<br>lng:  34.802780<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906623</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.802780</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80278,31.906623,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 9</name>
+        <description><![CDATA[lat: 31.9065589<br>lng: 34.8036862<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065589</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8036862</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8036862,31.9065589,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 4</name>
+        <description><![CDATA[lat:  31.906557<br>lng:  34.804427<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906557</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804427</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804427,31.906557,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 8</name>
+        <description><![CDATA[lat: 31.9064494<br>lng: 34.8037935<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9064494</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8037935</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8037935,31.9064494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 7</name>
+        <description><![CDATA[lat:  31.906418<br>lng:  34.804019<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906418</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804019</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804019,31.906418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 3</name>
+        <description><![CDATA[lat:  31.906397<br>lng:  34.804459<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906397</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804459</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804459,31.906397,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 6</name>
+        <description><![CDATA[lat:  31.906329<br>lng:  34.804143<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906329</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804143</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804143,31.906329,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ביוטכנולוגיה</name>
+        <description><![CDATA[lat:  31.906325<br>lng:  34.804875<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906325</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804875</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804875,31.906325,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 2</name>
+        <description><![CDATA[lat:  31.906270<br>lng:  34.804556<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906270</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804556</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804556,31.90627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אהרונסון</name>
+        <description><![CDATA[lat:  31.906254<br>lng:  34.805111<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906254</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.805111</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805111,31.906254,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צריף 1</name>
+        <description><![CDATA[lat:  31.906143<br>lng:  34.804628<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906143</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804628</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804628,31.906143,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>קנדי לי סמית</name>
+        <description><![CDATA[lat:  31.906042<br>lng:  34.803379<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906042</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.803379</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803379,31.906042,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>‎מעבדות הוראה</name>
+        <description><![CDATA[lat: 31.9059194<br>lng: 34.8028656<br>city: רחובות‎<br>category: בניין‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9059194</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8028656</value>
+          </Data>
+          <Data name="city">
+            <value>רחובות‎</value>
+          </Data>
+          <Data name="category">
+            <value>בניין‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8028656,31.9059194,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>פיטוטרון</name>
+        <description><![CDATA[lat: 31.9057416<br>lng: 34.8015838<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9057416</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8015838</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8015838,31.9057416,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אודיטוריום</name>
+        <description><![CDATA[lat:  31.905715<br>lng:  34.805382<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905715</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.805382</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805382,31.905715,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>פריבורג</name>
+        <description><![CDATA[lat:  31.905655<br>lng:  34.802946<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905655</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.802946</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802946,31.905655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[קנדי לי ג']]></name>
+        <description><![CDATA[lat: 31.905592<br>lng: 34.8023998<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905592</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8023998</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8023998,31.905592,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>קנדי לי א׳</name>
+        <description><![CDATA[lat: 31.9055372<br>lng: 34.8040418<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055372</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8040418</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8040418,31.9055372,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>וולקני</name>
+        <description><![CDATA[lat: 31.9054418<br>lng: 34.8057414<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054418</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8057414</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8057414,31.9054418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>הדסה</name>
+        <description><![CDATA[lat: 31.9053776<br>lng: 34.8020884<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053776</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8020884</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8020884,31.9053776,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אריוביץ ב</name>
+        <description><![CDATA[lat:  31.905412<br>lng:  34.805113<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905412</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.805113</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805113,31.905412,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מכון וולקני</name>
+        <description><![CDATA[lat: 31.9054001<br>lng: 34.8045496<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054001</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8045496</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8045496,31.9054001,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>פרנקלין אלפר</name>
+        <description><![CDATA[lat: 31.905173<br>lng: 34.8025071<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905173</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8025071</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8025071,31.905173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בניין A</name>
+        <description><![CDATA[lat: 31.9050584<br>lng: 34.8022221<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9050584</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8022221</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8022221,31.9050584,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>לובל</name>
+        <description><![CDATA[lat:  31.905050<br>lng:  34.804823<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905050</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804823</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804823,31.90505,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בעלי חיים</name>
+        <description><![CDATA[lat: 31.905<br>lng: 34.8036704<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8036704</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8036704,31.905,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מוסקונה</name>
+        <description><![CDATA[lat: 31.9048918<br>lng: 34.8031929<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9048918</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8031929</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8031929,31.9048918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>איזנברג</name>
+        <description><![CDATA[lat:  31.904758<br>lng:  34.804949<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.904758</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804949</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804949,31.904758,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>וירולוגיה</name>
+        <description><![CDATA[lat: 31.904722<br>lng: 34.8055808<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904722</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8055808</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8055808,31.904722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חממות מחקר והוראה</name>
+        <description><![CDATA[lat: 31.9045829<br>lng: 34.8009182<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9045829</value>
+          </Data>
+          <Data name="lng">
+            <value>34.8009182</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8009182,31.9045829,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>וטרינריה</name>
+        <description><![CDATA[lat:  31.904649<br>lng:  34.803877<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.904649</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.803877</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803877,31.904649,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>לאוטרמן</name>
+        <description><![CDATA[lat:  31.904640<br>lng:  34.804490<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.904640</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.804490</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80449,31.90464,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעונות הסטודנטים</name>
+        <description><![CDATA[lat:  31.903984<br>lng:  34.802823<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.903984</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.802823</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802823,31.903984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מרכז הנופש</name>
+        <description><![CDATA[lat:  31.903371<br>lng:  34.800666<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.903371</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.800666</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.800666,31.903371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בית רייספלד</name>
+        <description><![CDATA[lat:  31.902836<br>lng:  34.801970<br>city:  רחובות<br>category:  בניין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.902836</value>
+          </Data>
+          <Data name="lng">
+            <value> 34.801970</value>
+          </Data>
+          <Data name="city">
+            <value> רחובות</value>
+          </Data>
+          <Data name="category">
+            <value> בניין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80197,31.902836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>תשתיות הפקולטה</name>
+      <Placemark>
+        <name>חוות נסיונות חקלאית</name>
+        <description><![CDATA[lat: 31.90672<br>long: 34.79928]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.90672</value>
+          </Data>
+          <Data name="long">
+            <value>34.79928</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.79928,31.90672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>דבורים</name>
+        <description><![CDATA[lat: 31.907299<br>long: 34.804467]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.907299</value>
+          </Data>
+          <Data name="long">
+            <value>34.804467</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804467,31.907299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>גינון</name>
+        <description><![CDATA[lat: 31.9068778<br>long: 34.8035656]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068778</value>
+          </Data>
+          <Data name="long">
+            <value>34.8035656</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8035656,31.9068778,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אגודת הסטודנטים</name>
+        <description><![CDATA[lat: 31.906156<br>long: 34.8032581]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906156</value>
+          </Data>
+          <Data name="long">
+            <value>34.8032581</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8032581,31.906156,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>שער</name>
+        <description><![CDATA[lat: 31.9060465<br>long: 34.8056077]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9060465</value>
+          </Data>
+          <Data name="long">
+            <value>34.8056077</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8056077,31.9060465,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ספריה</name>
+        <description><![CDATA[lat: 31.9059762<br>long: 34.8034989]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9059762</value>
+          </Data>
+          <Data name="long">
+            <value>34.8034989</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8034989,31.9059762,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>פיטוטרון</name>
+        <description><![CDATA[lat: 31.9057689<br>long: 34.8016321]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9057689</value>
+          </Data>
+          <Data name="long">
+            <value>34.8016321</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8016321,31.9057689,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צב״מ</name>
+        <description><![CDATA[lat: 31.9055825<br>long: 34.8059054]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055825</value>
+          </Data>
+          <Data name="long">
+            <value>34.8059054</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8059054,31.9055825,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מחשב</name>
+        <description><![CDATA[lat: 31.905430<br>long: 34.805680]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905430</value>
+          </Data>
+          <Data name="long">
+            <value>34.805680</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80568,31.90543,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צב״מ</name>
+        <description><![CDATA[lat: 31.905393<br>long: 34.805226]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905393</value>
+          </Data>
+          <Data name="long">
+            <value>34.805226</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805226,31.905393,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אור קולי</name>
+        <description><![CDATA[lat: 31.9050315<br>long: 34.8023213]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9050315</value>
+          </Data>
+          <Data name="long">
+            <value>34.8023213</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8023213,31.9050315,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מועדון הסגל</name>
+        <description><![CDATA[lat: 31.9048789<br>long: 34.8031074]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9048789</value>
+          </Data>
+          <Data name="long">
+            <value>34.8031074</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8031074,31.9048789,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חווה</name>
+        <description><![CDATA[lat: 31.9049386<br>long: 34.8034296]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9049386</value>
+          </Data>
+          <Data name="long">
+            <value>34.8034296</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8034296,31.9049386,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מנזה</name>
+        <description><![CDATA[lat: 31.904865<br>long: 34.8032951]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904865</value>
+          </Data>
+          <Data name="long">
+            <value>34.8032951</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8032951,31.904865,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעונות</name>
+        <description><![CDATA[lat: 31.903984<br>long: 34.802823]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903984</value>
+          </Data>
+          <Data name="long">
+            <value>34.802823</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802823,31.903984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>יעוץ</name>
+        <description><![CDATA[lat: 31.9039068<br>long: 34.8036975]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9039068</value>
+          </Data>
+          <Data name="long">
+            <value>34.8036975</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8036975,31.9039068,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מגרשי ספורט</name>
+        <description><![CDATA[lat: 31.9038794<br>long: 34.8019006]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9038794</value>
+          </Data>
+          <Data name="long">
+            <value>34.8019006</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8019006,31.9038794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>שער</name>
+        <description><![CDATA[lat: 31.90362<br>long: 34.8040776]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.90362</value>
+          </Data>
+          <Data name="long">
+            <value>34.8040776</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8040776,31.90362,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אקדמון</name>
+        <description><![CDATA[lat: 31.9034187<br>long: 34.8030083]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9034187</value>
+          </Data>
+          <Data name="long">
+            <value>34.8030083</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8030083,31.9034187,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מרכז הנופש</name>
+        <description><![CDATA[lat: 31.9033148<br>long: 34.8007529]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9033148</value>
+          </Data>
+          <Data name="long">
+            <value>34.8007529</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8007529,31.9033148,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>פרח</name>
+        <description><![CDATA[lat: 31.9039344<br>long: 34.8032871]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9039344</value>
+          </Data>
+          <Data name="long">
+            <value>34.8032871</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8032871,31.9039344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בריכה</name>
+        <description><![CDATA[lat: 31.9035342<br>long: 34.8004943]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9035342</value>
+          </Data>
+          <Data name="long">
+            <value>34.8004943</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8004943,31.9035342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אולם ספורט‎</name>
+        <description><![CDATA[lat: 31.9033466<br>long: 34.8025492]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9033466</value>
+          </Data>
+          <Data name="long">
+            <value>34.8025492</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8025492,31.9033466,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר כושר</name>
+        <description><![CDATA[lat: 31.903342<br>long: 34.8017024]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903342</value>
+          </Data>
+          <Data name="long">
+            <value>34.8017024</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8017024,31.903342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>כיתות</name>
+      <Placemark>
+        <name>חוץ</name>
+        <description><![CDATA[lat: 31.906826<br>long: 34.805194<br>type: כיתה‎<br>desc: כיתה ext מקלט בניין לימודי חוץ קומת קרקע‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906826</value>
+          </Data>
+          <Data name="long">
+            <value>34.805194</value>
+          </Data>
+          <Data name="type">
+            <value>כיתה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>כיתה ext מקלט בניין לימודי חוץ קומת קרקע‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805194,31.906826,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>20</name>
+        <description><![CDATA[lat: 31.9068367<br>long: 34.8054864<br>type:  כיתה<br>desc:  כיתה 20 בניין יק״א]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068367</value>
+          </Data>
+          <Data name="long">
+            <value>34.8054864</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 20 בניין יק״א</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8054864,31.9068367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>כיתת מולטימדיה</name>
+        <description><![CDATA[lat: 31.906764<br>long: 34.805551<br>type: מולטימדיה‎<br>desc: כיתה מולטימדיה 5 לימודי חוץבניין יק״א קומת קרקע‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906764</value>
+          </Data>
+          <Data name="long">
+            <value>34.805551</value>
+          </Data>
+          <Data name="type">
+            <value>מולטימדיה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>כיתה מולטימדיה 5 לימודי חוץבניין יק״א קומת קרקע‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805551,31.906764,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חוץ 2</name>
+        <description><![CDATA[lat: 31.9067625<br>long: 34.805079<br>type: כיתה‎<br>desc: כיתה ext2בניין לימודי חוץ קומת קרקע‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9067625</value>
+          </Data>
+          <Data name="long">
+            <value>34.805079</value>
+          </Data>
+          <Data name="type">
+            <value>כיתה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>כיתה ext2בניין לימודי חוץ קומת קרקע‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805079,31.9067625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>19</name>
+        <description><![CDATA[lat: 31.906723<br>long: 34.8053362<br>type:  כיתה<br>desc:  כיתה 19 בניין יק״א]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906723</value>
+          </Data>
+          <Data name="long">
+            <value>34.8053362</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 19 בניין יק״א</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8053362,31.906723,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעבדה 5‎</name>
+        <description><![CDATA[lat: 31.906655<br>long: 34.805419<br>type: מעבדה‎<br>desc: מעבדה 5 בניין יק״א‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906655</value>
+          </Data>
+          <Data name="long">
+            <value>34.805419</value>
+          </Data>
+          <Data name="type">
+            <value>מעבדה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>מעבדה 5 בניין יק״א‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805419,31.906655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>18</name>
+        <description><![CDATA[lat: 31.9066388<br>long: 34.8052188<br>type:  כיתה<br>desc:  כיתת מחשב 18 בניין יק״א]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9066388</value>
+          </Data>
+          <Data name="long">
+            <value>34.8052188</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתת מחשב 18 בניין יק״א</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8052188,31.9066388,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7</name>
+        <description><![CDATA[lat: 31.9065767<br>long: 34.8052872<br>type:  כיתה<br>desc:  כיתה 7 לימודי חוץבניין יק״א קומת קרקע]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065767</value>
+          </Data>
+          <Data name="long">
+            <value>34.8052872</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 7 לימודי חוץבניין יק״א קומת קרקע</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8052872,31.9065767,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>9ב</name>
+        <description><![CDATA[lat: 31.906632<br>long: 34.803786<br>type:  כיתה<br>desc:  כיתה 9ב צריף 9]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906632</value>
+          </Data>
+          <Data name="long">
+            <value>34.803786</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 9ב צריף 9</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803786,31.906632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>9א</name>
+        <description><![CDATA[lat: 31.9065366<br>long: 34.8036999<br>type:  כיתה<br>desc:  כיתה 9א צריף 9]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065366</value>
+          </Data>
+          <Data name="long">
+            <value>34.8036999</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 9א צריף 9</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8036999,31.9065366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר ישיבות</name>
+        <description><![CDATA[lat: 31.9065072<br>long: 34.8039196<br>type:  סמינרים<br>desc:  חדר ישיבות צריף 8]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065072</value>
+          </Data>
+          <Data name="long">
+            <value>34.8039196</value>
+          </Data>
+          <Data name="type">
+            <value> סמינרים</value>
+          </Data>
+          <Data name="desc">
+            <value> חדר ישיבות צריף 8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8039196,31.9065072,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>84</name>
+        <description><![CDATA[lat:  31.906436<br>long:  34.803799<br>type:  כיתה<br>desc:  כיתה 84 צריף 8]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906436</value>
+          </Data>
+          <Data name="long">
+            <value> 34.803799</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 84 צריף 8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803799,31.906436,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat:  31.906434<br>long:  34.803305<br>type:  מולטימדיה<br>desc:  מקלט מולטימדיה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.906434</value>
+          </Data>
+          <Data name="long">
+            <value> 34.803305</value>
+          </Data>
+          <Data name="type">
+            <value> מולטימדיה</value>
+          </Data>
+          <Data name="desc">
+            <value> מקלט מולטימדיה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803305,31.906434,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>17</name>
+        <description><![CDATA[lat: 31.9063149<br>long: 34.8054888<br>type:  כיתה<br>desc:  כיתת מחשב 17 אהרונסון]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9063149</value>
+          </Data>
+          <Data name="long">
+            <value>34.8054888</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתת מחשב 17 אהרונסון</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8054888,31.9063149,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>16</name>
+        <description><![CDATA[lat: 31.9062172<br>long: 34.8053657<br>type:  כיתה<br>desc:  כיתת מחשב 16 אהרונסון]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9062172</value>
+          </Data>
+          <Data name="long">
+            <value>34.8053657</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתת מחשב 16 אהרונסון</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8053657,31.9062172,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>108</name>
+        <description><![CDATA[lat: 31.9061948<br>long: 34.8035174<br>type:  כיתה<br>desc:  כיתה 108 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9061948</value>
+          </Data>
+          <Data name="long">
+            <value>34.8035174</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 108 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8035174,31.9061948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>109</name>
+        <description><![CDATA[lat: 31.9060173<br>long: 34.8034423<br>type:  כיתה<br>desc:  כיתה 109 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9060173</value>
+          </Data>
+          <Data name="long">
+            <value>34.8034423</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 109 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8034423,31.9060173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>105</name>
+        <description><![CDATA[lat: 31.9059968<br>long: 34.8033485<br>type:  כיתה<br>desc:  כיתה 105 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9059968</value>
+          </Data>
+          <Data name="long">
+            <value>34.8033485</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 105 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8033485,31.9059968,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>106</name>
+        <description><![CDATA[lat:  31.905970<br>long:  34.803255<br>type:  כיתה<br>desc:  כיתה 106 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905970</value>
+          </Data>
+          <Data name="long">
+            <value> 34.803255</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 106 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803255,31.90597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>101</name>
+        <description><![CDATA[lat: 31.9059032<br>long: 34.8035146<br>type:  כיתה<br>desc:  כיתה 101 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9059032</value>
+          </Data>
+          <Data name="long">
+            <value>34.8035146</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 101 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8035146,31.9059032,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>102</name>
+        <description><![CDATA[lat: 31.9058647<br>long: 34.803389<br>type:  כיתה<br>desc:  כיתה 102 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9058647</value>
+          </Data>
+          <Data name="long">
+            <value>34.803389</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 102 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803389,31.9058647,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>103</name>
+        <description><![CDATA[lat: 31.9058483<br>long: 34.8032924<br>type:  כיתה<br>desc:  כיתה 103 בניין הספריה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9058483</value>
+          </Data>
+          <Data name="long">
+            <value>34.8032924</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 103 בניין הספריה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8032924,31.9058483,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעבדות הוראה 1</name>
+        <description><![CDATA[lat:  31.905847<br>long:  34.803056<br>type:  מעבדה<br>desc:  מעבדות הוראה 1 בניין מעבדות הוראה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905847</value>
+          </Data>
+          <Data name="long">
+            <value> 34.803056</value>
+          </Data>
+          <Data name="type">
+            <value> מעבדה</value>
+          </Data>
+          <Data name="desc">
+            <value> מעבדות הוראה 1 בניין מעבדות הוראה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803056,31.905847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעבדות הוראה 2</name>
+        <description><![CDATA[lat:  31.905803<br>long:  34.802877<br>type:  מעבדה<br>desc:  מעבדות הוראה 2 בניין מעבדות הוראה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905803</value>
+          </Data>
+          <Data name="long">
+            <value> 34.802877</value>
+          </Data>
+          <Data name="type">
+            <value> מעבדה</value>
+          </Data>
+          <Data name="desc">
+            <value> מעבדות הוראה 2 בניין מעבדות הוראה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802877,31.905803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אולם 20 אודיטוריום</name>
+        <description><![CDATA[lat: 31.905733<br>long: 34.8054<br>type: כיתה‎<br>desc: אולם 20 אודיטוריום ע''ש אריוביץ‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905733</value>
+          </Data>
+          <Data name="long">
+            <value>34.8054</value>
+          </Data>
+          <Data name="type">
+            <value>כיתה‎</value>
+          </Data>
+          <Data name="desc">
+            <value><![CDATA[אולם 20 אודיטוריום ע''ש אריוביץ‎]]></value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8054,31.905733,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>210</name>
+        <description><![CDATA[lat: 31.9056661<br>long: 34.8039845<br>type:  כיתה<br>desc:  כיתה 210  קנדי-לי קומה ב]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9056661</value>
+          </Data>
+          <Data name="long">
+            <value>34.8039845</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 210  קנדי-לי קומה ב</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8039845,31.9056661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>110</name>
+        <description><![CDATA[lat: 31.9055985<br>long: 34.8040126<br>type:  כיתה<br>desc:  מעבדה 110  קנדי-לי קומה א]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055985</value>
+          </Data>
+          <Data name="long">
+            <value>34.8040126</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> מעבדה 110  קנדי-לי קומה א</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8040126,31.9055985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>11</name>
+        <description><![CDATA[lat: 31.9055345<br>long: 34.8037888<br>type:  כיתה<br>desc:  אולם 11  קנדי-לי קומת קרקע]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055345</value>
+          </Data>
+          <Data name="long">
+            <value>34.8037888</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> אולם 11  קנדי-לי קומת קרקע</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8037888,31.9055345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>115</name>
+        <description><![CDATA[lat:  31.905514<br>long:  34.802383<br>type:  כיתה<br>desc:  כיתה 115 - מקלט  - מטעים קנדי לי ג' ]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905514</value>
+          </Data>
+          <Data name="long">
+            <value> 34.802383</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value><![CDATA[ כיתה 115 - מקלט  - מטעים קנדי לי ג' ]]></value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802383,31.905514,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3114</name>
+        <description><![CDATA[lat: 31.9054817<br>long: 34.802262<br>type:  כיתה<br>desc:  כיתה 3114 בניין הדסה - בניין H]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054817</value>
+          </Data>
+          <Data name="long">
+            <value>34.802262</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 3114 בניין הדסה - בניין H</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802262,31.9054817,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אולם זימן‎</name>
+        <description><![CDATA[lat: 31.9053366<br>long: 34.8021364<br>type: אולם‎<br>desc: אולם זימן בניין A‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053366</value>
+          </Data>
+          <Data name="long">
+            <value>34.8021364</value>
+          </Data>
+          <Data name="type">
+            <value>אולם‎</value>
+          </Data>
+          <Data name="desc">
+            <value>אולם זימן בניין A‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8021364,31.9053366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעבדה 3‎</name>
+        <description><![CDATA[lat: 31.905412<br>long: 34.805293<br>type: מעבדה‎<br>desc: מעבדה 3 בניין אריוביץ ב' - צב״מ קומה ב‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905412</value>
+          </Data>
+          <Data name="long">
+            <value>34.805293</value>
+          </Data>
+          <Data name="type">
+            <value>מעבדה‎</value>
+          </Data>
+          <Data name="desc">
+            <value><![CDATA[מעבדה 3 בניין אריוביץ ב' - צב״מ קומה ב‎]]></value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805293,31.905412,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד צמח</name>
+        <description><![CDATA[lat: 31.9054161<br>long: 34.8021876<br>type:  כיתה<br>desc:  ממ״ד צמח קומת קרקע בניין הדסה]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054161</value>
+          </Data>
+          <Data name="long">
+            <value>34.8021876</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> ממ״ד צמח קומת קרקע בניין הדסה</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8021876,31.9054161,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>8</name>
+        <description><![CDATA[lat: 31.9054024<br>long: 34.8041105<br>type:  כיתה<br>desc:  כיתה 8  קנדי-לי קומת קרקע]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054024</value>
+          </Data>
+          <Data name="long">
+            <value>34.8041105</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 8  קנדי-לי קומת קרקע</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8041105,31.9054024,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר סמינרים צמח‎</name>
+        <description><![CDATA[lat: 31.9053774<br>long: 34.8023004<br>type: סמינרים‎<br>desc: חדר סמינרים מדעי הצמחקומת קרקע בניין הדסה‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053774</value>
+          </Data>
+          <Data name="long">
+            <value>34.8023004</value>
+          </Data>
+          <Data name="type">
+            <value>סמינרים‎</value>
+          </Data>
+          <Data name="desc">
+            <value>חדר סמינרים מדעי הצמחקומת קרקע בניין הדסה‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8023004,31.9053774,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר סמינרים כלכלה‎</name>
+        <description><![CDATA[lat: 31.905359<br>long: 34.805579<br>type: סמינרים‎<br>desc: חדר סמינרים כלכלהבניין וולקני‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905359</value>
+          </Data>
+          <Data name="long">
+            <value>34.805579</value>
+          </Data>
+          <Data name="type">
+            <value>סמינרים‎</value>
+          </Data>
+          <Data name="desc">
+            <value>חדר סמינרים כלכלהבניין וולקני‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805579,31.905359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>9</name>
+        <description><![CDATA[lat: 31.9053704<br>long: 34.8039841<br>type:  כיתה<br>desc:  כיתה 9  קנדי-לי קומת קרקע]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053704</value>
+          </Data>
+          <Data name="long">
+            <value>34.8039841</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 9  קנדי-לי קומת קרקע</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8039841,31.9053704,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>10</name>
+        <description><![CDATA[lat: 31.9053407<br>long: 34.8038801<br>type:  כיתה<br>desc:  כיתה 10 קנדי-לי קומת קרקע]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053407</value>
+          </Data>
+          <Data name="long">
+            <value>34.8038801</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 10 קנדי-לי קומת קרקע</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8038801,31.9053407,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1</name>
+        <description><![CDATA[lat:  31.905323<br>long:  34.802716<br>type:  כיתה<br>desc:  כיתה 1 פרנקלין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905323</value>
+          </Data>
+          <Data name="long">
+            <value> 34.802716</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 1 פרנקלין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802716,31.905323,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2</name>
+        <description><![CDATA[lat: 31.9052711<br>long: 34.8024986<br>type:  כיתה<br>desc:  כיתה 2 פרנקלין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9052711</value>
+          </Data>
+          <Data name="long">
+            <value>34.8024986</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 2 פרנקלין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8024986,31.9052711,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מעבדה 4‎</name>
+        <description><![CDATA[lat: 31.9053175<br>long: 34.8050627<br>type: מעבדה‎<br>desc: מעבדה 4 בניין אריוביץ ב' - צב״מ קומה א‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053175</value>
+          </Data>
+          <Data name="long">
+            <value>34.8050627</value>
+          </Data>
+          <Data name="type">
+            <value>מעבדה‎</value>
+          </Data>
+          <Data name="desc">
+            <value><![CDATA[מעבדה 4 בניין אריוביץ ב' - צב״מ קומה א‎]]></value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8050627,31.9053175,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>15</name>
+        <description><![CDATA[lat: 31.9051131<br>long: 34.8023881<br>type:  כיתה<br>desc:  כיתה 15 אולם אבראמס פרנקלין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9051131</value>
+          </Data>
+          <Data name="long">
+            <value>34.8023881</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 15 אולם אבראמס פרנקלין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8023881,31.9051131,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3</name>
+        <description><![CDATA[lat: 31.9050724<br>long: 34.8026703<br>type:  כיתה<br>desc:  כיתה 3 פרנקלין קומה א]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9050724</value>
+          </Data>
+          <Data name="long">
+            <value>34.8026703</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 3 פרנקלין קומה א</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8026703,31.9050724,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר סמינרים קרקע ומים‎</name>
+        <description><![CDATA[lat: 31.905067<br>long: 34.805023<br>type: סמינרים‎<br>desc: חדר סמינרים קרקע ומיםלובל ליד המדרגות בקומה השניה‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905067</value>
+          </Data>
+          <Data name="long">
+            <value>34.805023</value>
+          </Data>
+          <Data name="type">
+            <value>סמינרים‎</value>
+          </Data>
+          <Data name="desc">
+            <value>חדר סמינרים קרקע ומיםלובל ליד המדרגות בקומה השניה‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805023,31.905067,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חדר סמינרים בעלי חיים‎</name>
+        <description><![CDATA[lat: 31.905032<br>long: 34.803877<br>type: סמינרים‎<br>desc: חדר סמינרים בעלי חייםבניין בעלי חיים קומת מרתף‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905032</value>
+          </Data>
+          <Data name="long">
+            <value>34.803877</value>
+          </Data>
+          <Data name="type">
+            <value>סמינרים‎</value>
+          </Data>
+          <Data name="desc">
+            <value>חדר סמינרים בעלי חייםבניין בעלי חיים קומת מרתף‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803877,31.905032,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5</name>
+        <description><![CDATA[lat: 31.9050366<br>long: 34.8025408<br>type:  כיתה<br>desc:  כיתה 5  פרנקלין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9050366</value>
+          </Data>
+          <Data name="long">
+            <value>34.8025408</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 5  פרנקלין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8025408,31.9050366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6</name>
+        <description><![CDATA[lat:  31.905004<br>long:  34.802439<br>type:  כיתה<br>desc:  כיתה 6 פרנקלין]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value> 31.905004</value>
+          </Data>
+          <Data name="long">
+            <value> 34.802439</value>
+          </Data>
+          <Data name="type">
+            <value> כיתה</value>
+          </Data>
+          <Data name="desc">
+            <value> כיתה 6 פרנקלין</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802439,31.905004,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ריזפלד</name>
+        <description><![CDATA[lat: 31.9027882<br>long: 34.8017722<br>type: מולטימדיה‎<br>desc: מולטימדיה קומת קרקע‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9027882</value>
+          </Data>
+          <Data name="long">
+            <value>34.8017722</value>
+          </Data>
+          <Data name="type">
+            <value>מולטימדיה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>מולטימדיה קומת קרקע‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8017722,31.9027882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6r  - רייספלד</name>
+        <description><![CDATA[lat: 31.9027433<br>long: 34.8021737<br>type: מולטימדיה‎<br>desc: כיתה 6r לימודי חוץ קומת קרקע‎]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9027433</value>
+          </Data>
+          <Data name="long">
+            <value>34.8021737</value>
+          </Data>
+          <Data name="type">
+            <value>מולטימדיה‎</value>
+          </Data>
+          <Data name="desc">
+            <value>כיתה 6r לימודי חוץ קומת קרקע‎</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8021737,31.9027433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>101</name>
+        <description><![CDATA[lat: 31.9055836<br>long: 34.8038252<br>type: <br>desc: קומה 1]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055836</value>
+          </Data>
+          <Data name="long">
+            <value>34.8038252</value>
+          </Data>
+          <Data name="type">
+            <value/>
+          </Data>
+          <Data name="desc">
+            <value>קומה 1</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8038252,31.9055836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>201</name>
+        <description><![CDATA[lat: 31.9056223<br>long: 34.8037661<br>type: <br>desc: קומה 2]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9056223</value>
+          </Data>
+          <Data name="long">
+            <value>34.8037661</value>
+          </Data>
+          <Data name="type">
+            <value/>
+          </Data>
+          <Data name="desc">
+            <value>קומה 2</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8037661,31.9056223,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>משרדים</name>
+      <Placemark>
+        <name>מרכז הנופש</name>
+        <description><![CDATA[lat: 31.9032238<br>long: 34.8005222]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9032238</value>
+          </Data>
+          <Data name="long">
+            <value>34.8005222</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8005222,31.9032238,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>דואר</name>
+        <description><![CDATA[lat: 31.9068777<br>long: 34.8035846]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068777</value>
+          </Data>
+          <Data name="long">
+            <value>34.8035846</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8035846,31.9068777,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ועד</name>
+        <description><![CDATA[lat: 31.9067552<br>long: 34.803445]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9067552</value>
+          </Data>
+          <Data name="long">
+            <value>34.803445</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803445,31.9067552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בטיחות</name>
+        <description><![CDATA[lat: 31.9068729<br>long: 34.8034587]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068729</value>
+          </Data>
+          <Data name="long">
+            <value>34.8034587</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8034587,31.9068729,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>המזכירות לענייני הוראה ותלמידים</name>
+        <description><![CDATA[lat: 31.906623<br>long: 34.804223]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906623</value>
+          </Data>
+          <Data name="long">
+            <value>34.804223</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804223,31.906623,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חשבות</name>
+        <description><![CDATA[lat: 31.906604<br>long: 34.804457]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906604</value>
+          </Data>
+          <Data name="long">
+            <value>34.804457</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804457,31.906604,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ועדת מחקר</name>
+        <description><![CDATA[lat: 31.906516<br>long: 34.804357]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906516</value>
+          </Data>
+          <Data name="long">
+            <value>34.804357</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804357,31.906516,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>יחסי ציבור</name>
+        <description><![CDATA[lat: 31.9064815<br>long: 34.8045286]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9064815</value>
+          </Data>
+          <Data name="long">
+            <value>34.8045286</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8045286,31.9064815,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אנגלית</name>
+        <description><![CDATA[lat: 31.906366<br>long: 34.803976]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906366</value>
+          </Data>
+          <Data name="long">
+            <value>34.803976</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803976,31.906366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>כח אדם</name>
+        <description><![CDATA[lat: 31.906347<br>long: 34.804378]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906347</value>
+          </Data>
+          <Data name="long">
+            <value>34.804378</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804378,31.906347,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>דיקנט</name>
+        <description><![CDATA[lat: 31.9062948<br>long: 34.8041204]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9062948</value>
+          </Data>
+          <Data name="long">
+            <value>34.8041204</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8041204,31.9062948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>הנהלת חשבונות</name>
+        <description><![CDATA[lat: 31.9062494<br>long: 34.8045339]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9062494</value>
+          </Data>
+          <Data name="long">
+            <value>34.8045339</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8045339,31.9062494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ביוטכנולוגיה</name>
+        <description><![CDATA[lat: 31.9061634<br>long: 34.8049848]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9061634</value>
+          </Data>
+          <Data name="long">
+            <value>34.8049848</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8049848,31.9061634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>משק  - אגף בינוי ותשתיות‎</name>
+        <description><![CDATA[lat: 31.906084<br>long: 34.804575]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906084</value>
+          </Data>
+          <Data name="long">
+            <value>34.804575</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804575,31.906084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>צמח</name>
+        <description><![CDATA[lat: 31.905373<br>long: 34.802254]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905373</value>
+          </Data>
+          <Data name="long">
+            <value>34.802254</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802254,31.905373,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>כלכלה + מלונאות‎</name>
+        <description><![CDATA[lat: 31.9053681<br>long: 34.8054938]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9053681</value>
+          </Data>
+          <Data name="long">
+            <value>34.8054938</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8054938,31.9053681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ביוכימיה + מדעי המזון  + תזונה‎</name>
+        <description><![CDATA[lat: 31.905127<br>long: 34.802608]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905127</value>
+          </Data>
+          <Data name="long">
+            <value>34.802608</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802608,31.905127,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>בעלי חיים</name>
+        <description><![CDATA[lat: 31.905077<br>long: 34.803837]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905077</value>
+          </Data>
+          <Data name="long">
+            <value>34.803837</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803837,31.905077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>קרקע‎ ומים</name>
+        <description><![CDATA[lat: 31.905022<br>long: 34.804896]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905022</value>
+          </Data>
+          <Data name="long">
+            <value>34.804896</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804896,31.905022,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אנטומולוגיה</name>
+        <description><![CDATA[lat: 31.904772<br>long: 34.805023]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904772</value>
+          </Data>
+          <Data name="long">
+            <value>34.805023</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805023,31.904772,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מחלות צמחים</name>
+        <description><![CDATA[lat: 31.904667<br>long: 34.80455]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904667</value>
+          </Data>
+          <Data name="long">
+            <value>34.80455</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80455,31.904667,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>וטרינריה</name>
+        <description><![CDATA[lat: 31.904594<br>long: 34.803949]]></description>
+        <styleUrl>#icon-503-DB4436-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904594</value>
+          </Data>
+          <Data name="long">
+            <value>34.803949</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803949,31.904594,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>חירום</name>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9068914<br>long: 34.8049255]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068914</value>
+          </Data>
+          <Data name="long">
+            <value>34.8049255</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8049255,31.9068914,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.9068345<br>long: 34.805132]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9068345</value>
+          </Data>
+          <Data name="long">
+            <value>34.805132</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805132,31.9068345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.906434<br>long: 34.803305 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906434</value>
+          </Data>
+          <Data name="long">
+            <value>34.803305 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803305,31.906434,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.905892<br>long: 34.803494 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905892</value>
+          </Data>
+          <Data name="long">
+            <value>34.803494 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803494,31.905892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.905824<br>long: 34.802780 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905824</value>
+          </Data>
+          <Data name="long">
+            <value>34.802780 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80278,31.905824,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.9056641<br>long: 34.8042073]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9056641</value>
+          </Data>
+          <Data name="long">
+            <value>34.8042073</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8042073,31.9056641,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.905489<br>long: 34.802469 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905489</value>
+          </Data>
+          <Data name="long">
+            <value>34.802469 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802469,31.905489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.905444<br>long: 34.802174 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905444</value>
+          </Data>
+          <Data name="long">
+            <value>34.802174 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802174,31.905444,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9055138<br>long: 34.8058916]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055138</value>
+          </Data>
+          <Data name="long">
+            <value>34.8058916</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8058916,31.9055138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.905196<br>long: 34.802351 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905196</value>
+          </Data>
+          <Data name="long">
+            <value>34.802351 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802351,31.905196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.904968<br>long: 34.804068 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904968</value>
+          </Data>
+          <Data name="long">
+            <value>34.804068 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804068,31.904968,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.904890<br>long: 34.803837 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904890</value>
+          </Data>
+          <Data name="long">
+            <value>34.803837 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803837,31.90489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.904747<br>long: 34.803230 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904747</value>
+          </Data>
+          <Data name="long">
+            <value>34.803230 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80323,31.904747,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.904576<br>long: 34.804089 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904576</value>
+          </Data>
+          <Data name="long">
+            <value>34.804089 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804089,31.904576,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>מקלט</name>
+        <description><![CDATA[lat: 31.903526<br>long: 34.802651 ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903526</value>
+          </Data>
+          <Data name="long">
+            <value>34.802651 </value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802651,31.903526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9027704<br>long: 34.8021685]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9027704</value>
+          </Data>
+          <Data name="long">
+            <value>34.8021685</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8021685,31.9027704,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9044667<br>long: 34.8014367]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9044667</value>
+          </Data>
+          <Data name="long">
+            <value>34.8014367</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8014367,31.9044667,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9043073<br>long: 34.8040169]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9043073</value>
+          </Data>
+          <Data name="long">
+            <value>34.8040169</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8040169,31.9043073,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ממ״ד</name>
+        <description><![CDATA[lat: 31.9066184<br>long: 34.804489]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9066184</value>
+          </Data>
+          <Data name="long">
+            <value>34.804489</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804489,31.9066184,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>חניה</name>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.906824<br>long: 34.805292]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906824</value>
+          </Data>
+          <Data name="long">
+            <value>34.805292</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805292,31.906824,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.906354<br>long: 34.805377]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906354</value>
+          </Data>
+          <Data name="long">
+            <value>34.805377</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805377,31.906354,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.906006<br>long: 34.801906]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906006</value>
+          </Data>
+          <Data name="long">
+            <value>34.801906</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.801906,31.906006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905751<br>long: 34.803357]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905751</value>
+          </Data>
+          <Data name="long">
+            <value>34.803357</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803357,31.905751,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905735<br>long: 34.802528]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905735</value>
+          </Data>
+          <Data name="long">
+            <value>34.802528</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802528,31.905735,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.9055614<br>long: 34.8042582]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9055614</value>
+          </Data>
+          <Data name="long">
+            <value>34.8042582</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8042582,31.9055614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905542<br>long: 34.805586]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905542</value>
+          </Data>
+          <Data name="long">
+            <value>34.805586</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805586,31.905542,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905521<br>long: 34.802177]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905521</value>
+          </Data>
+          <Data name="long">
+            <value>34.802177</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802177,31.905521,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905509<br>long: 34.804513]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905509</value>
+          </Data>
+          <Data name="long">
+            <value>34.804513</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804513,31.905509,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.9052688<br>long: 34.8060798]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9052688</value>
+          </Data>
+          <Data name="long">
+            <value>34.8060798</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8060798,31.9052688,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905230<br>long: 34.805350]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905230</value>
+          </Data>
+          <Data name="long">
+            <value>34.805350</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80535,31.90523,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905223<br>long: 34.803778]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905223</value>
+          </Data>
+          <Data name="long">
+            <value>34.803778</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803778,31.905223,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.9051274<br>long: 34.8056662]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9051274</value>
+          </Data>
+          <Data name="long">
+            <value>34.8056662</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8056662,31.9051274,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.905029<br>long: 34.803000]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905029</value>
+          </Data>
+          <Data name="long">
+            <value>34.803000</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803,31.905029,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.904913<br>long: 34.802598]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904913</value>
+          </Data>
+          <Data name="long">
+            <value>34.802598</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802598,31.904913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.904658<br>long: 34.802319]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904658</value>
+          </Data>
+          <Data name="long">
+            <value>34.802319</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802319,31.904658,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.904644<br>long: 34.804073]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904644</value>
+          </Data>
+          <Data name="long">
+            <value>34.804073</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804073,31.904644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.904580<br>long: 34.802002]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904580</value>
+          </Data>
+          <Data name="long">
+            <value>34.802002</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802002,31.90458,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.904496<br>long: 34.803539]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904496</value>
+          </Data>
+          <Data name="long">
+            <value>34.803539</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803539,31.904496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.904269<br>long: 34.804070]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904269</value>
+          </Data>
+          <Data name="long">
+            <value>34.804070</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80407,31.904269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.904102<br>long: 34.803952]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904102</value>
+          </Data>
+          <Data name="long">
+            <value>34.803952</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803952,31.904102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.903957<br>long: 34.803821]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903957</value>
+          </Data>
+          <Data name="long">
+            <value>34.803821</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803821,31.903957,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.903913<br>long: 34.802611]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903913</value>
+          </Data>
+          <Data name="long">
+            <value>34.802611</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802611,31.903913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.903793<br>long: 34.803429]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903793</value>
+          </Data>
+          <Data name="long">
+            <value>34.803429</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803429,31.903793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.903528<br>long: 34.802979]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903528</value>
+          </Data>
+          <Data name="long">
+            <value>34.802979</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802979,31.903528,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.903119<br>long: 34.803413]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.903119</value>
+          </Data>
+          <Data name="long">
+            <value>34.803413</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803413,31.903119,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.902978<br>long: 34.800565]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.902978</value>
+          </Data>
+          <Data name="long">
+            <value>34.800565</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.800565,31.902978,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.902918<br>long: 34.802190]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.902918</value>
+          </Data>
+          <Data name="long">
+            <value>34.802190</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80219,31.902918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>אופניים</name>
+        <description><![CDATA[lat: 31.9052728<br>long: 34.8048431]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9052728</value>
+          </Data>
+          <Data name="long">
+            <value>34.8048431</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8048431,31.9052728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>חניה</name>
+        <description><![CDATA[lat: 31.9065114<br>long: 34.804768]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065114</value>
+          </Data>
+          <Data name="long">
+            <value>34.804768</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804768,31.9065114,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>תקשורת</name>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9048178<br>long: 34.8050546<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9048178</value>
+          </Data>
+          <Data name="long">
+            <value>34.8050546</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8050546,31.9048178,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.905741<br>long: 34.805484<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905741</value>
+          </Data>
+          <Data name="long">
+            <value>34.805484</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805484,31.905741,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.906097<br>long: 34.805108<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906097</value>
+          </Data>
+          <Data name="long">
+            <value>34.805108</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805108,31.906097,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.904640<br>long: 34.804143<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904640</value>
+          </Data>
+          <Data name="long">
+            <value>34.804143</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804143,31.90464,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.906211<br>long: 34.804009<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906211</value>
+          </Data>
+          <Data name="long">
+            <value>34.804009</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.804009,31.906211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9065526<br>long: 34.8037399<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9065526</value>
+          </Data>
+          <Data name="long">
+            <value>34.8037399</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8037399,31.9065526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.905428<br>long: 34.803537<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905428</value>
+          </Data>
+          <Data name="long">
+            <value>34.803537</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803537,31.905428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.904913<br>long: 34.803413<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904913</value>
+          </Data>
+          <Data name="long">
+            <value>34.803413</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803413,31.904913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.906006<br>long: 34.803397<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906006</value>
+          </Data>
+          <Data name="long">
+            <value>34.803397</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803397,31.906006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.904166<br>long: 34.802576<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904166</value>
+          </Data>
+          <Data name="long">
+            <value>34.802576</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.802576,31.904166,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.902846<br>long: 34.801964<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.902846</value>
+          </Data>
+          <Data name="long">
+            <value>34.801964</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.801964,31.902846,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>tikshoret-sorted.csv</name>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9054736<br>long: 34.805693<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9054736</value>
+          </Data>
+          <Data name="long">
+            <value>34.805693</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.805693,31.9054736,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9057683<br>long: 34.8055216<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9057683</value>
+          </Data>
+          <Data name="long">
+            <value>34.8055216</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8055216,31.9057683,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9063475<br>long: 34.8046198<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9063475</value>
+          </Data>
+          <Data name="long">
+            <value>34.8046198</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8046198,31.9063475,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9043759<br>long: 34.8045722<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9043759</value>
+          </Data>
+          <Data name="long">
+            <value>34.8045722</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8045722,31.9043759,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9063431<br>long: 34.8041163<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9063431</value>
+          </Data>
+          <Data name="long">
+            <value>34.8041163</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8041163,31.9063431,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9066574<br>long: 34.8039599<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9066574</value>
+          </Data>
+          <Data name="long">
+            <value>34.8039599</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8039599,31.9066574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.905428<br>long: 34.803537<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.905428</value>
+          </Data>
+          <Data name="long">
+            <value>34.803537</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803537,31.905428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.904913<br>long: 34.803413<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.904913</value>
+          </Data>
+          <Data name="long">
+            <value>34.803413</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803413,31.904913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.906006<br>long: 34.803397<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.906006</value>
+          </Data>
+          <Data name="long">
+            <value>34.803397</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.803397,31.906006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9040066<br>long: 34.8038045<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9040066</value>
+          </Data>
+          <Data name="long">
+            <value>34.8038045</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8038045,31.9040066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.902846<br>long: 34.801964<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.902846</value>
+          </Data>
+          <Data name="long">
+            <value>34.801964</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.801964,31.902846,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9042299<br>long: 34.8037935<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9042299</value>
+          </Data>
+          <Data name="long">
+            <value>34.8037935</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8037935,31.9042299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9042255<br>long: 34.8029358<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9042255</value>
+          </Data>
+          <Data name="long">
+            <value>34.8029358</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8029358,31.9042255,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9042935<br>long: 34.8033806<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9042935</value>
+          </Data>
+          <Data name="long">
+            <value>34.8033806</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.8033806,31.9042935,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>תקשורת</name>
+        <description><![CDATA[lat: 31.9039344<br>long: 34.80329<br>unnamed (1): ]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="lat">
+            <value>31.9039344</value>
+          </Data>
+          <Data name="long">
+            <value>34.80329</value>
+          </Data>
+          <Data name="unnamed (1)">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            34.80329,31.9039344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

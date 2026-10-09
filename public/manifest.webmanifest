@@ -1,0 +1,15 @@
+{
+  "name": "Campus Navigator - Faculty of Agriculture",
+  "short_name": "Campus Nav",
+  "description": "Offline-capable campus navigation for the HU Robert H. Smith Faculty of Agriculture, Food and Environment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#2f6b3a",
+  "lang": "he",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

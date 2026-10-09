@@ -1,0 +1,17 @@
+html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+body { overflow: hidden; background: #f4f6f3; }
+#app { position: fixed; inset: 0; display: flex; flex-direction: column; }
+.topbar { background: #2f6b3a; color: #fff; padding: 8px 12px; display: flex; gap: 8px; align-items: center; z-index: 1000; }
+.topbar input { flex: 1; padding: 8px 10px; border-radius: 8px; border: 0; font-size: 16px; direction: ltr; }
+.topbar button { padding: 8px 10px; border-radius: 8px; border: 0; background: #e8f1d9; color: #1d3f22; font-weight: 600; cursor: pointer; }
+.results { position: absolute; top: 56px; left: 8px; right: 8px; max-height: 55vh; overflow: auto; background: #fff; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.25); z-index: 1001; }
+.results div { padding: 10px 12px; border-bottom: 1px solid #eee; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; }
+.results div:hover { background: #f1f7ec; }
+.results small { color: #666; direction: ltr; }
+.map { flex: 1; position: relative; }
+.panel { position: absolute; bottom: 12px; left: 12px; right: 12px; background: #fff; border-radius: 12px; padding: 10px 14px; box-shadow: 0 4px 16px rgba(0,0,0,.25); z-index: 1000; font-size: 15px; }
+.panel .row { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.panel button { padding: 6px 10px; border-radius: 8px; border: 1px solid #2f6b3a; background: #fff; color: #2f6b3a; cursor: pointer; }
+.warn { color: #9a5b00; font-size: 13px; margin-top: 4px; }
+.pulse { width: 16px; height: 16px; border-radius: 50%; background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(26,115,232,.3); }
+.conf-low { color: #9a5b00; font-size: 12px; }

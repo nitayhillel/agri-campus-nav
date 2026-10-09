@@ -1,0 +1,29 @@
+{
+  "name": "agri-campus-nav",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live-navigation PWA for the HU Faculty of Agriculture, Food and Environment (Rehovot campus), built on the 2015 faculty map. Free stack: Next.js + Leaflet + OpenStreetMap.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "data:fetch-osm": "python3 scripts/fetch_osm_campus.py",
+    "data:ocr": "python3 scripts/ocr_map.py",
+    "data:build": "python3 scripts/georef_points.py && python3 scripts/build_hierarchy.py && python3 scripts/build_app_data.py",
+    "test": "node --test tests/",
+    "icons": "python3 scripts/make_icons.py"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "^15.5.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.12",
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.6.3"
+  }
+}

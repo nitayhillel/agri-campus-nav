@@ -1,0 +1,49 @@
+{
+  "_comment": "Manual overrides for the data pipeline. Edit this file, then run `npm run data:build`. Anything set here wins over automatic results. Hierarchy (buildings and rooms) is in config/rooms.json.",
+  "georef": {
+    "_comment": "Control points tie poster pixels to real coordinates. Needs at least 3 entries to take effect; they then replace the automatic fit. Use landmarks that are clearly identifiable on both the poster and the map (gates, road corners, building corners).",
+    "control_points": [],
+    "_examples_unverified": [
+      {
+        "name": "Main Gate (example)",
+        "poster": [
+          2215,
+          575
+        ],
+        "lat": 31.903918,
+        "lng": 34.807928
+      },
+      {
+        "name": "Eshkol / Hankin Gate (example)",
+        "poster": [
+          1665,
+          1285
+        ],
+        "lat": 31.903573,
+        "lng": 34.804002
+      },
+      {
+        "name": "Herzl / Smith Gate (example)",
+        "poster": [
+          2225,
+          670
+        ],
+        "lat": 31.906143,
+        "lng": 34.805757
+      }
+    ]
+  },
+  "destinations": {
+    "_comment": "Per-destination fixes. Keys are destination ids (b-<building id> for buildings, r-<building id>-<index> for rooms; see public/data/destinations.json). Fields: name_en, rooms, hidden, search_aliases. Building locations: use the 'buildings' section.",
+    "overrides": {},
+    "add": []
+  },
+  "graph": {
+    "_comment": "Walkway graph fixes. add_edges: [[lat1,lng1],[lat2,lng2]] pairs to force a walkable connection. block_ways: OSM way ids to exclude from routing.",
+    "add_edges": [],
+    "block_ways": []
+  },
+  "buildings": {
+    "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Either set kml_name (exact name of a placemark in data/faculty-places.json) or lat/lng directly (WGS84). lat/lng wins over kml_name. Buildings with no location are listed in data/hierarchy.json and are not routable."
+  }
+}

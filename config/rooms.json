@@ -1,0 +1,122 @@
+{
+  "_comment": "Hierarchy of buildings and rooms, transcribed from the English legend of the 2015 poster. Rooms are NOT routed inside buildings: a room search routes to its building. kml_keywords: substrings to find the building's placemark in data/faculty-places.json (Google My Maps). Use kml_name to pin an exact placemark name, or kml_name: null to leave a building without a location. Edit this file and run `npm run data:build`.",
+  "buildings": [
+    {"id": "franklin-alper", "name_en": "Franklin Alper Building", "kml_keywords": ["פרנקלין"], "rooms": [
+      {"room": "1", "name_en": "Classroom 1", "kind": "classroom"},
+      {"room": "2", "name_en": "Classroom 2", "kind": "classroom"},
+      {"room": "3", "name_en": "Classroom 3", "kind": "classroom"},
+      {"room": "5", "name_en": "Classroom 5", "kind": "classroom"},
+      {"room": "6", "name_en": "Classroom 6", "kind": "classroom"},
+      {"room": "", "name_en": "Educational Kitchen", "kind": "lab"}
+    ]},
+    {"id": "ica-pica", "name_en": "ICA-PICA Building", "kml_keywords": ["יק״א"], "rooms": [
+      {"room": "7", "name_en": "Classroom 7", "kind": "classroom"},
+      {"room": "14", "name_en": "Laboratory 14", "kind": "lab"},
+      {"room": "18", "name_en": "Classroom 18", "kind": "classroom"},
+      {"room": "19", "name_en": "Classroom 19", "kind": "classroom"},
+      {"room": "20", "name_en": "Classroom 20", "kind": "classroom"}
+    ]},
+    {"id": "kennedy-leigh-a", "name_en": "Kennedy-Leigh A", "kml_keywords": ["קנדי לי א"], "rooms": [
+      {"room": "8", "name_en": "Classroom 8", "kind": "classroom"},
+      {"room": "9", "name_en": "Classroom 9", "kind": "classroom"},
+      {"room": "10", "name_en": "Classroom 10", "kind": "classroom"},
+      {"room": "11", "name_en": "Classroom 11", "kind": "classroom"},
+      {"room": "", "name_en": "Soundproof Room", "kind": "classroom"},
+      {"room": "101", "name_en": "Laboratory 101", "kind": "lab"},
+      {"room": "110", "name_en": "Laboratory 110", "kind": "lab"},
+      {"room": "201", "name_en": "Laboratory 201", "kind": "lab"},
+      {"room": "210", "name_en": "Laboratory 210", "kind": "lab"}
+    ]},
+    {"id": "kennedy-leigh-b-library", "name_en": "Kennedy-Leigh B (Library)", "kml_keywords": ["קנדי לי ב", "ספריה"], "rooms": [
+      {"room": "101", "name_en": "Library Room 101", "kind": "classroom"},
+      {"room": "102", "name_en": "Library Room 102", "kind": "classroom"},
+      {"room": "103", "name_en": "Library Room 103", "kind": "classroom"},
+      {"room": "104", "name_en": "Library Room 104", "kind": "classroom"},
+      {"room": "105", "name_en": "Library Room 105", "kind": "classroom"},
+      {"room": "106", "name_en": "Library Room 106", "kind": "classroom"},
+      {"room": "108", "name_en": "Library Room 108", "kind": "classroom"},
+      {"room": "109", "name_en": "Library Room 109", "kind": "classroom"},
+      {"room": "", "name_en": "Student Union", "kind": "service"}
+    ]},
+    {"id": "kennedy-leigh-c", "name_en": "Kennedy-Leigh C", "kml_keywords": ["קנדי לי סמית"], "rooms": [
+      {"room": "115", "name_en": "Shelter 115", "kind": "classroom"}
+    ]},
+    {"id": "abrahams-auditorium", "name_en": "Abrahams Auditorium", "kml_keywords": ["אודיטוריום"], "rooms": [
+      {"room": "15", "name_en": "Auditorium 15", "kind": "classroom"}
+    ]},
+    {"id": "ariowitsch-auditorium", "name_en": "Ariowitsch Auditorium", "kml_keywords": ["אריוביץ"], "rooms": [
+      {"room": "", "name_en": "Auditorium", "kind": "classroom"}
+    ]},
+    {"id": "ariowitsch-b", "name_en": "Ariowitsch B", "kml_keywords": ["אריוביץ ב"], "rooms": [
+      {"room": "3", "name_en": "Agroecology Lab 3", "kind": "lab"},
+      {"room": "4", "name_en": "Soil and Water Lab 4", "kind": "lab"},
+      {"room": "5", "name_en": "Soil and Water Lab 5", "kind": "lab"},
+      {"room": "", "name_en": "Groundwater", "kind": "unit"}
+    ]},
+    {"id": "ariowitsch-c", "name_en": "Ariowitsch C", "kml_keywords": ["אריוביץ ג"], "rooms": [
+      {"room": "", "name_en": "Animals Sciences", "kind": "unit"}
+    ]},
+    {"id": "plant-institute-a", "name_en": "Plant Institute A", "kml_keywords": ["פיטוטרון"], "rooms": [
+      {"room": "2216", "name_en": "Room 2216", "kind": "classroom"},
+      {"room": "", "name_en": "Citron Classroom", "kind": "classroom"},
+      {"room": "", "name_en": "Zimen Hall", "kind": "classroom"}
+    ]},
+    {"id": "plant-institute-h", "name_en": "Plant Institute H", "kml_keywords": [], "kml_name": null, "rooms": [
+      {"room": "3104", "name_en": "Room 3104", "kind": "classroom"},
+      {"room": "3114", "name_en": "Room 3114", "kind": "classroom"}
+    ]},
+    {"id": "cabin-8", "name_en": "Cabin 8", "kml_keywords": ["צריף 8"], "rooms": [
+      {"room": "", "name_en": "Meeting Room", "kind": "service"}
+    ]},
+    {"id": "cabin-9", "name_en": "Cabin 9", "kml_keywords": ["צריף 9"], "rooms": [
+      {"room": "9A", "name_en": "Classroom 9A", "kind": "classroom"},
+      {"room": "9B", "name_en": "Classroom 9B", "kind": "classroom"}
+    ]},
+    {"id": "cabin-11", "name_en": "Cabin 11", "kml_keywords": ["צריף 11"], "rooms": [
+      {"room": "", "name_en": "Baby Care Room", "kind": "service"}
+    ]},
+    {"id": "division-external-studies", "name_en": "Division for External Studies", "kml_keywords": ["לימודי חוץ"], "rooms": [
+      {"room": "", "name_en": "Shelter", "kind": "classroom"},
+      {"room": "", "name_en": "Classroom", "kind": "classroom"}
+    ]},
+    {"id": "aaronsohn", "name_en": "Aaronsohn Building", "kml_keywords": ["אהרונסון"], "rooms": [
+      {"room": "16", "name_en": "Classroom 16", "kind": "classroom"},
+      {"room": "17", "name_en": "Classroom 17", "kind": "classroom"}
+    ]},
+    {"id": "moscona", "name_en": "Moscona Building", "kml_keywords": ["מוסקונה"], "rooms": [
+      {"room": "", "name_en": "Faculty Club", "kind": "service"},
+      {"room": "", "name_en": "Computer Center", "kind": "service"}
+    ]},
+    {"id": "lubell", "name_en": "Lubell Building", "kml_keywords": ["לובל"], "rooms": [
+      {"room": "", "name_en": "Soil and Water", "kind": "unit"}
+    ]},
+    {"id": "volcani", "name_en": "Volcani Building", "kml_keywords": ["וולקני"], "rooms": [
+      {"room": "", "name_en": "Economics", "kind": "unit"}
+    ]},
+    {"id": "fribourg", "name_en": "Fribourg Building", "kml_keywords": ["פריבורג"], "rooms": [
+      {"room": "12", "name_en": "Laboratory 12", "kind": "lab"},
+      {"room": "18", "name_en": "Laboratory 18", "kind": "lab"},
+      {"room": "", "name_en": "Biochemistry", "kind": "unit"}
+    ]},
+    {"id": "lauterman", "name_en": "Lauterman Building", "kml_keywords": ["לאוטרמן"], "rooms": [
+      {"room": "", "name_en": "Plant Pathology and Microbiology", "kind": "unit"}
+    ]},
+    {"id": "eisenberg", "name_en": "Eisenberg Building", "kml_keywords": ["איזנברג"], "rooms": [
+      {"room": "", "name_en": "Entomology", "kind": "unit"}
+    ]},
+    {"id": "veterinary-school", "name_en": "Veterinary School", "kml_keywords": ["וטרינריה"], "rooms": [
+      {"room": "020", "name_en": "Room 020", "kind": "classroom"}
+    ]},
+    {"id": "academon", "name_en": "Academon", "kml_keywords": ["אקדמון"], "rooms": []},
+    {"id": "reisfeld-guest-house", "name_en": "Reisfeld Guest House", "kml_keywords": ["רייספלד"], "rooms": [
+      {"room": "", "name_en": "Classroom", "kind": "classroom"}
+    ]},
+    {"id": "laboratory-teaching-building", "name_en": "Laboratory Teaching Building", "kml_keywords": [], "kml_name": null, "rooms": [
+      {"room": "11", "name_en": "Lab 11 (Entrance Level)", "kind": "lab"},
+      {"room": "12", "name_en": "Lab 12 (Entrance Level)", "kind": "lab"},
+      {"room": "21", "name_en": "Lab 21 (First Level)", "kind": "lab"},
+      {"room": "22", "name_en": "Lab 22 (First Level)", "kind": "lab"}
+    ]},
+    {"id": "dean-of-student-affairs", "name_en": "Deanship of Student Affairs", "kml_keywords": [], "kml_name": null, "rooms": []}
+  ]
+}

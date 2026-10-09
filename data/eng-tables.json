@@ -1,0 +1,6153 @@
+{
+ "image": "map-eng-2015-aligned.png",
+ "lang": "eng",
+ "W": 2336,
+ "H": 1652,
+ "legend_right": 1016,
+ "tables": [
+  {
+   "x0": 52,
+   "x1": 556,
+   "title": "Mor JOO |",
+   "header": "Ws Lan. Burldine |",
+   "category": "other",
+   "rows": [
+    {
+     "line": 38,
+     "comp": 58,
+     "bbox": [
+      52,
+      1158,
+      556,
+      1182
+     ],
+     "text_bbox": [
+      0,
+      1163,
+      782,
+      1178
+     ],
+     "color": [
+      216,
+      197,
+      156
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Astovetsch",
+         "conf": 55.710243,
+         "x": 60.0,
+         "y": 1162.0,
+         "w": 96.0,
+         "h": 16.0
+        },
+        {
+         "text": "6",
+         "conf": 89.754852,
+         "x": 162.0,
+         "y": 1162.0,
+         "w": 11.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 89.754852,
+         "x": 179.0,
+         "y": 1170.0,
+         "w": 6.0,
+         "h": 3.0
+        },
+        {
+         "text": "Agroecology",
+         "conf": 46.246113,
+         "x": 190.0,
+         "y": 1162.0,
+         "w": 117.0,
+         "h": 20.0
+        }
+       ],
+       "text": "Astovetsch 6 - Agroecology"
+      },
+      {
+       "words": [
+        {
+         "text": "4",
+         "conf": 56.874775,
+         "x": 390.0,
+         "y": 1163.0,
+         "w": 9.2,
+         "h": 17.0
+        }
+       ],
+       "text": "4"
+      }
+     ],
+     "room": "4",
+     "room_raw": "4",
+     "name": "Astovetsch 6 - Agroecology",
+     "num_side": "R",
+     "name_voted": "Astovetsch 6 - Agroecology"
+    },
+    {
+     "line": 39,
+     "comp": 58,
+     "bbox": [
+      52,
+      1182,
+      556,
+      1207
+     ],
+     "text_bbox": [
+      0,
+      1187,
+      397,
+      1203
+     ],
+     "color": [
+      216,
+      197,
+      156
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Ariowritsch",
+         "conf": 18.661491,
+         "x": 60.0,
+         "y": 1187.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "B",
+         "conf": 90.672829,
+         "x": 162.0,
+         "y": 1187.0,
+         "w": 11.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 90.999985,
+         "x": 180.0,
+         "y": 1195.0,
+         "w": 4.0,
+         "h": 3.0
+        },
+        {
+         "text": "Soil",
+         "conf": 96.080063,
+         "x": 190.0,
+         "y": 1182.0,
+         "w": 33.0,
+         "h": 21.0
+        },
+        {
+         "text": "and",
+         "conf": 95.106796,
+         "x": 228.0,
+         "y": 1186.0,
+         "w": 35.0,
+         "h": 17.0
+        },
+        {
+         "text": "Water",
+         "conf": 96.63681,
+         "x": 267.0,
+         "y": 1182.0,
+         "w": 54.0,
+         "h": 21.0
+        },
+        {
+         "text": "4",
+         "conf": 90.366127,
+         "x": 389.0,
+         "y": 1188.0,
+         "w": 10.0,
+         "h": 15.0
+        }
+       ],
+       "text": "Ariowritsch B - Soil and Water 4"
+      },
+      {
+       "words": [
+        {
+         "text": "Oo",
+         "conf": 0.0,
+         "x": 480.0,
+         "y": 1182.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "Oo",
+     "name": "Ariowritsch B - Soil and Water 4",
+     "num_side": "R",
+     "name_voted": "Astovetsch 6 - Agroecology"
+    },
+    {
+     "line": 40,
+     "comp": 58,
+     "bbox": [
+      52,
+      1207,
+      556,
+      1232
+     ],
+     "text_bbox": [
+      0,
+      1212,
+      398,
+      1228
+     ],
+     "color": [
+      216,
+      197,
+      156
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Ariowstsch",
+         "conf": 10.887001,
+         "x": 61.0,
+         "y": 1211.0,
+         "w": 95.0,
+         "h": 18.0
+        },
+        {
+         "text": "B",
+         "conf": 90.067566,
+         "x": 162.0,
+         "y": 1212.0,
+         "w": 11.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 85.490517,
+         "x": 179.0,
+         "y": 1219.0,
+         "w": 5.0,
+         "h": 3.0
+        },
+        {
+         "text": "Soil",
+         "conf": 84.777481,
+         "x": 190.0,
+         "y": 1211.0,
+         "w": 33.0,
+         "h": 17.0
+        },
+        {
+         "text": "and",
+         "conf": 94.242317,
+         "x": 228.0,
+         "y": 1211.0,
+         "w": 35.0,
+         "h": 17.0
+        },
+        {
+         "text": "Water",
+         "conf": 94.242317,
+         "x": 266.0,
+         "y": 1212.0,
+         "w": 54.0,
+         "h": 16.0
+        },
+        {
+         "text": "s",
+         "conf": 39.401035,
+         "x": 389.0,
+         "y": 1212.0,
+         "w": 10.0,
+         "h": 17.0
+        },
+        {
+         "text": "AtiowitschB-SoilandWater",
+         "conf": 11.994087,
+         "x": 61.0,
+         "y": 1211.0,
+         "w": 338.0,
+         "h": 18.0
+        },
+        {
+         "text": "=",
+         "conf": 55.106182,
+         "x": 360.2,
+         "y": 1207.0,
+         "w": 19.0,
+         "h": 25.0
+        },
+        {
+         "text": "§",
+         "conf": 76.624512,
+         "x": 387.4,
+         "y": 1207.0,
+         "w": 10.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Ariowstsch AtiowitschB-SoilandWater B - Soil and Water = § s"
+      },
+      {
+       "words": [
+        {
+         "text": "Oo",
+         "conf": 0.0,
+         "x": 480.0,
+         "y": 1207.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "Oo",
+     "name": "Ariowstsch AtiowitschB-SoilandWater B - Soil and Water = § s",
+     "num_side": "R",
+     "name_voted": "Astovetsch 6 - Agroecology"
+    },
+    {
+     "line": 41,
+     "comp": 58,
+     "bbox": [
+      52,
+      1232,
+      556,
+      1257
+     ],
+     "text_bbox": [
+      0,
+      1237,
+      874,
+      1253
+     ],
+     "color": [
+      215,
+      226,
+      167
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Fribourg",
+         "conf": 95.287216,
+         "x": 61.0,
+         "y": 1236.0,
+         "w": 77.0,
+         "h": 21.0
+        },
+        {
+         "text": "Fribourg",
+         "conf": 63.742344,
+         "x": 61.0,
+         "y": 1236.0,
+         "w": 77.0,
+         "h": 21.0
+        }
+       ],
+       "text": "Fribourg Fribourg"
+      },
+      {
+       "words": [
+        {
+         "text": "12",
+         "conf": 59.800838,
+         "x": 382.0,
+         "y": 1237.0,
+         "w": 19.2,
+         "h": 17.0
+        }
+       ],
+       "text": "12"
+      }
+     ],
+     "room": "12",
+     "room_raw": "12",
+     "name": "Fribourg Fribourg",
+     "num_side": "R",
+     "name_voted": "Fribourg Fribourg"
+    },
+    {
+     "line": 42,
+     "comp": 58,
+     "bbox": [
+      52,
+      1257,
+      556,
+      1282
+     ],
+     "text_bbox": [
+      0,
+      1262,
+      871,
+      1278
+     ],
+     "color": [
+      241,
+      223,
+      229
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "ICA-PICA",
+         "conf": 88.572838,
+         "x": 61.0,
+         "y": 1261.0,
+         "w": 80.0,
+         "h": 17.0
+        },
+        {
+         "text": "-ICA-PICA",
+         "conf": 7.366951,
+         "x": 61.0,
+         "y": 1261.0,
+         "w": 80.0,
+         "h": 17.0
+        }
+       ],
+       "text": "ICA-PICA -ICA-PICA"
+      },
+      {
+       "words": [
+        {
+         "text": "14",
+         "conf": 96.83429,
+         "x": 382.0,
+         "y": 1262.0,
+         "w": 20.0,
+         "h": 15.0
+        }
+       ],
+       "text": "14"
+      }
+     ],
+     "room": "14",
+     "room_raw": "14",
+     "name": "ICA-PICA -ICA-PICA",
+     "num_side": "R",
+     "name_voted": "ICA-PICA -ICA-PICA"
+    },
+    {
+     "line": 43,
+     "comp": 58,
+     "bbox": [
+      52,
+      1282,
+      556,
+      1307
+     ],
+     "text_bbox": [
+      0,
+      1288,
+      914,
+      1303
+     ],
+     "color": [
+      215,
+      226,
+      167
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Fribourg",
+         "conf": 95.224083,
+         "x": 61.0,
+         "y": 1285.0,
+         "w": 77.0,
+         "h": 22.0
+        },
+        {
+         "text": "Fribourg",
+         "conf": 71.732658,
+         "x": 61.0,
+         "y": 1285.0,
+         "w": 77.0,
+         "h": 22.0
+        }
+       ],
+       "text": "Fribourg Fribourg"
+      },
+      {
+       "words": [],
+       "text": ""
+      }
+     ],
+     "room": null,
+     "room_raw": "",
+     "name": "Fribourg Fribourg",
+     "num_side": "R",
+     "name_voted": "Fribourg Fribourg"
+    },
+    {
+     "line": 44,
+     "comp": 58,
+     "bbox": [
+      52,
+      1307,
+      556,
+      1332
+     ],
+     "text_bbox": [
+      0,
+      1314,
+      398,
+      1326
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 90.188904,
+         "x": 61.0,
+         "y": 1310.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.901131,
+         "x": 203.8,
+         "y": 1307.0,
+         "w": 10.6,
+         "h": 25.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 10.798683,
+         "x": 61.0,
+         "y": 1310.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.729942,
+         "x": 204.0,
+         "y": 1307.0,
+         "w": 10.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "101",
+         "conf": 96.564705,
+         "x": 372.0,
+         "y": 1311.0,
+         "w": 29.0,
+         "h": 17.0
+        }
+       ],
+       "text": "101"
+      }
+     ],
+     "room": "101",
+     "room_raw": "101",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 45,
+     "comp": 58,
+     "bbox": [
+      52,
+      1332,
+      556,
+      1356
+     ],
+     "text_bbox": [
+      0,
+      1338,
+      402,
+      1351
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 90.839363,
+         "x": 61.0,
+         "y": 1335.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.966438,
+         "x": 203.6,
+         "y": 1334.2,
+         "w": 11.2,
+         "h": 21.8
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 0.0,
+         "x": 61.0,
+         "y": 1335.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.377609,
+         "x": 204.0,
+         "y": 1332.0,
+         "w": 12.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "110",
+         "conf": 92.902031,
+         "x": 373.0,
+         "y": 1336.0,
+         "w": 31.0,
+         "h": 16.0
+        }
+       ],
+       "text": "110"
+      }
+     ],
+     "room": "110",
+     "room_raw": "110",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 46,
+     "comp": 58,
+     "bbox": [
+      52,
+      1356,
+      556,
+      1381
+     ],
+     "text_bbox": [
+      0,
+      1362,
+      399,
+      1376
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy:",
+         "conf": 18.92028,
+         "x": 61.0,
+         "y": 1359.2,
+         "w": 84.6,
+         "h": 21.8
+        },
+        {
+         "text": "Leigh",
+         "conf": 18.92028,
+         "x": 149.2,
+         "y": 1359.2,
+         "w": 47.4,
+         "h": 21.8
+        },
+        {
+         "text": "A",
+         "conf": 93.645515,
+         "x": 203.0,
+         "y": 1360.0,
+         "w": 13.0,
+         "h": 16.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 32.908394,
+         "x": 61.0,
+         "y": 1360.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.913475,
+         "x": 204.0,
+         "y": 1356.0,
+         "w": 10.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Kennedy: Kennedy-Leigh Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "201",
+         "conf": 87.472214,
+         "x": 371.0,
+         "y": 1361.0,
+         "w": 30.0,
+         "h": 16.0
+        }
+       ],
+       "text": "201"
+      }
+     ],
+     "room": "201",
+     "room_raw": "201",
+     "name": "Kennedy: Kennedy-Leigh Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 47,
+     "comp": 58,
+     "bbox": [
+      52,
+      1381,
+      556,
+      1406
+     ],
+     "text_bbox": [
+      0,
+      1388,
+      402,
+      1400
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 90.478844,
+         "x": 61.0,
+         "y": 1381.0,
+         "w": 137.0,
+         "h": 25.0
+        },
+        {
+         "text": "A",
+         "conf": 96.812202,
+         "x": 202.0,
+         "y": 1385.0,
+         "w": 14.0,
+         "h": 15.0
+        },
+        {
+         "text": "KennedyLeighA",
+         "conf": 65.306412,
+         "x": 61.0,
+         "y": 1381.0,
+         "w": 155.0,
+         "h": 25.0
+        },
+        {
+         "text": "|",
+         "conf": 54.586655,
+         "x": 252.0,
+         "y": 1381.0,
+         "w": 29.2,
+         "h": 25.0
+        }
+       ],
+       "text": "Kennedy-Leigh KennedyLeighA A |"
+      },
+      {
+       "words": [
+        {
+         "text": "210",
+         "conf": 95.551514,
+         "x": 371.0,
+         "y": 1385.0,
+         "w": 33.0,
+         "h": 17.0
+        }
+       ],
+       "text": "210"
+      }
+     ],
+     "room": "210",
+     "room_raw": "210",
+     "name": "Kennedy-Leigh KennedyLeighA A |",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 48,
+     "comp": 58,
+     "bbox": [
+      52,
+      1406,
+      556,
+      1431
+     ],
+     "text_bbox": [
+      0,
+      1410,
+      551,
+      1428
+     ],
+     "color": [
+      157,
+      169,
+      201
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklin",
+         "conf": 95.020279,
+         "x": 61.0,
+         "y": 1407.8,
+         "w": 70.8,
+         "h": 23.2
+        },
+        {
+         "text": "Alper",
+         "conf": 95.642952,
+         "x": 139.4,
+         "y": 1407.8,
+         "w": 46.6,
+         "h": 23.2
+        },
+        {
+         "text": "Franklin",
+         "conf": 38.441483,
+         "x": 52.0,
+         "y": 1406.0,
+         "w": 79.2,
+         "h": 25.0
+        },
+        {
+         "text": "Alper",
+         "conf": 83.369194,
+         "x": 139.4,
+         "y": 1406.0,
+         "w": 46.0,
+         "h": 25.0
+        }
+       ],
+       "text": "Franklin Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "Educational",
+         "conf": 95.960457,
+         "x": 371.0,
+         "y": 1410.0,
+         "w": 107.0,
+         "h": 18.0
+        },
+        {
+         "text": "Kitchen",
+         "conf": 96.659645,
+         "x": 484.0,
+         "y": 1410.0,
+         "w": 68.0,
+         "h": 17.0
+        },
+        {
+         "text": "Educational",
+         "conf": 95.678566,
+         "x": 371.0,
+         "y": 1406.0,
+         "w": 106.4,
+         "h": 25.0
+        },
+        {
+         "text": "Kitchen",
+         "conf": 96.188057,
+         "x": 485.4,
+         "y": 1406.0,
+         "w": 66.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Educational Educational Kitchen Kitchen"
+      }
+     ],
+     "room": null,
+     "room_raw": "Educational Educational Kitchen Kitchen",
+     "name": "Franklin Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    }
+   ]
+  },
+  {
+   "x0": 52,
+   "x1": 162,
+   "title": "",
+   "header": "?) ||",
+   "category": "other",
+   "rows": [
+    {
+     "line": 50,
+     "comp": 60,
+     "bbox": [
+      52,
+      1508,
+      162,
+      1532
+     ],
+     "text_bbox": [
+      0,
+      1512,
+      410,
+      1529
+     ],
+     "color": [
+      203,
+      165,
+      67
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Entrance",
+         "conf": 95.167847,
+         "x": 59.0,
+         "y": 1513.0,
+         "w": 80.0,
+         "h": 16.0
+        },
+        {
+         "text": "Le",
+         "conf": 95.167847,
+         "x": 145.0,
+         "y": 1513.0,
+         "w": 17.0,
+         "h": 16.0
+        },
+        {
+         "text": "‘Entrance",
+         "conf": 63.69725,
+         "x": 59.0,
+         "y": 1513.0,
+         "w": 103.0,
+         "h": 16.0
+        },
+        {
+         "text": "Le",
+         "conf": 95.980583,
+         "x": 142.0,
+         "y": 1508.0,
+         "w": 20.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Entrance ‘Entrance Le Le"
+      },
+      {
+       "words": [],
+       "text": ""
+      }
+     ],
+     "room": null,
+     "room_raw": "Entrance ‘Entrance Le Le",
+     "name": "",
+     "num_side": "L",
+     "name_voted": ""
+    },
+    {
+     "line": 51,
+     "comp": 60,
+     "bbox": [
+      52,
+      1532,
+      162,
+      1557
+     ],
+     "text_bbox": [
+      0,
+      1537,
+      407,
+      1553
+     ],
+     "color": [
+      212,
+      172,
+      67
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "First",
+         "conf": 94.146545,
+         "x": 59.0,
+         "y": 1537.0,
+         "w": 37.0,
+         "h": 16.0
+        },
+        {
+         "text": "Level",
+         "conf": 92.422394,
+         "x": 103.0,
+         "y": 1537.0,
+         "w": 46.0,
+         "h": 16.0
+        },
+        {
+         "text": "First",
+         "conf": 72.832611,
+         "x": 59.0,
+         "y": 1537.0,
+         "w": 37.0,
+         "h": 16.0
+        },
+        {
+         "text": "Level",
+         "conf": 39.594467,
+         "x": 108.2,
+         "y": 1532.0,
+         "w": 52.2,
+         "h": 25.0
+        }
+       ],
+       "text": "First First Level Level"
+      },
+      {
+       "words": [],
+       "text": ""
+      }
+     ],
+     "room": null,
+     "room_raw": "First First Level Level",
+     "name": "",
+     "num_side": "L",
+     "name_voted": ""
+    },
+    {
+     "line": 52,
+     "comp": 60,
+     "bbox": [
+      52,
+      1557,
+      162,
+      1583
+     ],
+     "text_bbox": [
+      0,
+      1563,
+      410,
+      1578
+     ],
+     "color": [
+      210,
+      171,
+      67
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "First",
+         "conf": 82.938011,
+         "x": 59.0,
+         "y": 1563.0,
+         "w": 37.0,
+         "h": 15.0
+        },
+        {
+         "text": "Level",
+         "conf": 95.913185,
+         "x": 103.0,
+         "y": 1563.0,
+         "w": 46.0,
+         "h": 15.2
+        },
+        {
+         "text": "‘Fiest",
+         "conf": 45.191059,
+         "x": 52.0,
+         "y": 1557.0,
+         "w": 44.0,
+         "h": 26.0
+        },
+        {
+         "text": "Level",
+         "conf": 44.326042,
+         "x": 106.0,
+         "y": 1557.0,
+         "w": 54.4,
+         "h": 26.0
+        }
+       ],
+       "text": "‘Fiest First Level Level"
+      },
+      {
+       "words": [],
+       "text": ""
+      }
+     ],
+     "room": null,
+     "room_raw": "‘Fiest First Level Level",
+     "name": "",
+     "num_side": "L",
+     "name_voted": ""
+    }
+   ]
+  },
+  {
+   "x0": 53,
+   "x1": 558,
+   "title": "FAUT Ul PACUILYy SUEICIE RET, UVC PIC |",
+   "header": "Classsom Buecing — Classroom Bagiledanscy |",
+   "category": "classroom",
+   "rows": [
+    {
+     "line": 2,
+     "comp": 46,
+     "bbox": [
+      53,
+      198,
+      557,
+      222
+     ],
+     "text_bbox": [
+      0,
+      203,
+      862,
+      218
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklin",
+         "conf": 95.764198,
+         "x": 61.0,
+         "y": 201.0,
+         "w": 73.0,
+         "h": 18.0
+        },
+        {
+         "text": "Alper",
+         "conf": 96.250137,
+         "x": 137.0,
+         "y": 201.0,
+         "w": 50.0,
+         "h": 20.0
+        },
+        {
+         "text": "‘Franklin",
+         "conf": 53.541206,
+         "x": 53.0,
+         "y": 198.0,
+         "w": 78.0,
+         "h": 24.0
+        },
+        {
+         "text": "Alper",
+         "conf": 96.220627,
+         "x": 139.0,
+         "y": 198.0,
+         "w": 48.0,
+         "h": 24.0
+        }
+       ],
+       "text": "‘Franklin Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "1",
+         "conf": 75.170944,
+         "x": 366.0,
+         "y": 205.0,
+         "w": 6.0,
+         "h": 15.0
+        }
+       ],
+       "text": "1"
+      }
+     ],
+     "room": "1",
+     "room_raw": "1",
+     "name": "‘Franklin Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 3,
+     "comp": 46,
+     "bbox": [
+      53,
+      222,
+      557,
+      247
+     ],
+     "text_bbox": [
+      0,
+      227,
+      861,
+      243
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklin",
+         "conf": 90.960609,
+         "x": 61.0,
+         "y": 226.0,
+         "w": 73.0,
+         "h": 17.0
+        },
+        {
+         "text": "Alper",
+         "conf": 94.481361,
+         "x": 137.0,
+         "y": 226.0,
+         "w": 49.0,
+         "h": 20.0
+        },
+        {
+         "text": "Franklin",
+         "conf": 55.165451,
+         "x": 61.0,
+         "y": 222.0,
+         "w": 71.2,
+         "h": 25.0
+        },
+        {
+         "text": "Alper",
+         "conf": 94.25087,
+         "x": 140.4,
+         "y": 222.0,
+         "w": 45.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Franklin Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "2",
+         "conf": 96.529099,
+         "x": 365.0,
+         "y": 229.0,
+         "w": 9.2,
+         "h": 17.0
+        }
+       ],
+       "text": "2"
+      }
+     ],
+     "room": "2",
+     "room_raw": "2",
+     "name": "Franklin Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 4,
+     "comp": 46,
+     "bbox": [
+      53,
+      247,
+      557,
+      272
+     ],
+     "text_bbox": [
+      0,
+      252,
+      862,
+      268
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklen",
+         "conf": 61.046371,
+         "x": 61.0,
+         "y": 251.0,
+         "w": 73.0,
+         "h": 17.0
+        },
+        {
+         "text": "Alper",
+         "conf": 91.459106,
+         "x": 137.0,
+         "y": 251.0,
+         "w": 50.0,
+         "h": 20.0
+        },
+        {
+         "text": "Franklin",
+         "conf": 53.584972,
+         "x": 61.0,
+         "y": 247.0,
+         "w": 71.2,
+         "h": 25.0
+        },
+        {
+         "text": "Alper",
+         "conf": 95.874054,
+         "x": 140.4,
+         "y": 247.0,
+         "w": 46.0,
+         "h": 25.0
+        }
+       ],
+       "text": "Franklen Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "3",
+         "conf": 96.491684,
+         "x": 365.0,
+         "y": 254.0,
+         "w": 9.0,
+         "h": 16.0
+        }
+       ],
+       "text": "3"
+      }
+     ],
+     "room": "3",
+     "room_raw": "3",
+     "name": "Franklen Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 5,
+     "comp": 46,
+     "bbox": [
+      53,
+      272,
+      557,
+      297
+     ],
+     "text_bbox": [
+      0,
+      276,
+      998,
+      293
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklin",
+         "conf": 82.618149,
+         "x": 61.0,
+         "y": 275.0,
+         "w": 73.0,
+         "h": 18.0
+        },
+        {
+         "text": "Alper",
+         "conf": 94.756447,
+         "x": 138.0,
+         "y": 275.0,
+         "w": 49.0,
+         "h": 21.0
+        },
+        {
+         "text": "Franklin",
+         "conf": 62.097557,
+         "x": 53.0,
+         "y": 272.0,
+         "w": 77.2,
+         "h": 25.0
+        },
+        {
+         "text": "Alper",
+         "conf": 95.166367,
+         "x": 140.4,
+         "y": 272.0,
+         "w": 46.0,
+         "h": 25.0
+        }
+       ],
+       "text": "Franklin Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "5",
+         "conf": 95.499977,
+         "x": 365.0,
+         "y": 278.0,
+         "w": 9.0,
+         "h": 17.0
+        }
+       ],
+       "text": "5"
+      }
+     ],
+     "room": "5",
+     "room_raw": "5",
+     "name": "Franklin Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 6,
+     "comp": 46,
+     "bbox": [
+      53,
+      297,
+      557,
+      321
+     ],
+     "text_bbox": [
+      0,
+      303,
+      373,
+      316
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Franklin",
+         "conf": 90.954895,
+         "x": 61.0,
+         "y": 300.0,
+         "w": 73.0,
+         "h": 17.0
+        },
+        {
+         "text": "Alper",
+         "conf": 95.757477,
+         "x": 138.0,
+         "y": 300.0,
+         "w": 49.0,
+         "h": 20.0
+        },
+        {
+         "text": "Franklin",
+         "conf": 63.651772,
+         "x": 61.0,
+         "y": 297.0,
+         "w": 72.0,
+         "h": 24.0
+        },
+        {
+         "text": "Alper",
+         "conf": 96.441406,
+         "x": 141.0,
+         "y": 297.0,
+         "w": 46.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Franklin Franklin Alper Alper"
+      },
+      {
+       "words": [
+        {
+         "text": "6",
+         "conf": 95.612137,
+         "x": 364.0,
+         "y": 303.0,
+         "w": 12.0,
+         "h": 17.0
+        }
+       ],
+       "text": "6"
+      }
+     ],
+     "room": "6",
+     "room_raw": "6",
+     "name": "Franklin Franklin Alper Alper",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 7,
+     "comp": 46,
+     "bbox": [
+      53,
+      321,
+      557,
+      346
+     ],
+     "text_bbox": [
+      0,
+      327,
+      373,
+      341
+     ],
+     "color": [
+      241,
+      223,
+      229
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "ICA-PICA",
+         "conf": 45.925716,
+         "x": 61.0,
+         "y": 325.0,
+         "w": 81.0,
+         "h": 17.0
+        },
+        {
+         "text": "KCA-PICA",
+         "conf": 43.018955,
+         "x": 61.0,
+         "y": 325.0,
+         "w": 81.0,
+         "h": 17.0
+        }
+       ],
+       "text": "ICA-PICA KCA-PICA"
+      },
+      {
+       "words": [
+        {
+         "text": "7",
+         "conf": 82.742279,
+         "x": 365.0,
+         "y": 328.0,
+         "w": 10.0,
+         "h": 16.0
+        }
+       ],
+       "text": "7"
+      }
+     ],
+     "room": "7",
+     "room_raw": "7",
+     "name": "ICA-PICA KCA-PICA",
+     "num_side": "R",
+     "name_voted": "ICA-PICA KCA-PICA"
+    },
+    {
+     "line": 8,
+     "comp": 46,
+     "bbox": [
+      53,
+      346,
+      557,
+      372
+     ],
+     "text_bbox": [
+      0,
+      350,
+      1014,
+      368
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 79.488029,
+         "x": 61.0,
+         "y": 349.0,
+         "w": 138.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.64328,
+         "x": 203.0,
+         "y": 350.0,
+         "w": 14.0,
+         "h": 16.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 43.571987,
+         "x": 61.0,
+         "y": 349.0,
+         "w": 156.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 91.832985,
+         "x": 204.6,
+         "y": 346.0,
+         "w": 11.0,
+         "h": 26.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "g",
+         "conf": 50.665474,
+         "x": 364.0,
+         "y": 353.0,
+         "w": 12.0,
+         "h": 16.0
+        },
+        {
+         "text": "BSB",
+         "conf": 44.229065,
+         "x": 364.0,
+         "y": 353.0,
+         "w": 12.0,
+         "h": 16.0
+        }
+       ],
+       "text": "g BSB"
+      }
+     ],
+     "room": null,
+     "room_raw": "g BSB",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 9,
+     "comp": 46,
+     "bbox": [
+      53,
+      372,
+      557,
+      398
+     ],
+     "text_bbox": [
+      0,
+      378,
+      872,
+      395
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 84.04583,
+         "x": 62.0,
+         "y": 375.0,
+         "w": 137.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.89624,
+         "x": 203.0,
+         "y": 376.0,
+         "w": 14.0,
+         "h": 16.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 15.879623,
+         "x": 62.0,
+         "y": 375.0,
+         "w": 155.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.860512,
+         "x": 204.6,
+         "y": 372.0,
+         "w": 11.0,
+         "h": 26.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "‘",
+         "conf": 85.602501,
+         "x": 368.0,
+         "y": 380.0,
+         "w": 4.0,
+         "h": 5.0
+        },
+        {
+         "text": "9",
+         "conf": 63.144363,
+         "x": 364.0,
+         "y": 377.0,
+         "w": 12.0,
+         "h": 17.0
+        }
+       ],
+       "text": "9 ‘"
+      }
+     ],
+     "room": null,
+     "room_raw": "9 ‘",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 10,
+     "comp": 46,
+     "bbox": [
+      53,
+      398,
+      557,
+      422
+     ],
+     "text_bbox": [
+      0,
+      402,
+      873,
+      417
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 88.619888,
+         "x": 62.0,
+         "y": 400.0,
+         "w": 137.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.702263,
+         "x": 203.0,
+         "y": 400.0,
+         "w": 14.0,
+         "h": 16.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 19.354111,
+         "x": 62.0,
+         "y": 400.0,
+         "w": 155.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 95.730957,
+         "x": 205.0,
+         "y": 398.0,
+         "w": 12.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "10",
+         "conf": 93.929199,
+         "x": 367.0,
+         "y": 402.0,
+         "w": 20.0,
+         "h": 17.0
+        }
+       ],
+       "text": "10"
+      }
+     ],
+     "room": "10",
+     "room_raw": "10",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 11,
+     "comp": 46,
+     "bbox": [
+      53,
+      422,
+      557,
+      447
+     ],
+     "text_bbox": [
+      0,
+      427,
+      872,
+      442
+     ],
+     "color": [
+      253,
+      248,
+      194
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 86.778099,
+         "x": 62.0,
+         "y": 425.0,
+         "w": 137.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.945061,
+         "x": 203.0,
+         "y": 425.0,
+         "w": 14.0,
+         "h": 16.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 0.0,
+         "x": 62.0,
+         "y": 425.0,
+         "w": 155.0,
+         "h": 21.0
+        },
+        {
+         "text": "A",
+         "conf": 96.646523,
+         "x": 205.0,
+         "y": 422.0,
+         "w": 10.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "11",
+         "conf": 91.752464,
+         "x": 367.0,
+         "y": 427.0,
+         "w": 17.0,
+         "h": 16.0
+        }
+       ],
+       "text": "11"
+      }
+     ],
+     "room": "11",
+     "room_raw": "11",
+     "name": "Kennedy-Leigh Kennedy-Leigh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh A A"
+    },
+    {
+     "line": 12,
+     "comp": 46,
+     "bbox": [
+      53,
+      447,
+      557,
+      473
+     ],
+     "text_bbox": [
+      0,
+      451,
+      936,
+      470
+     ],
+     "color": [
+      251,
+      247,
+      193
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Lesgh",
+         "conf": 59.036461,
+         "x": 62.0,
+         "y": 449.0,
+         "w": 137.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.070305,
+         "x": 203.0,
+         "y": 450.0,
+         "w": 14.0,
+         "h": 15.0
+        },
+        {
+         "text": "-Kennedy-Letgh",
+         "conf": 0.0,
+         "x": 62.0,
+         "y": 449.0,
+         "w": 155.0,
+         "h": 22.0
+        },
+        {
+         "text": "A",
+         "conf": 96.722832,
+         "x": 204.6,
+         "y": 447.0,
+         "w": 11.0,
+         "h": 26.0
+        }
+       ],
+       "text": "Kennedy-Lesgh -Kennedy-Letgh A A"
+      },
+      {
+       "words": [
+        {
+         "text": "Soundproof",
+         "conf": 96.140068,
+         "x": 365.0,
+         "y": 451.0,
+         "w": 110.0,
+         "h": 21.0
+        },
+        {
+         "text": "Room",
+         "conf": 95.857239,
+         "x": 480.0,
+         "y": 451.0,
+         "w": 52.0,
+         "h": 17.0
+        },
+        {
+         "text": "Soundproof",
+         "conf": 95.089401,
+         "x": 365.0,
+         "y": 447.0,
+         "w": 110.0,
+         "h": 26.0
+        },
+        {
+         "text": "Room",
+         "conf": 13.963203,
+         "x": 486.2,
+         "y": 447.0,
+         "w": 45.8,
+         "h": 26.0
+        }
+       ],
+       "text": "Soundproof Soundproof Room Room"
+      }
+     ],
+     "room": null,
+     "room_raw": "Soundproof Soundproof Room Room",
+     "name": "Kennedy-Lesgh -Kennedy-Letgh A A",
+     "num_side": "R",
+     "name_voted": "Kennedy-Lesgh -Kennedy-Letgh A A"
+    },
+    {
+     "line": 13,
+     "comp": 46,
+     "bbox": [
+      53,
+      473,
+      557,
+      498
+     ],
+     "text_bbox": [
+      0,
+      476,
+      959,
+      495
+     ],
+     "color": [
+      213,
+      193,
+      211
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Abrahams",
+         "conf": 94.303673,
+         "x": 61.0,
+         "y": 474.0,
+         "w": 92.0,
+         "h": 18.0
+        },
+        {
+         "text": "Auditorium",
+         "conf": 95.151474,
+         "x": 158.0,
+         "y": 474.0,
+         "w": 104.0,
+         "h": 17.0
+        },
+        {
+         "text": "Abrahams",
+         "conf": 43.808014,
+         "x": 53.0,
+         "y": 473.0,
+         "w": 96.0,
+         "h": 25.0
+        },
+        {
+         "text": "Auditorium",
+         "conf": 95.300758,
+         "x": 159.2,
+         "y": 473.0,
+         "w": 102.2,
+         "h": 25.0
+        }
+       ],
+       "text": "Abrahams Abrahams Auditorium Auditorium"
+      },
+      {
+       "words": [
+        {
+         "text": "15",
+         "conf": 71.418777,
+         "x": 367.0,
+         "y": 476.0,
+         "w": 19.2,
+         "h": 17.0
+        }
+       ],
+       "text": "15"
+      }
+     ],
+     "room": "15",
+     "room_raw": "15",
+     "name": "Abrahams Abrahams Auditorium Auditorium",
+     "num_side": "R",
+     "name_voted": "Franklin Franklin Alper Alper"
+    },
+    {
+     "line": 14,
+     "comp": 46,
+     "bbox": [
+      53,
+      498,
+      557,
+      522
+     ],
+     "text_bbox": [
+      0,
+      501,
+      928,
+      520
+     ],
+     "color": [
+      241,
+      223,
+      229
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "ICA-PICA",
+         "conf": 90.783356,
+         "x": 62.0,
+         "y": 499.0,
+         "w": 81.0,
+         "h": 17.0
+        },
+        {
+         "text": "-ICA-PICA",
+         "conf": 3.096397,
+         "x": 62.0,
+         "y": 499.0,
+         "w": 81.0,
+         "h": 17.0
+        }
+       ],
+       "text": "ICA-PICA -ICA-PICA"
+      },
+      {
+       "words": [
+        {
+         "text": "19",
+         "conf": 93.810158,
+         "x": 367.0,
+         "y": 501.0,
+         "w": 20.0,
+         "h": 16.0
+        }
+       ],
+       "text": "19"
+      }
+     ],
+     "room": "19",
+     "room_raw": "19",
+     "name": "ICA-PICA -ICA-PICA",
+     "num_side": "R",
+     "name_voted": "ICA-PICA KCA-PICA"
+    },
+    {
+     "line": 15,
+     "comp": 46,
+     "bbox": [
+      53,
+      522,
+      557,
+      547
+     ],
+     "text_bbox": [
+      0,
+      526,
+      985,
+      543
+     ],
+     "color": [
+      242,
+      223,
+      229
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "ICA-PICA",
+         "conf": 91.567795,
+         "x": 62.0,
+         "y": 523.0,
+         "w": 81.0,
+         "h": 17.0
+        },
+        {
+         "text": "-ICA-PICA",
+         "conf": 2.505959,
+         "x": 62.0,
+         "y": 523.0,
+         "w": 81.0,
+         "h": 17.0
+        }
+       ],
+       "text": "ICA-PICA -ICA-PICA"
+      },
+      {
+       "words": [
+        {
+         "text": "20",
+         "conf": 83.015152,
+         "x": 365.0,
+         "y": 526.0,
+         "w": 22.0,
+         "h": 16.0
+        }
+       ],
+       "text": "20"
+      }
+     ],
+     "room": "20",
+     "room_raw": "20",
+     "name": "ICA-PICA -ICA-PICA",
+     "num_side": "R",
+     "name_voted": "ICA-PICA -ICA-PICA"
+    },
+    {
+     "line": 16,
+     "comp": 53,
+     "bbox": [
+      54,
+      548,
+      556,
+      571
+     ],
+     "text_bbox": [
+      0,
+      551,
+      948,
+      569
+     ],
+     "color": [
+      194,
+      210,
+      223
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Auditorium",
+         "conf": 93.696945,
+         "x": 61.0,
+         "y": 548.0,
+         "w": 104.0,
+         "h": 18.0
+        },
+        {
+         "text": "Auditorium",
+         "conf": 44.73349,
+         "x": 61.0,
+         "y": 548.0,
+         "w": 104.0,
+         "h": 18.0
+        }
+       ],
+       "text": "Auditorium Auditorium"
+      },
+      {
+       "words": [
+        {
+         "text": "Ariovntsch",
+         "conf": 52.257935,
+         "x": 364.0,
+         "y": 550.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "Ariowtsch",
+         "conf": 67.564056,
+         "x": 364.0,
+         "y": 550.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "ts",
+         "conf": 41.572701,
+         "x": 517.2,
+         "y": 548.0,
+         "w": 38.6,
+         "h": 23.0
+        }
+       ],
+       "text": "Ariovntsch Ariowtsch ts"
+      }
+     ],
+     "room": null,
+     "room_raw": "Ariovntsch Ariowtsch ts",
+     "name": "Auditorium Auditorium",
+     "num_side": "R",
+     "name_voted": "Auditorium Auditorium"
+    },
+    {
+     "line": 17,
+     "comp": 53,
+     "bbox": [
+      54,
+      571,
+      556,
+      595
+     ],
+     "text_bbox": [
+      0,
+      575,
+      1008,
+      590
+     ],
+     "color": [
+      212,
+      233,
+      241
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Plant",
+         "conf": 92.946472,
+         "x": 62.0,
+         "y": 573.0,
+         "w": 45.0,
+         "h": 17.0
+        },
+        {
+         "text": "Institute",
+         "conf": 80.5336,
+         "x": 114.0,
+         "y": 574.0,
+         "w": 75.0,
+         "h": 17.0
+        },
+        {
+         "text": "A",
+         "conf": 95.87674,
+         "x": 194.0,
+         "y": 574.0,
+         "w": 13.0,
+         "h": 15.0
+        },
+        {
+         "text": "Plant",
+         "conf": 68.594215,
+         "x": 62.0,
+         "y": 571.0,
+         "w": 42.0,
+         "h": 24.0
+        },
+        {
+         "text": "Institute",
+         "conf": 83.229553,
+         "x": 112.0,
+         "y": 571.0,
+         "w": 76.0,
+         "h": 24.0
+        },
+        {
+         "text": "A",
+         "conf": 96.03656,
+         "x": 196.0,
+         "y": 574.0,
+         "w": 10.0,
+         "h": 15.0
+        }
+       ],
+       "text": "Plant Plant Institute Institute A A"
+      },
+      {
+       "words": [
+        {
+         "text": "Citron",
+         "conf": 95.436752,
+         "x": 364.0,
+         "y": 575.0,
+         "w": 57.0,
+         "h": 16.0
+        },
+        {
+         "text": "Classroom",
+         "conf": 87.471642,
+         "x": 425.0,
+         "y": 575.0,
+         "w": 95.0,
+         "h": 16.0
+        },
+        {
+         "text": "Citron",
+         "conf": 0.0,
+         "x": 364.0,
+         "y": 571.0,
+         "w": 58.0,
+         "h": 24.0
+        },
+        {
+         "text": "Classroom",
+         "conf": 0.0,
+         "x": 426.0,
+         "y": 571.0,
+         "w": 96.0,
+         "h": 24.0
+        },
+        {
+         "text": "|",
+         "conf": 61.007507,
+         "x": 540.0,
+         "y": 571.0,
+         "w": 16.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Citron Citron Classroom Classroom |"
+      }
+     ],
+     "room": null,
+     "room_raw": "Citron Citron Classroom Classroom |",
+     "name": "Plant Plant Institute Institute A A",
+     "num_side": "R",
+     "name_voted": "Plant Plant Institute Institute A A"
+    },
+    {
+     "line": 18,
+     "comp": 53,
+     "bbox": [
+      54,
+      595,
+      556,
+      620
+     ],
+     "text_bbox": [
+      0,
+      600,
+      939,
+      616
+     ],
+     "color": [
+      212,
+      233,
+      242
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Piant",
+         "conf": 74.908142,
+         "x": 62.0,
+         "y": 598.0,
+         "w": 46.0,
+         "h": 16.0
+        },
+        {
+         "text": "institute",
+         "conf": 50.454491,
+         "x": 114.0,
+         "y": 599.0,
+         "w": 75.0,
+         "h": 15.0
+        },
+        {
+         "text": "A",
+         "conf": 96.892868,
+         "x": 194.0,
+         "y": 599.0,
+         "w": 14.0,
+         "h": 15.0
+        },
+        {
+         "text": "‘Plant",
+         "conf": 66.658165,
+         "x": 54.0,
+         "y": 595.0,
+         "w": 50.0,
+         "h": 25.0
+        },
+        {
+         "text": "Institute",
+         "conf": 85.700485,
+         "x": 112.2,
+         "y": 595.0,
+         "w": 76.8,
+         "h": 25.0
+        },
+        {
+         "text": "A",
+         "conf": 96.769463,
+         "x": 197.6,
+         "y": 599.0,
+         "w": 10.4,
+         "h": 15.0
+        }
+       ],
+       "text": "‘Plant Piant Institute institute A A"
+      },
+      {
+       "words": [
+        {
+         "text": "Zimen",
+         "conf": 92.319107,
+         "x": 365.0,
+         "y": 599.0,
+         "w": 58.0,
+         "h": 17.0
+        },
+        {
+         "text": "Hall",
+         "conf": 94.392616,
+         "x": 429.0,
+         "y": 599.0,
+         "w": 34.0,
+         "h": 17.0
+        },
+        {
+         "text": "ZimenHall",
+         "conf": 90.514282,
+         "x": 365.0,
+         "y": 599.0,
+         "w": 98.0,
+         "h": 17.0
+        },
+        {
+         "text": "ts",
+         "conf": 32.288284,
+         "x": 517.0,
+         "y": 595.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Zimen ZimenHall Hall ts"
+      }
+     ],
+     "room": null,
+     "room_raw": "Zimen ZimenHall Hall ts",
+     "name": "‘Plant Piant Institute institute A A",
+     "num_side": "R",
+     "name_voted": "‘Plant Piant Institute institute A A"
+    },
+    {
+     "line": 19,
+     "comp": 56,
+     "bbox": [
+      53,
+      633,
+      558,
+      663
+     ],
+     "text_bbox": [
+      0,
+      624,
+      863,
+      667
+     ],
+     "color": [
+      195,
+      88,
+      88
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Cahing",
+         "conf": 37.076817,
+         "x": 62.0,
+         "y": 633.0,
+         "w": 120.0,
+         "h": 30.0
+        }
+       ],
+       "text": "Cahing"
+      },
+      {
+       "words": [
+        {
+         "text": "Santina",
+         "conf": 19.626556,
+         "x": 365.0,
+         "y": 633.0,
+         "w": 75.0,
+         "h": 30.0
+        },
+        {
+         "text": "Racin",
+         "conf": 0.0,
+         "x": 448.0,
+         "y": 648.2,
+         "w": 52.0,
+         "h": 14.8
+        },
+        {
+         "text": "Muniien",
+         "conf": 0.0,
+         "x": 365.0,
+         "y": 633.0,
+         "w": 75.0,
+         "h": 30.0
+        },
+        {
+         "text": "aan",
+         "conf": 33.309303,
+         "x": 457.4,
+         "y": 649.0,
+         "w": 42.6,
+         "h": 14.0
+        }
+       ],
+       "text": "Santina Muniien Racin aan"
+      }
+     ],
+     "room": null,
+     "room_raw": "Santina Muniien Racin aan",
+     "name": "Cahing",
+     "num_side": "R",
+     "name_voted": "Cahing"
+    },
+    {
+     "line": 20,
+     "comp": 56,
+     "bbox": [
+      53,
+      663,
+      558,
+      699
+     ],
+     "text_bbox": [
+      0,
+      674,
+      394,
+      688
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 86.41394,
+         "x": 62.0,
+         "y": 672.0,
+         "w": 137.0,
+         "h": 27.0
+        },
+        {
+         "text": "B",
+         "conf": 91.649521,
+         "x": 205.0,
+         "y": 672.0,
+         "w": 6.2,
+         "h": 27.0
+        },
+        {
+         "text": "-",
+         "conf": 91.649521,
+         "x": 222.0,
+         "y": 680.0,
+         "w": 4.2,
+         "h": 3.0
+        },
+        {
+         "text": "Librar",
+         "conf": 36.767754,
+         "x": 233.0,
+         "y": 672.0,
+         "w": 50.0,
+         "h": 27.0
+        },
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 5.433823,
+         "x": 62.0,
+         "y": 672.0,
+         "w": 221.0,
+         "h": 27.0
+        },
+        {
+         "text": "6",
+         "conf": 78.508759,
+         "x": 203.0,
+         "y": 663.0,
+         "w": 6.0,
+         "h": 36.0
+        },
+        {
+         "text": "-",
+         "conf": 90.69722,
+         "x": 221.0,
+         "y": 663.0,
+         "w": 6.0,
+         "h": 36.0
+        },
+        {
+         "text": "Libra",
+         "conf": 92.392448,
+         "x": 236.0,
+         "y": 663.0,
+         "w": 45.0,
+         "h": 36.0
+        }
+       ],
+       "text": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+      },
+      {
+       "words": [
+        {
+         "text": "wary",
+         "conf": 82.892876,
+         "x": 253.0,
+         "y": 676.0,
+         "w": 43.0,
+         "h": 17.0
+        },
+        {
+         "text": "101",
+         "conf": 92.253944,
+         "x": 368.0,
+         "y": 675.0,
+         "w": 28.0,
+         "h": 17.0
+        }
+       ],
+       "text": "wary 101"
+      }
+     ],
+     "room": null,
+     "room_raw": "wary 101",
+     "name": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 21,
+     "comp": 56,
+     "bbox": [
+      53,
+      699,
+      558,
+      736
+     ],
+     "text_bbox": [
+      0,
+      696,
+      981,
+      740
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "oplalene",
+         "conf": 0.0,
+         "x": 61.2,
+         "y": 699.0,
+         "w": 68.0,
+         "h": 37.0
+        },
+        {
+         "text": "digit",
+         "conf": 0.0,
+         "x": 138.2,
+         "y": 699.0,
+         "w": 60.8,
+         "h": 37.0
+        },
+        {
+         "text": ":",
+         "conf": 13.203217,
+         "x": 222.0,
+         "y": 705.0,
+         "w": 6.0,
+         "h": 28.0
+        },
+        {
+         "text": "preeatd",
+         "conf": 0.0,
+         "x": 233.0,
+         "y": 699.0,
+         "w": 64.0,
+         "h": 37.0
+        },
+        {
+         "text": "a",
+         "conf": 10.136948,
+         "x": 367.0,
+         "y": 700.0,
+         "w": 30.0,
+         "h": 36.0
+        },
+        {
+         "text": "eee",
+         "conf": 0.0,
+         "x": 62.0,
+         "y": 699.0,
+         "w": 154.0,
+         "h": 37.0
+        },
+        {
+         "text": "tie,",
+         "conf": 55.872002,
+         "x": 231.8,
+         "y": 699.0,
+         "w": 65.2,
+         "h": 37.0
+        },
+        {
+         "text": "Ce",
+         "conf": 18.81794,
+         "x": 367.0,
+         "y": 700.0,
+         "w": 31.0,
+         "h": 36.0
+        }
+       ],
+       "text": "oplalene eee digit : tie, preeatd a Ce"
+      },
+      {
+       "words": [
+        {
+         "text": "oO",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 699.0,
+         "w": 18.6,
+         "h": 37.0
+        }
+       ],
+       "text": "oO"
+      }
+     ],
+     "room": "00",
+     "room_raw": "oO",
+     "name": "oplalene eee digit : tie, preeatd a Ce",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 22,
+     "comp": 56,
+     "bbox": [
+      53,
+      736,
+      558,
+      767
+     ],
+     "text_bbox": [
+      0,
+      745,
+      987,
+      763
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh®-Library",
+         "conf": 47.774796,
+         "x": 62.0,
+         "y": 736.0,
+         "w": 235.0,
+         "h": 31.0
+        },
+        {
+         "text": "«104",
+         "conf": 32.376717,
+         "x": 368.0,
+         "y": 736.0,
+         "w": 31.0,
+         "h": 30.0
+        },
+        {
+         "text": "Kennedy-Leigh6-Library",
+         "conf": 23.158752,
+         "x": 62.0,
+         "y": 736.0,
+         "w": 337.0,
+         "h": 31.0
+        },
+        {
+         "text": "104",
+         "conf": 51.199795,
+         "x": 344.8,
+         "y": 736.0,
+         "w": 54.2,
+         "h": 31.0
+        }
+       ],
+       "text": "Kennedy-Leigh®-Library Kennedy-Leigh6-Library 104 «104"
+      },
+      {
+       "words": [
+        {
+         "text": "OO",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 736.0,
+         "w": 15.6,
+         "h": 31.0
+        }
+       ],
+       "text": "OO"
+      }
+     ],
+     "room": "00",
+     "room_raw": "OO",
+     "name": "Kennedy-Leigh®-Library Kennedy-Leigh6-Library 104 «104",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 23,
+     "comp": 56,
+     "bbox": [
+      53,
+      767,
+      558,
+      793
+     ],
+     "text_bbox": [
+      0,
+      773,
+      673,
+      788
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 90.619736,
+         "x": 62.0,
+         "y": 771.0,
+         "w": 138.0,
+         "h": 21.0
+        },
+        {
+         "text": "B",
+         "conf": 75.467255,
+         "x": 205.0,
+         "y": 771.0,
+         "w": 11.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 90.876556,
+         "x": 222.0,
+         "y": 779.0,
+         "w": 6.0,
+         "h": 4.0
+        },
+        {
+         "text": "Library",
+         "conf": 96.096718,
+         "x": 233.0,
+         "y": 771.0,
+         "w": 64.0,
+         "h": 21.0
+        },
+        {
+         "text": "105",
+         "conf": 95.541214,
+         "x": 368.0,
+         "y": 774.0,
+         "w": 30.0,
+         "h": 16.0
+        }
+       ],
+       "text": "Kennedy-Leigh B - Library 105"
+      },
+      {
+       "words": [
+        {
+         "text": "Oe",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 767.0,
+         "w": 76.0,
+         "h": 26.0
+        }
+       ],
+       "text": "Oe"
+      }
+     ],
+     "room": "0E",
+     "room_raw": "Oe",
+     "name": "Kennedy-Leigh B - Library 105",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 24,
+     "comp": 56,
+     "bbox": [
+      53,
+      793,
+      558,
+      818
+     ],
+     "text_bbox": [
+      0,
+      798,
+      684,
+      814
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 81.074806,
+         "x": 62.0,
+         "y": 796.0,
+         "w": 138.0,
+         "h": 21.0
+        },
+        {
+         "text": "8",
+         "conf": 92.893333,
+         "x": 205.0,
+         "y": 796.0,
+         "w": 11.0,
+         "h": 17.0
+        },
+        {
+         "text": "-",
+         "conf": 90.693077,
+         "x": 223.0,
+         "y": 804.0,
+         "w": 4.0,
+         "h": 4.0
+        },
+        {
+         "text": "Library",
+         "conf": 96.371033,
+         "x": 233.0,
+         "y": 795.0,
+         "w": 64.0,
+         "h": 22.0
+        },
+        {
+         "text": "106",
+         "conf": 96.959991,
+         "x": 367.0,
+         "y": 799.0,
+         "w": 32.0,
+         "h": 16.0
+        }
+       ],
+       "text": "Kennedy-Leigh 8 - Library 106"
+      },
+      {
+       "words": [
+        {
+         "text": "Oo",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 793.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "Oo",
+     "name": "Kennedy-Leigh 8 - Library 106",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 25,
+     "comp": 56,
+     "bbox": [
+      53,
+      818,
+      558,
+      843
+     ],
+     "text_bbox": [
+      0,
+      822,
+      819,
+      840
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 88.638229,
+         "x": 62.0,
+         "y": 820.0,
+         "w": 138.0,
+         "h": 22.0
+        },
+        {
+         "text": "8",
+         "conf": 92.616386,
+         "x": 205.0,
+         "y": 821.0,
+         "w": 11.0,
+         "h": 17.0
+        },
+        {
+         "text": "-",
+         "conf": 92.576897,
+         "x": 222.0,
+         "y": 828.0,
+         "w": 6.0,
+         "h": 4.0
+        },
+        {
+         "text": "Library",
+         "conf": 96.923218,
+         "x": 233.0,
+         "y": 820.0,
+         "w": 64.0,
+         "h": 21.0
+        },
+        {
+         "text": "108",
+         "conf": 79.92009,
+         "x": 368.0,
+         "y": 823.0,
+         "w": 31.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Kennedy-Leigh 8 - Library 108"
+      },
+      {
+       "words": [
+        {
+         "text": "Oo",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 818.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "Oo",
+     "name": "Kennedy-Leigh 8 - Library 108",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 26,
+     "comp": 56,
+     "bbox": [
+      53,
+      843,
+      558,
+      868
+     ],
+     "text_bbox": [
+      0,
+      847,
+      813,
+      864
+     ],
+     "color": [
+      239,
+      215,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kennedy-Leigh",
+         "conf": 89.216461,
+         "x": 62.0,
+         "y": 845.0,
+         "w": 138.0,
+         "h": 21.0
+        },
+        {
+         "text": "B",
+         "conf": 92.362495,
+         "x": 202.8,
+         "y": 843.8,
+         "w": 8.0,
+         "h": 23.6
+        },
+        {
+         "text": "-",
+         "conf": 92.362495,
+         "x": 222.0,
+         "y": 854.0,
+         "w": 6.0,
+         "h": 3.0
+        },
+        {
+         "text": "Library",
+         "conf": 96.69313,
+         "x": 234.0,
+         "y": 845.0,
+         "w": 63.0,
+         "h": 21.0
+        },
+        {
+         "text": "109",
+         "conf": 95.82222,
+         "x": 368.0,
+         "y": 848.0,
+         "w": 31.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Kennedy-Leigh B - Library 109"
+      },
+      {
+       "words": [
+        {
+         "text": "Oo",
+         "conf": 0.0,
+         "x": 482.0,
+         "y": 843.0,
+         "w": 37.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "Oo",
+     "name": "Kennedy-Leigh B - Library 109",
+     "num_side": "R",
+     "name_voted": "Kennedy-Leigh Kennedy-Leigh 6 B - - Librar Libra"
+    },
+    {
+     "line": 27,
+     "comp": 56,
+     "bbox": [
+      53,
+      868,
+      558,
+      892
+     ],
+     "text_bbox": [
+      0,
+      872,
+      794,
+      889
+     ],
+     "color": [
+      217,
+      197,
+      183
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Across",
+         "conf": 95.618988,
+         "x": 62.0,
+         "y": 870.0,
+         "w": 59.0,
+         "h": 17.0
+        },
+        {
+         "text": "Library",
+         "conf": 95.458321,
+         "x": 127.0,
+         "y": 870.0,
+         "w": 63.0,
+         "h": 21.0
+        },
+        {
+         "text": "budding",
+         "conf": 68.272736,
+         "x": 196.0,
+         "y": 870.0,
+         "w": 75.0,
+         "h": 21.0
+        },
+        {
+         "text": "Across",
+         "conf": 0.0,
+         "x": 53.0,
+         "y": 868.0,
+         "w": 68.0,
+         "h": 24.0
+        },
+        {
+         "text": "Library",
+         "conf": 95.262711,
+         "x": 129.0,
+         "y": 868.0,
+         "w": 60.0,
+         "h": 24.0
+        },
+        {
+         "text": "budding",
+         "conf": 54.650059,
+         "x": 199.0,
+         "y": 868.0,
+         "w": 72.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Across Across Library Library budding budding"
+      },
+      {
+       "words": [
+        {
+         "text": "Myrtus",
+         "conf": 85.739784,
+         "x": 365.0,
+         "y": 873.0,
+         "w": 64.0,
+         "h": 19.0
+        },
+        {
+         "text": "Class/Shelter",
+         "conf": 91.171463,
+         "x": 434.0,
+         "y": 872.0,
+         "w": 118.0,
+         "h": 17.0
+        },
+        {
+         "text": "Myrtus",
+         "conf": 75.314896,
+         "x": 365.0,
+         "y": 868.0,
+         "w": 62.0,
+         "h": 24.0
+        },
+        {
+         "text": "Class/Shelter",
+         "conf": 87.665558,
+         "x": 437.0,
+         "y": 868.0,
+         "w": 115.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Myrtus Myrtus Class/Shelter Class/Shelter"
+      }
+     ],
+     "room": null,
+     "room_raw": "Myrtus Myrtus Class/Shelter Class/Shelter",
+     "name": "Across Across Library Library budding budding",
+     "num_side": "R",
+     "name_voted": "Across Across Library Library budding budding"
+    },
+    {
+     "line": 28,
+     "comp": 56,
+     "bbox": [
+      53,
+      892,
+      558,
+      916
+     ],
+     "text_bbox": [
+      0,
+      896,
+      772,
+      914
+     ],
+     "color": [
+      195,
+      220,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Kenedy-Leigh",
+         "conf": 88.686775,
+         "x": 62.0,
+         "y": 895.0,
+         "w": 126.0,
+         "h": 21.0
+        },
+        {
+         "text": "C",
+         "conf": 69.322998,
+         "x": 192.0,
+         "y": 895.0,
+         "w": 13.0,
+         "h": 17.0
+        },
+        {
+         "text": "Kenedy-Leigh",
+         "conf": 29.265236,
+         "x": 62.0,
+         "y": 895.0,
+         "w": 143.0,
+         "h": 21.0
+        },
+        {
+         "text": "C",
+         "conf": 67.029083,
+         "x": 195.0,
+         "y": 892.0,
+         "w": 10.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Kenedy-Leigh Kenedy-Leigh C C"
+      },
+      {
+       "words": [
+        {
+         "text": "Shelter",
+         "conf": 96.233047,
+         "x": 365.0,
+         "y": 892.0,
+         "w": 65.0,
+         "h": 24.0
+        },
+        {
+         "text": "115",
+         "conf": 94.208878,
+         "x": 439.0,
+         "y": 897.0,
+         "w": 29.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Shelter 115"
+      }
+     ],
+     "room": null,
+     "room_raw": "Shelter 115",
+     "name": "Kenedy-Leigh Kenedy-Leigh C C",
+     "num_side": "R",
+     "name_voted": "Kenedy-Leigh Kenedy-Leigh C C"
+    },
+    {
+     "line": 29,
+     "comp": 56,
+     "bbox": [
+      53,
+      916,
+      558,
+      942
+     ],
+     "text_bbox": [
+      0,
+      921,
+      872,
+      936
+     ],
+     "color": [
+      232,
+      231,
+      217
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Division",
+         "conf": 62.179329,
+         "x": 63.0,
+         "y": 920.0,
+         "w": 72.0,
+         "h": 16.0
+        },
+        {
+         "text": "for",
+         "conf": 93.267189,
+         "x": 141.0,
+         "y": 919.0,
+         "w": 24.0,
+         "h": 17.0
+        },
+        {
+         "text": "Extemal",
+         "conf": 89.909012,
+         "x": 171.0,
+         "y": 919.0,
+         "w": 73.0,
+         "h": 17.0
+        },
+        {
+         "text": "Studies",
+         "conf": 78.981537,
+         "x": 250.0,
+         "y": 919.0,
+         "w": 67.0,
+         "h": 17.0
+        },
+        {
+         "text": "Shelter",
+         "conf": 88.394806,
+         "x": 366.0,
+         "y": 922.0,
+         "w": 64.0,
+         "h": 17.0
+        },
+        {
+         "text": "Division",
+         "conf": 35.111542,
+         "x": 53.0,
+         "y": 916.0,
+         "w": 76.0,
+         "h": 26.0
+        },
+        {
+         "text": "for",
+         "conf": 93.242958,
+         "x": 137.4,
+         "y": 919.0,
+         "w": 27.6,
+         "h": 17.0
+        },
+        {
+         "text": "Extemal",
+         "conf": 90.736145,
+         "x": 174.2,
+         "y": 916.0,
+         "w": 69.6,
+         "h": 26.0
+        },
+        {
+         "text": "Studies",
+         "conf": 85.832039,
+         "x": 252.2,
+         "y": 916.0,
+         "w": 71.8,
+         "h": 26.0
+        },
+        {
+         "text": "=",
+         "conf": 12.463516,
+         "x": 339.0,
+         "y": 916.0,
+         "w": 15.2,
+         "h": 26.0
+        },
+        {
+         "text": "Shelter",
+         "conf": 46.668419,
+         "x": 367.0,
+         "y": 916.0,
+         "w": 63.0,
+         "h": 26.0
+        }
+       ],
+       "text": "Division Division for for Extemal Extemal Studies Studies = Shelter Shelter"
+      },
+      {
+       "words": [
+        {
+         "text": "4",
+         "conf": 69.30246,
+         "x": 553.8,
+         "y": 919.0,
+         "w": 4.2,
+         "h": 7.0
+        }
+       ],
+       "text": "4"
+      }
+     ],
+     "room": "4",
+     "room_raw": "4",
+     "name": "Division Division for for Extemal Extemal Studies Studies = Shelter Shelter",
+     "num_side": "R",
+     "name_voted": "Division Division for for Extemal Extemal Studies Studies = Shelter Shelter"
+    },
+    {
+     "line": 30,
+     "comp": 56,
+     "bbox": [
+      53,
+      942,
+      558,
+      967
+     ],
+     "text_bbox": [
+      0,
+      947,
+      1018,
+      964
+     ],
+     "color": [
+      218,
+      218,
+      201
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Division",
+         "conf": 25.576408,
+         "x": 53.0,
+         "y": 942.0,
+         "w": 77.2,
+         "h": 25.0
+        },
+        {
+         "text": "for",
+         "conf": 78.350204,
+         "x": 138.4,
+         "y": 942.0,
+         "w": 21.6,
+         "h": 21.0
+        },
+        {
+         "text": "Extermal",
+         "conf": 12.461182,
+         "x": 171.6,
+         "y": 942.0,
+         "w": 69.4,
+         "h": 21.0
+        },
+        {
+         "text": "Stu",
+         "conf": 48.663971,
+         "x": 250.8,
+         "y": 942.0,
+         "w": 31.4,
+         "h": 21.0
+        },
+        {
+         "text": "Division",
+         "conf": 25.576408,
+         "x": 53.0,
+         "y": 942.0,
+         "w": 77.2,
+         "h": 25.0
+        },
+        {
+         "text": "for",
+         "conf": 78.350204,
+         "x": 138.4,
+         "y": 942.0,
+         "w": 21.6,
+         "h": 21.0
+        },
+        {
+         "text": "Extermal",
+         "conf": 12.461182,
+         "x": 171.6,
+         "y": 942.0,
+         "w": 69.4,
+         "h": 21.0
+        },
+        {
+         "text": "Stu",
+         "conf": 48.663971,
+         "x": 250.8,
+         "y": 942.0,
+         "w": 31.4,
+         "h": 21.0
+        }
+       ],
+       "text": "Division Division for for Extermal Extermal Stu Stu"
+      },
+      {
+       "words": [
+        {
+         "text": "at",
+         "conf": 47.193169,
+         "x": 276.8,
+         "y": 953.0,
+         "w": 13.2,
+         "h": 10.0
+        },
+        {
+         "text": "lh“?",
+         "conf": 34.402077,
+         "x": 302.0,
+         "y": 954.0,
+         "w": 10.0,
+         "h": 8.0
+        },
+        {
+         "text": "r,",
+         "conf": 32.835739,
+         "x": 383.0,
+         "y": 958.0,
+         "w": 6.0,
+         "h": 3.0
+        },
+        {
+         "text": "it",
+         "conf": 27.808983,
+         "x": 416.0,
+         "y": 954.0,
+         "w": 23.0,
+         "h": 9.0
+        },
+        {
+         "text": "TT",
+         "conf": 30.772331,
+         "x": 447.0,
+         "y": 954.0,
+         "w": 10.0,
+         "h": 9.0
+        },
+        {
+         "text": "Studies",
+         "conf": 33.854279,
+         "x": 253.0,
+         "y": 942.0,
+         "w": 87.6,
+         "h": 25.0
+        },
+        {
+         "text": "Clacenanny",
+         "conf": 15.583145,
+         "x": 367.4,
+         "y": 942.0,
+         "w": 96.2,
+         "h": 25.0
+        }
+       ],
+       "text": "Studies at lh“? Clacenanny r, it TT"
+      }
+     ],
+     "room": null,
+     "room_raw": "Studies at lh“? Clacenanny r, it TT",
+     "name": "Division Division for for Extermal Extermal Stu Stu",
+     "num_side": "R",
+     "name_voted": "Division Division for for Extermal Extermal Stu Stu"
+    },
+    {
+     "line": 31,
+     "comp": 56,
+     "bbox": [
+      53,
+      967,
+      558,
+      992
+     ],
+     "text_bbox": [
+      0,
+      971,
+      488,
+      988
+     ],
+     "color": [
+      192,
+      173,
+      64
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Cabin",
+         "conf": 95.732498,
+         "x": 62.0,
+         "y": 970.0,
+         "w": 52.0,
+         "h": 16.0
+        },
+        {
+         "text": "9",
+         "conf": 96.135391,
+         "x": 120.0,
+         "y": 971.0,
+         "w": 11.0,
+         "h": 15.0
+        }
+       ],
+       "text": "Cabin 9"
+      },
+      {
+       "words": [
+        {
+         "text": "Classroom",
+         "conf": 95.40255,
+         "x": 365.0,
+         "y": 971.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "9A",
+         "conf": 95.806351,
+         "x": 465.0,
+         "y": 972.0,
+         "w": 25.0,
+         "h": 16.0
+        }
+       ],
+       "text": "Classroom 9A"
+      }
+     ],
+     "room": null,
+     "room_raw": "Classroom 9A",
+     "name": "Cabin 9",
+     "num_side": "R",
+     "name_voted": "Cabin 9"
+    },
+    {
+     "line": 32,
+     "comp": 56,
+     "bbox": [
+      53,
+      992,
+      558,
+      1016
+     ],
+     "text_bbox": [
+      0,
+      996,
+      487,
+      1013
+     ],
+     "color": [
+      192,
+      173,
+      64
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Cabin",
+         "conf": 95.71064,
+         "x": 62.0,
+         "y": 995.0,
+         "w": 52.0,
+         "h": 17.0
+        },
+        {
+         "text": "9",
+         "conf": 96.854034,
+         "x": 120.0,
+         "y": 995.0,
+         "w": 11.0,
+         "h": 16.0
+        }
+       ],
+       "text": "Cabin 9"
+      },
+      {
+       "words": [
+        {
+         "text": "Classroom",
+         "conf": 64.587357,
+         "x": 365.0,
+         "y": 996.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "9B",
+         "conf": 95.59436,
+         "x": 465.0,
+         "y": 996.0,
+         "w": 24.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Classroom 9B"
+      }
+     ],
+     "room": null,
+     "room_raw": "Classroom 9B",
+     "name": "Cabin 9",
+     "num_side": "R",
+     "name_voted": "Cabin 9"
+    },
+    {
+     "line": 33,
+     "comp": 56,
+     "bbox": [
+      53,
+      1016,
+      558,
+      1041
+     ],
+     "text_bbox": [
+      0,
+      1020,
+      459,
+      1037
+     ],
+     "color": [
+      218,
+      161,
+      123
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Reisfeld",
+         "conf": 58.034664,
+         "x": 63.0,
+         "y": 1019.0,
+         "w": 70.0,
+         "h": 18.0
+        },
+        {
+         "text": "Guest",
+         "conf": 96.331024,
+         "x": 139.0,
+         "y": 1020.0,
+         "w": 52.0,
+         "h": 17.0
+        },
+        {
+         "text": "House",
+         "conf": 96.389374,
+         "x": 197.0,
+         "y": 1020.0,
+         "w": 58.0,
+         "h": 16.0
+        },
+        {
+         "text": "Reisfeld",
+         "conf": 0.0,
+         "x": 63.0,
+         "y": 1019.0,
+         "w": 192.0,
+         "h": 18.0
+        },
+        {
+         "text": "Guest",
+         "conf": 94.741478,
+         "x": 144.6,
+         "y": 1016.0,
+         "w": 48.0,
+         "h": 25.0
+        },
+        {
+         "text": "House",
+         "conf": 95.811264,
+         "x": 203.0,
+         "y": 1019.0,
+         "w": 52.0,
+         "h": 18.0
+        }
+       ],
+       "text": "Reisfeld Reisfeld Guest Guest House House"
+      },
+      {
+       "words": [
+        {
+         "text": "Classroom",
+         "conf": 95.410042,
+         "x": 365.0,
+         "y": 1021.0,
+         "w": 96.0,
+         "h": 16.0
+        },
+        {
+         "text": "Classroom",
+         "conf": 53.246784,
+         "x": 365.0,
+         "y": 1021.0,
+         "w": 96.0,
+         "h": 16.0
+        },
+        {
+         "text": "—t™*”",
+         "conf": 0.0,
+         "x": 504.4,
+         "y": 1016.0,
+         "w": 52.4,
+         "h": 25.0
+        }
+       ],
+       "text": "Classroom Classroom —t™*”"
+      }
+     ],
+     "room": null,
+     "room_raw": "Classroom Classroom —t™*”",
+     "name": "Reisfeld Reisfeld Guest Guest House House",
+     "num_side": "R",
+     "name_voted": "Reisfeld Reisfeld Guest Guest House House"
+    },
+    {
+     "line": 34,
+     "comp": 56,
+     "bbox": [
+      53,
+      1041,
+      558,
+      1066
+     ],
+     "text_bbox": [
+      0,
+      1046,
+      476,
+      1062
+     ],
+     "color": [
+      206,
+      158,
+      182
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Moscona",
+         "conf": 44.076691,
+         "x": 63.0,
+         "y": 1045.0,
+         "w": 82.0,
+         "h": 16.0
+        },
+        {
+         "text": "-Moscona",
+         "conf": 0.0,
+         "x": 63.0,
+         "y": 1045.0,
+         "w": 82.0,
+         "h": 16.0
+        }
+       ],
+       "text": "Moscona -Moscona"
+      },
+      {
+       "words": [
+        {
+         "text": "Faculty",
+         "conf": 94.975212,
+         "x": 366.0,
+         "y": 1045.0,
+         "w": 65.0,
+         "h": 21.0
+        },
+        {
+         "text": "Club",
+         "conf": 96.32457,
+         "x": 435.0,
+         "y": 1045.0,
+         "w": 43.0,
+         "h": 17.0
+        },
+        {
+         "text": "FacultyClub",
+         "conf": 51.198521,
+         "x": 366.0,
+         "y": 1045.0,
+         "w": 112.0,
+         "h": 21.0
+        }
+       ],
+       "text": "Faculty FacultyClub Club"
+      }
+     ],
+     "room": null,
+     "room_raw": "Faculty FacultyClub Club",
+     "name": "Moscona -Moscona",
+     "num_side": "R",
+     "name_voted": "Moscona -Moscona"
+    },
+    {
+     "line": 35,
+     "comp": 56,
+     "bbox": [
+      53,
+      1066,
+      558,
+      1091
+     ],
+     "text_bbox": [
+      0,
+      1071,
+      520,
+      1087
+     ],
+     "color": [
+      243,
+      218,
+      119
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Anowitsch",
+         "conf": 73.931358,
+         "x": 63.0,
+         "y": 1069.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "C",
+         "conf": 88.802605,
+         "x": 164.0,
+         "y": 1069.0,
+         "w": 12.0,
+         "h": 17.0
+        },
+        {
+         "text": "_Ariowitsch",
+         "conf": 0.232162,
+         "x": 63.0,
+         "y": 1069.0,
+         "w": 113.0,
+         "h": 17.0
+        },
+        {
+         "text": "C",
+         "conf": 89.577599,
+         "x": 165.4,
+         "y": 1066.0,
+         "w": 10.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Anowitsch _Ariowitsch C C"
+      },
+      {
+       "words": [
+        {
+         "text": "Animals",
+         "conf": 91.512398,
+         "x": 365.0,
+         "y": 1066.0,
+         "w": 74.0,
+         "h": 21.0
+        },
+        {
+         "text": "Sciences",
+         "conf": 95.951263,
+         "x": 444.0,
+         "y": 1070.0,
+         "w": 79.0,
+         "h": 17.0
+        },
+        {
+         "text": "Animals",
+         "conf": 95.240898,
+         "x": 365.0,
+         "y": 1066.0,
+         "w": 73.0,
+         "h": 25.0
+        },
+        {
+         "text": "Sciences",
+         "conf": 51.950676,
+         "x": 446.2,
+         "y": 1066.0,
+         "w": 85.6,
+         "h": 25.0
+        },
+        {
+         "text": "__",
+         "conf": 52.611446,
+         "x": 542.0,
+         "y": 1066.0,
+         "w": 14.8,
+         "h": 25.0
+        }
+       ],
+       "text": "Animals Animals Sciences Sciences __"
+      }
+     ],
+     "room": null,
+     "room_raw": "Animals Animals Sciences Sciences __",
+     "name": "Anowitsch _Ariowitsch C C",
+     "num_side": "R",
+     "name_voted": "Anowitsch _Ariowitsch C C"
+    }
+   ]
+  },
+  {
+   "x0": 125,
+   "x1": 557,
+   "title": "",
+   "header": "?) ||",
+   "category": "other",
+   "rows": [
+    {
+     "line": 50,
+     "comp": 59,
+     "bbox": [
+      125,
+      1508,
+      557,
+      1532
+     ],
+     "text_bbox": [
+      0,
+      1512,
+      410,
+      1529
+     ],
+     "color": [
+      227,
+      182,
+      66
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "‘e",
+         "conf": 24.754341,
+         "x": 125.0,
+         "y": 1517.0,
+         "w": 14.0,
+         "h": 12.0
+        },
+        {
+         "text": "Level",
+         "conf": 96.053703,
+         "x": 145.0,
+         "y": 1512.0,
+         "w": 46.0,
+         "h": 17.0
+        },
+        {
+         "text": "e",
+         "conf": 45.164467,
+         "x": 125.0,
+         "y": 1517.0,
+         "w": 12.0,
+         "h": 12.0
+        },
+        {
+         "text": "Level",
+         "conf": 96.63652,
+         "x": 145.0,
+         "y": 1512.0,
+         "w": 46.0,
+         "h": 17.0
+        }
+       ],
+       "text": "‘e e Level Level"
+      },
+      {
+       "words": [
+        {
+         "text": "12",
+         "conf": 93.45771,
+         "x": 392.0,
+         "y": 1509.0,
+         "w": 19.0,
+         "h": 16.0
+        }
+       ],
+       "text": "12"
+      }
+     ],
+     "room": "12",
+     "room_raw": "12",
+     "name": "‘e e Level Level",
+     "num_side": "R",
+     "name_voted": "‘e e Level Level"
+    },
+    {
+     "line": 51,
+     "comp": 59,
+     "bbox": [
+      125,
+      1532,
+      557,
+      1557
+     ],
+     "text_bbox": [
+      0,
+      1537,
+      407,
+      1553
+     ],
+     "color": [
+      227,
+      182,
+      66
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "vel",
+         "conf": 59.75856,
+         "x": 125.0,
+         "y": 1537.0,
+         "w": 24.0,
+         "h": 16.0
+        },
+        {
+         "text": "el",
+         "conf": 69.754105,
+         "x": 125.0,
+         "y": 1537.0,
+         "w": 24.0,
+         "h": 16.0
+        }
+       ],
+       "text": "vel el"
+      },
+      {
+       "words": [
+        {
+         "text": "21",
+         "conf": 80.868874,
+         "x": 390.0,
+         "y": 1534.0,
+         "w": 19.0,
+         "h": 16.0
+        }
+       ],
+       "text": "21"
+      }
+     ],
+     "room": "21",
+     "room_raw": "21",
+     "name": "vel el",
+     "num_side": "R",
+     "name_voted": "‘e e Level Level"
+    },
+    {
+     "line": 52,
+     "comp": 59,
+     "bbox": [
+      125,
+      1557,
+      557,
+      1583
+     ],
+     "text_bbox": [
+      0,
+      1563,
+      410,
+      1578
+     ],
+     "color": [
+      227,
+      182,
+      66
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "wheel",
+         "conf": 18.008797,
+         "x": 125.0,
+         "y": 1562.0,
+         "w": 25.0,
+         "h": 17.0
+        },
+        {
+         "text": "vel",
+         "conf": 80.903877,
+         "x": 125.0,
+         "y": 1562.0,
+         "w": 25.0,
+         "h": 17.0
+        }
+       ],
+       "text": "wheel vel"
+      },
+      {
+       "words": [
+        {
+         "text": "22",
+         "conf": 87.012573,
+         "x": 390.0,
+         "y": 1558.0,
+         "w": 22.2,
+         "h": 18.0
+        }
+       ],
+       "text": "22"
+      }
+     ],
+     "room": "22",
+     "room_raw": "22",
+     "name": "wheel vel",
+     "num_side": "R",
+     "name_voted": "‘e e Level Level"
+    }
+   ]
+  },
+  {
+   "x0": 566,
+   "x1": 1019,
+   "title": "",
+   "header": "",
+   "category": "other",
+   "rows": [
+    {
+     "line": 9,
+     "comp": 48,
+     "bbox": [
+      566,
+      374,
+      1019,
+      398
+     ],
+     "text_bbox": [
+      0,
+      378,
+      872,
+      395
+     ],
+     "color": [
+      212,
+      233,
+      242
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Plant",
+         "conf": 95.920708,
+         "x": 578.0,
+         "y": 377.0,
+         "w": 45.0,
+         "h": 16.0
+        },
+        {
+         "text": "Institute",
+         "conf": 76.208458,
+         "x": 630.0,
+         "y": 377.0,
+         "w": 75.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 76.208458,
+         "x": 710.0,
+         "y": 385.0,
+         "w": 5.0,
+         "h": 3.0
+        },
+        {
+         "text": "A",
+         "conf": 96.240669,
+         "x": 725.0,
+         "y": 376.0,
+         "w": 12.0,
+         "h": 17.0
+        },
+        {
+         "text": "Plant",
+         "conf": 19.223091,
+         "x": 566.0,
+         "y": 374.0,
+         "w": 50.0,
+         "h": 24.0
+        },
+        {
+         "text": "Institute",
+         "conf": 74.284042,
+         "x": 626.0,
+         "y": 374.0,
+         "w": 78.0,
+         "h": 24.0
+        },
+        {
+         "text": "-",
+         "conf": 74.284042,
+         "x": 710.0,
+         "y": 385.0,
+         "w": 5.0,
+         "h": 3.0
+        },
+        {
+         "text": "A",
+         "conf": 96.245644,
+         "x": 725.0,
+         "y": 376.0,
+         "w": 11.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Plant Plant Institute Institute - - A A"
+      },
+      {
+       "words": [
+        {
+         "text": "2216",
+         "conf": 85.489403,
+         "x": 831.0,
+         "y": 380.0,
+         "w": 44.2,
+         "h": 16.0
+        }
+       ],
+       "text": "2216"
+      }
+     ],
+     "room": "2216",
+     "room_raw": "2216",
+     "name": "Plant Plant Institute Institute - - A A",
+     "num_side": "R",
+     "name_voted": "Plant Plant Institute Institute - - A A"
+    },
+    {
+     "line": 10,
+     "comp": 48,
+     "bbox": [
+      566,
+      398,
+      1019,
+      422
+     ],
+     "text_bbox": [
+      0,
+      402,
+      873,
+      417
+     ],
+     "color": [
+      195,
+      220,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Plant",
+         "conf": 96.731873,
+         "x": 578.0,
+         "y": 401.0,
+         "w": 45.0,
+         "h": 17.0
+        },
+        {
+         "text": "Institute",
+         "conf": 76.879562,
+         "x": 630.0,
+         "y": 402.0,
+         "w": 75.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 76.879562,
+         "x": 710.0,
+         "y": 409.0,
+         "w": 5.0,
+         "h": 3.0
+        },
+        {
+         "text": "H",
+         "conf": 86.128242,
+         "x": 727.0,
+         "y": 402.0,
+         "w": 12.0,
+         "h": 15.0
+        },
+        {
+         "text": "Plant",
+         "conf": 41.493477,
+         "x": 566.0,
+         "y": 398.0,
+         "w": 52.0,
+         "h": 24.0
+        },
+        {
+         "text": "Institute",
+         "conf": 76.332176,
+         "x": 617.0,
+         "y": 401.0,
+         "w": 122.0,
+         "h": 17.0
+        },
+        {
+         "text": "-",
+         "conf": 76.332176,
+         "x": 710.0,
+         "y": 398.0,
+         "w": 8.0,
+         "h": 24.0
+        },
+        {
+         "text": "H",
+         "conf": 91.442116,
+         "x": 726.0,
+         "y": 398.0,
+         "w": 12.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Plant Plant Institute Institute - - H H"
+      },
+      {
+       "words": [
+        {
+         "text": "3104",
+         "conf": 95.31604,
+         "x": 831.0,
+         "y": 404.0,
+         "w": 44.0,
+         "h": 17.0
+        }
+       ],
+       "text": "3104"
+      }
+     ],
+     "room": "3104",
+     "room_raw": "3104",
+     "name": "Plant Plant Institute Institute - - H H",
+     "num_side": "R",
+     "name_voted": "Plant Plant Institute Institute - - H H"
+    },
+    {
+     "line": 11,
+     "comp": 48,
+     "bbox": [
+      566,
+      422,
+      1019,
+      447
+     ],
+     "text_bbox": [
+      0,
+      427,
+      872,
+      442
+     ],
+     "color": [
+      195,
+      220,
+      198
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Plant",
+         "conf": 96.435844,
+         "x": 578.0,
+         "y": 426.0,
+         "w": 46.0,
+         "h": 16.0
+        },
+        {
+         "text": "Institute",
+         "conf": 83.084686,
+         "x": 630.0,
+         "y": 427.0,
+         "w": 75.0,
+         "h": 15.0
+        },
+        {
+         "text": "-",
+         "conf": 83.084686,
+         "x": 710.0,
+         "y": 434.0,
+         "w": 6.0,
+         "h": 3.0
+        },
+        {
+         "text": "H",
+         "conf": 92.322533,
+         "x": 727.0,
+         "y": 426.0,
+         "w": 13.0,
+         "h": 16.0
+        },
+        {
+         "text": "Plant",
+         "conf": 53.716618,
+         "x": 566.0,
+         "y": 422.0,
+         "w": 52.2,
+         "h": 25.0
+        },
+        {
+         "text": "Institute",
+         "conf": 69.972343,
+         "x": 617.0,
+         "y": 426.0,
+         "w": 123.0,
+         "h": 16.0
+        },
+        {
+         "text": "-",
+         "conf": 69.972343,
+         "x": 711.8,
+         "y": 422.0,
+         "w": 6.4,
+         "h": 25.0
+        },
+        {
+         "text": "H",
+         "conf": 92.208809,
+         "x": 726.4,
+         "y": 422.0,
+         "w": 12.6,
+         "h": 25.0
+        }
+       ],
+       "text": "Plant Plant Institute Institute - - H H"
+      },
+      {
+       "words": [
+        {
+         "text": "3114",
+         "conf": 95.830963,
+         "x": 831.0,
+         "y": 429.0,
+         "w": 43.0,
+         "h": 17.0
+        }
+       ],
+       "text": "3114"
+      }
+     ],
+     "room": "3114",
+     "room_raw": "3114",
+     "name": "Plant Plant Institute Institute - - H H",
+     "num_side": "R",
+     "name_voted": "Plant Plant Institute Institute - - H H"
+    },
+    {
+     "line": 12,
+     "comp": 48,
+     "bbox": [
+      566,
+      447,
+      1019,
+      473
+     ],
+     "text_bbox": [
+      0,
+      451,
+      936,
+      470
+     ],
+     "color": [
+      216,
+      197,
+      156
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Anowitsch",
+         "conf": 78.731529,
+         "x": 577.0,
+         "y": 450.0,
+         "w": 96.0,
+         "h": 18.0
+        },
+        {
+         "text": "B",
+         "conf": 92.640015,
+         "x": 679.0,
+         "y": 450.0,
+         "w": 12.0,
+         "h": 17.0
+        },
+        {
+         "text": "_",
+         "conf": 27.518959,
+         "x": 566.0,
+         "y": 447.0,
+         "w": 8.8,
+         "h": 26.0
+        },
+        {
+         "text": "Ariowitsch",
+         "conf": 44.327446,
+         "x": 577.0,
+         "y": 450.0,
+         "w": 114.0,
+         "h": 18.0
+        },
+        {
+         "text": "B",
+         "conf": 92.052216,
+         "x": 678.6,
+         "y": 447.0,
+         "w": 11.0,
+         "h": 26.0
+        }
+       ],
+       "text": "_ Anowitsch Ariowitsch B B"
+      },
+      {
+       "words": [
+        {
+         "text": "Groumwvater",
+         "conf": 69.272957,
+         "x": 830.0,
+         "y": 453.0,
+         "w": 109.0,
+         "h": 17.0
+        },
+        {
+         "text": "Grounwater",
+         "conf": 14.66481,
+         "x": 830.0,
+         "y": 453.0,
+         "w": 109.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Groumwvater Grounwater"
+      }
+     ],
+     "room": null,
+     "room_raw": "Groumwvater Grounwater",
+     "name": "_ Anowitsch Ariowitsch B B",
+     "num_side": "R",
+     "name_voted": "_ Anowitsch Ariowitsch B B"
+    },
+    {
+     "line": 13,
+     "comp": 48,
+     "bbox": [
+      566,
+      473,
+      1019,
+      498
+     ],
+     "text_bbox": [
+      0,
+      476,
+      959,
+      495
+     ],
+     "color": [
+      176,
+      175,
+      202
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Lubell",
+         "conf": 90.130814,
+         "x": 578.0,
+         "y": 475.0,
+         "w": 55.0,
+         "h": 18.0
+        },
+        {
+         "text": "—Lubell",
+         "conf": 22.599564,
+         "x": 578.0,
+         "y": 475.0,
+         "w": 55.0,
+         "h": 18.0
+        }
+       ],
+       "text": "Lubell —Lubell"
+      },
+      {
+       "words": [
+        {
+         "text": "Soil",
+         "conf": 95.946289,
+         "x": 831.0,
+         "y": 478.0,
+         "w": 31.0,
+         "h": 17.0
+        },
+        {
+         "text": "and",
+         "conf": 95.890877,
+         "x": 868.0,
+         "y": 478.0,
+         "w": 34.0,
+         "h": 17.0
+        },
+        {
+         "text": "Water",
+         "conf": 96.619057,
+         "x": 907.0,
+         "y": 478.0,
+         "w": 54.0,
+         "h": 17.0
+        },
+        {
+         "text": "Soiland",
+         "conf": 83.921989,
+         "x": 831.0,
+         "y": 473.0,
+         "w": 71.0,
+         "h": 25.0
+        },
+        {
+         "text": "Water",
+         "conf": 81.26252,
+         "x": 912.2,
+         "y": 473.0,
+         "w": 56.4,
+         "h": 25.0
+        },
+        {
+         "text": "=>",
+         "conf": 17.598831,
+         "x": 987.2,
+         "y": 473.0,
+         "w": 31.4,
+         "h": 25.0
+        }
+       ],
+       "text": "Soil Soiland and Water Water =>"
+      }
+     ],
+     "room": null,
+     "room_raw": "Soil Soiland and Water Water =>",
+     "name": "Lubell —Lubell",
+     "num_side": "R",
+     "name_voted": "Lubell —Lubell"
+    },
+    {
+     "line": 14,
+     "comp": 48,
+     "bbox": [
+      566,
+      498,
+      1019,
+      522
+     ],
+     "text_bbox": [
+      0,
+      501,
+      928,
+      520
+     ],
+     "color": [
+      171,
+      146,
+      88
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Vokani",
+         "conf": 55.111252,
+         "x": 577.0,
+         "y": 500.0,
+         "w": 66.0,
+         "h": 17.0
+        },
+        {
+         "text": "-Vokani",
+         "conf": 0.0,
+         "x": 577.0,
+         "y": 500.0,
+         "w": 66.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Vokani -Vokani"
+      },
+      {
+       "words": [
+        {
+         "text": "EFCOnNOMEKS",
+         "conf": 37.118076,
+         "x": 831.0,
+         "y": 503.0,
+         "w": 98.0,
+         "h": 16.0
+        },
+        {
+         "text": "Economks",
+         "conf": 74.932068,
+         "x": 831.0,
+         "y": 503.0,
+         "w": 98.0,
+         "h": 16.0
+        },
+        {
+         "text": "its",
+         "conf": 39.487949,
+         "x": 971.0,
+         "y": 498.0,
+         "w": 48.0,
+         "h": 24.0
+        }
+       ],
+       "text": "EFCOnNOMEKS Economks its"
+      }
+     ],
+     "room": null,
+     "room_raw": "EFCOnNOMEKS Economks its",
+     "name": "Vokani -Vokani",
+     "num_side": "R",
+     "name_voted": "Vokani -Vokani"
+    },
+    {
+     "line": 15,
+     "comp": 48,
+     "bbox": [
+      566,
+      522,
+      1019,
+      547
+     ],
+     "text_bbox": [
+      0,
+      526,
+      985,
+      543
+     ],
+     "color": [
+      243,
+      218,
+      119
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Asiowitsch",
+         "conf": 38.649364,
+         "x": 577.0,
+         "y": 525.0,
+         "w": 96.0,
+         "h": 17.0
+        },
+        {
+         "text": "-",
+         "conf": 74.171494,
+         "x": 680.0,
+         "y": 533.0,
+         "w": 5.0,
+         "h": 4.0
+        },
+        {
+         "text": "C",
+         "conf": 74.171494,
+         "x": 690.0,
+         "y": 525.0,
+         "w": 12.0,
+         "h": 17.0
+        },
+        {
+         "text": "_",
+         "conf": 0.0,
+         "x": 566.0,
+         "y": 522.0,
+         "w": 8.4,
+         "h": 25.0
+        },
+        {
+         "text": "Ariowitsch",
+         "conf": 61.991276,
+         "x": 577.0,
+         "y": 525.0,
+         "w": 125.0,
+         "h": 17.0
+        },
+        {
+         "text": "-",
+         "conf": 45.191887,
+         "x": 678.4,
+         "y": 522.0,
+         "w": 8.6,
+         "h": 25.0
+        },
+        {
+         "text": "C",
+         "conf": 45.191887,
+         "x": 693.0,
+         "y": 522.0,
+         "w": 8.6,
+         "h": 25.0
+        }
+       ],
+       "text": "_ Asiowitsch Ariowitsch - - C C"
+      },
+      {
+       "words": [
+        {
+         "text": "Animals",
+         "conf": 96.178146,
+         "x": 831.0,
+         "y": 527.0,
+         "w": 73.0,
+         "h": 17.0
+        },
+        {
+         "text": "Sciences",
+         "conf": 95.331055,
+         "x": 909.0,
+         "y": 527.0,
+         "w": 78.0,
+         "h": 17.0
+        },
+        {
+         "text": "Animals",
+         "conf": 94.719315,
+         "x": 831.0,
+         "y": 522.0,
+         "w": 71.0,
+         "h": 25.0
+        },
+        {
+         "text": "Sciences",
+         "conf": 0.0,
+         "x": 910.0,
+         "y": 522.0,
+         "w": 77.0,
+         "h": 25.0
+        }
+       ],
+       "text": "Animals Animals Sciences Sciences"
+      }
+     ],
+     "room": null,
+     "room_raw": "Animals Animals Sciences Sciences",
+     "name": "_ Asiowitsch Ariowitsch - - C C",
+     "num_side": "R",
+     "name_voted": "_ Asiowitsch Ariowitsch - - C C"
+    },
+    {
+     "line": 16,
+     "comp": 48,
+     "bbox": [
+      566,
+      547,
+      1019,
+      571
+     ],
+     "text_bbox": [
+      0,
+      551,
+      948,
+      569
+     ],
+     "color": [
+      215,
+      226,
+      167
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Fribourg",
+         "conf": 84.083954,
+         "x": 578.0,
+         "y": 550.0,
+         "w": 77.0,
+         "h": 21.0
+        },
+        {
+         "text": "Fribourg",
+         "conf": 41.744328,
+         "x": 578.0,
+         "y": 550.0,
+         "w": 77.0,
+         "h": 21.0
+        }
+       ],
+       "text": "Fribourg Fribourg"
+      },
+      {
+       "words": [
+        {
+         "text": "Biochemistry",
+         "conf": 94.700325,
+         "x": 831.0,
+         "y": 552.0,
+         "w": 119.0,
+         "h": 19.0
+        },
+        {
+         "text": "Biochemistry",
+         "conf": 8.088333,
+         "x": 831.0,
+         "y": 552.0,
+         "w": 119.0,
+         "h": 19.0
+        },
+        {
+         "text": "—«_—>",
+         "conf": 4.680161,
+         "x": 975.0,
+         "y": 547.0,
+         "w": 44.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Biochemistry Biochemistry —«_—>"
+      }
+     ],
+     "room": null,
+     "room_raw": "Biochemistry Biochemistry —«_—>",
+     "name": "Fribourg Fribourg",
+     "num_side": "R",
+     "name_voted": "Fribourg Fribourg"
+    },
+    {
+     "line": 17,
+     "comp": 48,
+     "bbox": [
+      566,
+      571,
+      1019,
+      595
+     ],
+     "text_bbox": [
+      0,
+      575,
+      1008,
+      590
+     ],
+     "color": [
+      162,
+      208,
+      230
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Lauterman",
+         "conf": 86.526878,
+         "x": 578.0,
+         "y": 575.0,
+         "w": 98.0,
+         "h": 16.0
+        },
+        {
+         "text": "—",
+         "conf": 0.0,
+         "x": 566.0,
+         "y": 571.0,
+         "w": 8.0,
+         "h": 24.0
+        },
+        {
+         "text": "Lauterman",
+         "conf": 31.104141,
+         "x": 578.0,
+         "y": 575.0,
+         "w": 98.0,
+         "h": 16.0
+        }
+       ],
+       "text": "— Lauterman Lauterman"
+      },
+      {
+       "words": [
+        {
+         "text": "Plant",
+         "conf": 95.76136,
+         "x": 831.0,
+         "y": 574.0,
+         "w": 45.0,
+         "h": 16.0
+        },
+        {
+         "text": "Patho",
+         "conf": 93.274963,
+         "x": 882.0,
+         "y": 574.0,
+         "w": 52.0,
+         "h": 16.0
+        },
+        {
+         "text": "&",
+         "conf": 93.228218,
+         "x": 940.0,
+         "y": 571.0,
+         "w": 13.0,
+         "h": 19.0
+        },
+        {
+         "text": "Micro",
+         "conf": 96.228516,
+         "x": 958.0,
+         "y": 574.0,
+         "w": 52.0,
+         "h": 16.0
+        },
+        {
+         "text": "Plant",
+         "conf": 96.752968,
+         "x": 831.0,
+         "y": 571.0,
+         "w": 44.0,
+         "h": 24.0
+        },
+        {
+         "text": "Patho",
+         "conf": 93.257126,
+         "x": 882.0,
+         "y": 571.0,
+         "w": 128.0,
+         "h": 19.0
+        },
+        {
+         "text": "&",
+         "conf": 93.219559,
+         "x": 941.0,
+         "y": 571.0,
+         "w": 10.0,
+         "h": 24.0
+        },
+        {
+         "text": "Micro",
+         "conf": 33.110413,
+         "x": 961.0,
+         "y": 571.0,
+         "w": 49.0,
+         "h": 19.0
+        }
+       ],
+       "text": "Plant Plant Patho Patho & & Micro Micro"
+      }
+     ],
+     "room": null,
+     "room_raw": "Plant Plant Patho Patho & & Micro Micro",
+     "name": "— Lauterman Lauterman",
+     "num_side": "R",
+     "name_voted": "— Lauterman Lauterman"
+    },
+    {
+     "line": 18,
+     "comp": 48,
+     "bbox": [
+      566,
+      595,
+      1019,
+      626
+     ],
+     "text_bbox": [
+      0,
+      600,
+      939,
+      616
+     ],
+     "color": [
+      211,
+      219,
+      89
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Eisenberg",
+         "conf": 96.662338,
+         "x": 577.0,
+         "y": 598.2,
+         "w": 89.6,
+         "h": 27.8
+        },
+        {
+         "text": "a",
+         "conf": 0.0,
+         "x": 695.0,
+         "y": 623.0,
+         "w": 41.0,
+         "h": 3.0
+        },
+        {
+         "text": "Eisenberg",
+         "conf": 32.633408,
+         "x": 577.0,
+         "y": 595.0,
+         "w": 100.2,
+         "h": 31.0
+        }
+       ],
+       "text": "Eisenberg Eisenberg a"
+      },
+      {
+       "words": [
+        {
+         "text": "Entomology",
+         "conf": 48.192425,
+         "x": 831.0,
+         "y": 598.0,
+         "w": 112.0,
+         "h": 28.0
+        },
+        {
+         "text": "Entomology",
+         "conf": 69.009476,
+         "x": 831.0,
+         "y": 598.0,
+         "w": 112.0,
+         "h": 28.0
+        }
+       ],
+       "text": "Entomology Entomology"
+      }
+     ],
+     "room": null,
+     "room_raw": "Entomology Entomology",
+     "name": "Eisenberg Eisenberg a",
+     "num_side": "R",
+     "name_voted": "Eisenberg Eisenberg a"
+    },
+    {
+     "line": 19,
+     "comp": 48,
+     "bbox": [
+      566,
+      626,
+      1019,
+      658
+     ],
+     "text_bbox": [
+      0,
+      624,
+      863,
+      667
+     ],
+     "color": [
+      205,
+      197,
+      181
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "L",
+         "conf": 62.645931,
+         "x": 577.0,
+         "y": 631.0,
+         "w": 7.0,
+         "h": 9.2
+        },
+        {
+         "text": ".",
+         "conf": 0.0,
+         "x": 599.0,
+         "y": 637.0,
+         "w": 2.2,
+         "h": 3.8
+        },
+        {
+         "text": "td",
+         "conf": 26.458443,
+         "x": 611.6,
+         "y": 632.0,
+         "w": 13.4,
+         "h": 9.0
+        },
+        {
+         "text": "yi",
+         "conf": 25.511108,
+         "x": 660.0,
+         "y": 627.2,
+         "w": 8.4,
+         "h": 15.6
+        },
+        {
+         "text": "ab",
+         "conf": 25.511108,
+         "x": 669.6,
+         "y": 627.2,
+         "w": 6.6,
+         "h": 15.6
+        },
+        {
+         "text": ".",
+         "conf": 9.556198,
+         "x": 707.0,
+         "y": 639.0,
+         "w": 1.0,
+         "h": 1.2
+        },
+        {
+         "text": ">",
+         "conf": 88.879379,
+         "x": 717.8,
+         "y": 638.0,
+         "w": 2.2,
+         "h": 3.0
+        },
+        {
+         "text": "«6",
+         "conf": 47.799652,
+         "x": 726.6,
+         "y": 637.2,
+         "w": 4.4,
+         "h": 5.6
+        },
+        {
+         "text": "a",
+         "conf": 38.246536,
+         "x": 571.8,
+         "y": 626.0,
+         "w": 223.6,
+         "h": 18.0
+        }
+       ],
+       "text": "a L . td yi ab . > «6"
+      },
+      {
+       "words": [
+        {
+         "text": "Se",
+         "conf": 14.133057,
+         "x": 766.0,
+         "y": 626.0,
+         "w": 44.6,
+         "h": 17.8
+        },
+        {
+         "text": "a",
+         "conf": 14.876328,
+         "x": 837.2,
+         "y": 626.0,
+         "w": 19.4,
+         "h": 17.8
+        },
+        {
+         "text": "——Eeeee",
+         "conf": 0.0,
+         "x": 766.0,
+         "y": 626.0,
+         "w": 253.0,
+         "h": 32.0
+        }
+       ],
+       "text": "Se ——Eeeee a"
+      }
+     ],
+     "room": null,
+     "room_raw": "Se ——Eeeee a",
+     "name": "a L . td yi ab . > «6",
+     "num_side": "R",
+     "name_voted": "a L . td yi ab . > «6"
+    },
+    {
+     "line": 21,
+     "comp": 57,
+     "bbox": [
+      566,
+      702,
+      1019,
+      736
+     ],
+     "text_bbox": [
+      0,
+      696,
+      981,
+      740
+     ],
+     "color": [
+      158,
+      123,
+      159
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "‘Deanshio",
+         "conf": 9.879951,
+         "x": 575.0,
+         "y": 702.0,
+         "w": 249.0,
+         "h": 34.0
+        },
+        {
+         "text": "of",
+         "conf": 93.283592,
+         "x": 668.0,
+         "y": 702.0,
+         "w": 17.0,
+         "h": 34.0
+        },
+        {
+         "text": "crudent",
+         "conf": 40.772163,
+         "x": 693.4,
+         "y": 702.0,
+         "w": 68.2,
+         "h": 34.0
+        },
+        {
+         "text": "Affaire",
+         "conf": 79.182625,
+         "x": 770.0,
+         "y": 702.0,
+         "w": 54.0,
+         "h": 34.0
+        }
+       ],
+       "text": "‘Deanshio of crudent Affaire"
+      },
+      {
+       "words": [
+        {
+         "text": "ee",
+         "conf": 22.272942,
+         "x": 849.0,
+         "y": 702.8,
+         "w": 15.2,
+         "h": 6.2
+        },
+        {
+         "text": "es",
+         "conf": 28.510162,
+         "x": 887.8,
+         "y": 702.0,
+         "w": 18.4,
+         "h": 7.0
+        },
+        {
+         "text": "ee",
+         "conf": 30.835762,
+         "x": 929.0,
+         "y": 702.0,
+         "w": 11.2,
+         "h": 7.2
+        },
+        {
+         "text": "ee",
+         "conf": 24.631493,
+         "x": 956.2,
+         "y": 702.0,
+         "w": 18.8,
+         "h": 7.0
+        },
+        {
+         "text": "|",
+         "conf": 82.85717,
+         "x": 980.8,
+         "y": 702.0,
+         "w": 1.4,
+         "h": 7.0
+        }
+       ],
+       "text": "ee es ee ee |"
+      }
+     ],
+     "room": null,
+     "room_raw": "ee es ee ee |",
+     "name": "‘Deanshio of crudent Affaire",
+     "num_side": "R",
+     "name_voted": "‘Deanshio of crudent Affaire"
+    },
+    {
+     "line": 22,
+     "comp": 57,
+     "bbox": [
+      566,
+      736,
+      1019,
+      767
+     ],
+     "text_bbox": [
+      0,
+      745,
+      987,
+      763
+     ],
+     "color": [
+      198,
+      98,
+      144
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Cabin",
+         "conf": 94.058174,
+         "x": 574.0,
+         "y": 744.0,
+         "w": 53.0,
+         "h": 17.0
+        },
+        {
+         "text": "11",
+         "conf": 93.227493,
+         "x": 634.0,
+         "y": 736.0,
+         "w": 18.0,
+         "h": 25.0
+        }
+       ],
+       "text": "Cabin 11"
+      },
+      {
+       "words": [
+        {
+         "text": "Baby",
+         "conf": 95.254105,
+         "x": 848.0,
+         "y": 746.0,
+         "w": 44.0,
+         "h": 19.0
+        },
+        {
+         "text": "care",
+         "conf": 94.038589,
+         "x": 896.0,
+         "y": 749.0,
+         "w": 38.0,
+         "h": 12.2
+        },
+        {
+         "text": "roam",
+         "conf": 68.316574,
+         "x": 940.0,
+         "y": 749.0,
+         "w": 48.0,
+         "h": 12.0
+        },
+        {
+         "text": "Baby",
+         "conf": 77.473991,
+         "x": 848.0,
+         "y": 736.0,
+         "w": 44.0,
+         "h": 31.0
+        },
+        {
+         "text": "careroom",
+         "conf": 27.107895,
+         "x": 899.6,
+         "y": 736.0,
+         "w": 88.0,
+         "h": 31.0
+        }
+       ],
+       "text": "Baby Baby care careroom roam"
+      }
+     ],
+     "room": null,
+     "room_raw": "Baby Baby care careroom roam",
+     "name": "Cabin 11",
+     "num_side": "R",
+     "name_voted": "Cabin 11"
+    },
+    {
+     "line": 23,
+     "comp": 57,
+     "bbox": [
+      566,
+      767,
+      1019,
+      796
+     ],
+     "text_bbox": [
+      0,
+      773,
+      673,
+      788
+     ],
+     "color": [
+      144,
+      191,
+      155
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Academon",
+         "conf": 87.511116,
+         "x": 574.0,
+         "y": 771.0,
+         "w": 101.0,
+         "h": 18.0
+        },
+        {
+         "text": "_",
+         "conf": 35.770874,
+         "x": 692.0,
+         "y": 790.0,
+         "w": 7.0,
+         "h": 6.0
+        },
+        {
+         "text": "‘Academon",
+         "conf": 0.0,
+         "x": 574.0,
+         "y": 771.0,
+         "w": 125.0,
+         "h": 25.0
+        },
+        {
+         "text": "|",
+         "conf": 66.640869,
+         "x": 686.8,
+         "y": 767.0,
+         "w": 12.2,
+         "h": 29.0
+        }
+       ],
+       "text": "Academon ‘Academon | _"
+      },
+      {
+       "words": [
+        {
+         "text": "oo",
+         "conf": 0.0,
+         "x": 951.0,
+         "y": 767.0,
+         "w": 38.8,
+         "h": 29.0
+        }
+       ],
+       "text": "oo"
+      }
+     ],
+     "room": "00",
+     "room_raw": "oo",
+     "name": "Academon ‘Academon | _",
+     "num_side": "R",
+     "name_voted": "Academon ‘Academon | _"
+    }
+   ]
+  },
+  {
+   "x0": 567,
+   "x1": 1019,
+   "title": "FAUT Ul PACUILYy SUEICIE RET, UVC PIC |",
+   "header": "Classsom Buecing — Classroom Bagiledanscy |",
+   "category": "classroom",
+   "rows": [
+    {
+     "line": 2,
+     "comp": 45,
+     "bbox": [
+      569,
+      198,
+      1019,
+      222
+     ],
+     "text_bbox": [
+      0,
+      203,
+      862,
+      218
+     ],
+     "color": [
+      197,
+      209,
+      184
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Aaronsohn",
+         "conf": 86.189178,
+         "x": 577.0,
+         "y": 202.0,
+         "w": 100.0,
+         "h": 17.0
+        },
+        {
+         "text": "_Aaronsohn",
+         "conf": 24.903587,
+         "x": 577.0,
+         "y": 202.0,
+         "w": 100.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Aaronsohn _Aaronsohn"
+      },
+      {
+       "words": [
+        {
+         "text": "16",
+         "conf": 94.944069,
+         "x": 844.0,
+         "y": 200.0,
+         "w": 20.0,
+         "h": 17.0
+        }
+       ],
+       "text": "16"
+      }
+     ],
+     "room": "16",
+     "room_raw": "16",
+     "name": "Aaronsohn _Aaronsohn",
+     "num_side": "R",
+     "name_voted": "Aaronsohn _Aaronsohn"
+    },
+    {
+     "line": 3,
+     "comp": 45,
+     "bbox": [
+      569,
+      222,
+      1019,
+      247
+     ],
+     "text_bbox": [
+      0,
+      227,
+      861,
+      243
+     ],
+     "color": [
+      197,
+      209,
+      184
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Aaronsomw",
+         "conf": 12.880325,
+         "x": 577.0,
+         "y": 227.0,
+         "w": 100.0,
+         "h": 17.0
+        },
+        {
+         "text": "“Aaronsohn",
+         "conf": 0.0,
+         "x": 577.0,
+         "y": 227.0,
+         "w": 100.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Aaronsomw “Aaronsohn"
+      },
+      {
+       "words": [
+        {
+         "text": "17",
+         "conf": 68.996063,
+         "x": 844.0,
+         "y": 225.0,
+         "w": 19.0,
+         "h": 16.0
+        }
+       ],
+       "text": "17"
+      }
+     ],
+     "room": "17",
+     "room_raw": "17",
+     "name": "Aaronsomw “Aaronsohn",
+     "num_side": "R",
+     "name_voted": "Aaronsohn _Aaronsohn"
+    },
+    {
+     "line": 4,
+     "comp": 47,
+     "bbox": [
+      567,
+      247,
+      1019,
+      272
+     ],
+     "text_bbox": [
+      0,
+      252,
+      862,
+      268
+     ],
+     "color": [
+      241,
+      223,
+      229
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "KA-PICA",
+         "conf": 81.706566,
+         "x": 578.0,
+         "y": 252.0,
+         "w": 80.0,
+         "h": 17.0
+        },
+        {
+         "text": "—WCA-PICA",
+         "conf": 0.0,
+         "x": 578.0,
+         "y": 252.0,
+         "w": 80.0,
+         "h": 17.0
+        }
+       ],
+       "text": "KA-PICA —WCA-PICA"
+      },
+      {
+       "words": [
+        {
+         "text": "18",
+         "conf": 95.053192,
+         "x": 844.0,
+         "y": 250.0,
+         "w": 20.0,
+         "h": 16.0
+        }
+       ],
+       "text": "18"
+      }
+     ],
+     "room": "18",
+     "room_raw": "18",
+     "name": "KA-PICA —WCA-PICA",
+     "num_side": "R",
+     "name_voted": "KA-PICA —WCA-PICA"
+    },
+    {
+     "line": 5,
+     "comp": 47,
+     "bbox": [
+      567,
+      272,
+      1019,
+      296
+     ],
+     "text_bbox": [
+      0,
+      276,
+      998,
+      293
+     ],
+     "color": [
+      206,
+      158,
+      182
+     ],
+     "parts": [
+      {
+       "words": [
+        {
+         "text": "Moscona",
+         "conf": 84.757324,
+         "x": 577.0,
+         "y": 277.0,
+         "w": 82.0,
+         "h": 17.0
+        },
+        {
+         "text": "—Moascona",
+         "conf": 0.0,
+         "x": 577.0,
+         "y": 277.0,
+         "w": 82.0,
+         "h": 17.0
+        }
+       ],
+       "text": "Moscona —Moascona"
+      },
+      {
+       "words": [
+        {
+         "text": "Computer",
+         "conf": 96.461075,
+         "x": 842.0,
+         "y": 274.0,
+         "w": 92.0,
+         "h": 20.0
+        },
+        {
+         "text": "Center",
+         "conf": 96.56926,
+         "x": 939.0,
+         "y": 274.0,
+         "w": 61.0,
+         "h": 17.0
+        },
+        {
+         "text": "Computer",
+         "conf": 95.506264,
+         "x": 842.0,
+         "y": 272.0,
+         "w": 90.0,
+         "h": 24.0
+        },
+        {
+         "text": "Center",
+         "conf": 75.94809,
+         "x": 942.0,
+         "y": 272.0,
+         "w": 60.0,
+         "h": 24.0
+        },
+        {
+         "text": "—",
+         "conf": 26.124855,
+         "x": 1008.0,
+         "y": 272.0,
+         "w": 10.0,
+         "h": 24.0
+        }
+       ],
+       "text": "Computer Computer Center Center —"
+      }
+     ],
+     "room": null,
+     "room_raw": "Computer Computer Center Center —",
+     "name": "Moscona —Moascona",
+     "num_side": "R",
+     "name_voted": "Moscona —Moascona"
+    }
+   ]
+  }
+ ]
+}

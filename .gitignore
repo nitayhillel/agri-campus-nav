@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+.DS_Store
+__pycache__/
+vendor/debs/
+data/_*.png
+data/_*.tsv
+data/_*.txt
+data/ocr2-*-bin.png
+data/ocr-*-prep.png
+vendor/
