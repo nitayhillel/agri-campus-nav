@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import 'leaflet/dist/leaflet.css';
 
 export type LatLng = [number, number];
@@ -18,6 +18,10 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
   const L = useRef<any>(null);
   const layers = useRef<{ overlay?: any; user?: any; route?: any; target?: any; accuracy?: any }>({});
   const mapRef = useRef<any>(null);
+  // Set once the Leaflet map exists. Refs don't trigger re-renders, so without
+  // this the layer effects below can run (and bail out) before the map is ready
+  // and then never run again.
+  const [mapReady, setMapReady] = useState(false);
   const tapRef = useRef(onMapTap);
   tapRef.current = onMapTap;
 
@@ -55,6 +59,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       });
       map.on('click', (e: any) => tapRef.current([e.latlng.lat, e.latlng.lng]));
       mapRef.current = map;
+      setMapReady(true);
     })();
     return () => { cancelled = true; };
   }, []);
@@ -66,7 +71,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     if (layers.current.overlay) map.removeLayer(layers.current.overlay);
     layers.current.overlay = Lf.imageOverlay('/poster-northup.png', overlayBounds, { opacity: 0.85 }).addTo(map);
     map.fitBounds(overlayBounds, { padding: [10, 10] });
-  }, [overlayBounds]);
+  }, [overlayBounds, mapReady]);
 
   // user position
   useEffect(() => {
@@ -96,7 +101,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     if (!map || !Lf) return;
     if (layers.current.target) map.removeLayer(layers.current.target);
     if (target) layers.current.target = Lf.marker(target).addTo(map);
-  }, [target]);
+  }, [target, mapReady]);
 
   return <div ref={div} className="map" />;
 }
