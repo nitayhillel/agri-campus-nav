@@ -29,15 +29,30 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       L.current = leaflet;
       const map = leaflet.map(div.current, { zoomControl: true, attributionControl: true })
         .setView([31.9055, 34.8055], 17);
-      // CARTO Voyager raster tiles (OSM-based, free, no API key). The OSM volunteer
-      // tile servers return 403 to browsers that send no valid Referer/User-Agent,
-      // as happens inside the preview iframe, so they are not used for the basemap.
-      leaflet.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-        subdomains: 'abcd',
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-        referrerPolicy: 'strict-origin-when-cross-origin',
-      }).addTo(map);
+      // Basemap: Esri WorldStreetMap (free, no API key). CARTO's raster tiles
+      // started requiring an API key (tiles render "API KEY REQUIRED"), so they
+      // are no longer used. If Esri tiles fail, fall back to the official OSM
+      // tile server (works in real browsers that send a valid Referer).
+      const primaryUrl = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}';
+      const primaryAttr = 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012';
+      const fallbackUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+      const fallbackAttr = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+      const tiles = leaflet.tileLayer(primaryUrl, { maxZoom: 19, attribution: primaryAttr }).addTo(map);
+      let fellBack = false;
+      let tileErrors = 0;
+      tiles.on('tileerror', () => {
+        tileErrors += 1;
+        if (!fellBack && tileErrors >= 4) {
+          fellBack = true;
+          tiles.setUrl(fallbackUrl);
+          tiles.options.attribution = fallbackAttr;
+          const ctrl = (map as any).attributionControl;
+          if (ctrl) {
+            ctrl.removeAttribution(primaryAttr);
+            ctrl.addAttribution(fallbackAttr);
+          }
+        }
+      });
       map.on('click', (e: any) => tapRef.current([e.latlng.lat, e.latlng.lng]));
       mapRef.current = map;
     })();
