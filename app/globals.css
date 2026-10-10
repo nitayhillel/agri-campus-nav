@@ -34,7 +34,12 @@ body { overflow: hidden; background: #101f16; }
 .panel button.recalc { flex-shrink: 0; padding: 8px 16px; border-radius: 999px; border: 0; background: #2f6b3a; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .panel button.recalc:disabled { background: #c6d2c7; cursor: default; }
 .panel a { color: #2f6b3a; font-weight: 600; }
-.locate-btn { position: absolute; right: 0; bottom: calc(100% + 12px); width: 52px; height: 52px; border-radius: 50%; border: 0; background: #fff; color: #1a73e8; box-shadow: 0 4px 14px rgba(0,0,0,.28); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.panel { padding-inline-end: 44px; }
+.panel-close { position: absolute; top: 8px; inset-inline-end: 8px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #eef2ed; color: #33463a; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.locate-wrap { position: absolute; right: 12px; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); z-index: 1000; }
+.locate-wrap.with-panel { bottom: calc(var(--panel-h, 150px) + 24px + env(safe-area-inset-bottom, 0px)); }
+.toast { position: absolute; left: 12px; right: 76px; bottom: calc(32px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.94); border-radius: 12px; padding: 8px 12px; color: #8a5a00; font-size: 13px; z-index: 1000; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
+.locate-btn { position: relative; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #fff; color: #1a73e8; box-shadow: 0 4px 14px rgba(0,0,0,.28); cursor: pointer; display: flex; align-items: center; justify-content: center; }
 .locate-btn.active { background: #1a73e8; color: #fff; }
 .warn { color: #8a5a00; font-size: 13px; margin-top: 4px; }
 .pulse { width: 16px; height: 16px; border-radius: 50%; background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(26,115,232,.3); }

@@ -20,7 +20,7 @@ type Props = {
 export default function CampusMap({ overlayBounds, locale, userPos, route, target, locateSignal, onMapTap }: Props) {
   const div = useRef<HTMLDivElement>(null);
   const L = useRef<any>(null);
-  const layers = useRef<{ overlay?: any; user?: any; route?: any; target?: any; accuracy?: any }>({});
+  const layers = useRef<{ mask?: any; overlay?: any; user?: any; route?: any; target?: any; accuracy?: any }>({});
   const tilesRef = useRef<any>(null);
   const mapRef = useRef<any>(null);
   // Set once the Leaflet map exists. Refs don't trigger re-renders, so without
@@ -76,7 +76,7 @@ export default function CampusMap({ overlayBounds, locale, userPos, route, targe
   }, []);
 
   // poster overlay (north-up warp of the 2015 map, Hebrew or English to match
-  // the UI language). The map is locked to the overlay: the campus always fills
+  // the UI language).
   // the screen and the user can't pan or zoom out past it.
   useEffect(() => {
     const map = mapRef.current, Lf = L.current;
@@ -85,22 +85,37 @@ export default function CampusMap({ overlayBounds, locale, userPos, route, targe
     const url = locale === 'he' ? '/poster-northup-he.png' : '/poster-northup.png';
     layers.current.overlay = Lf.imageOverlay(url, overlayBounds, { opacity: 0.85 }).addTo(map);
     const bounds = Lf.latLngBounds(overlayBounds);
+    // Letterbox mask: an opaque world-sized polygon with a hole exactly over
+    // the poster, in a pane above the tiles but below the poster. When the user
+    // zooms out far enough to see the whole poster, the area around it shows as
+    // solid dark bars instead of surrounding streets.
+    if (!map.getPane('mask')) {
+      const pane = map.createPane('mask');
+      pane.style.zIndex = '350';
+      pane.style.pointerEvents = 'none';
+    }
+    if (!layers.current.mask) {
+      const sw = bounds.getSouthWest(), ne = bounds.getNorthEast();
+      layers.current.mask = Lf.polygon(
+        [
+          [[-89, -720], [89, -720], [89, 720], [-89, 720]],
+          [[sw.lat, sw.lng], [ne.lat, sw.lng], [ne.lat, ne.lng], [sw.lat, ne.lng]],
+        ],
+        { pane: 'mask', stroke: false, fillColor: '#101f16', fillOpacity: 1, interactive: false, renderer: Lf.svg({ pane: 'mask', padding: 3 }) }
+      ).addTo(map);
+    }
     // Keep the basemap itself campus-only too: tiles outside the bounds are
     // never loaded, so even a transient gap (resize, bounce) shows the map
     // backdrop instead of surrounding streets. Set before fitBounds so the
     // first tiles already respect it.
     if (tilesRef.current) tilesRef.current.options.bounds = bounds;
-    // Asymmetric padding keeps the fitted campus clear of the floating search
-    // bar (top) and the info card (bottom).
-    map.fitBounds(bounds, { paddingTopLeft: [12, 88], paddingBottomRight: [12, 156] });
+    // Start filled (campus covers the screen), but allow zooming out until
+    // the whole poster is visible; maxBounds keeps it centred, the mask hides
+    // everything around it. Recomputed on resize/rotation.
     map.setMaxBounds(bounds);
-    // Minimum zoom = the level where the viewport fits *inside* the campus
-    // (inside=true), so no zoom-out can ever reveal surrounding tiles. (The
-    // plain getBoundsZoom floors to the zoom grid, which left tile margins
-    // visible around the poster.) Recomputed on resize so rotation/resize
-    // can't open a gap at the edges.
-    const clampZoom = () => map.setMinZoom(map.getBoundsZoom(bounds, true));
+    const clampZoom = () => map.setMinZoom(map.getBoundsZoom(bounds, false));
     clampZoom();
+    map.setView(bounds.getCenter(), map.getBoundsZoom(bounds, true), { animate: false });
     map.on('resize', clampZoom);
     return () => { map.off('resize', clampZoom); };
   }, [overlayBounds, locale, mapReady]);
