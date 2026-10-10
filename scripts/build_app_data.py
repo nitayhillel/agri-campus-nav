@@ -87,7 +87,7 @@ for bi, b in enumerate(hier['buildings']):
                   'name_en_raw': b['name_en'], 'rooms': [r['room'] for r in rooms_here]})
     for ri, r in enumerate(b['rooms']):
         dests.append({**base, 'id': f'r-{b["id"]}-{ri}', 'kind': 'room', 'name_en': r['name_en'],
-                      'name_en_raw': r['name_en'], 'rooms': [r['room']] if r.get('room') else [],
+                      'name_en_raw': r['name_en'], 'name_he': r.get('name_he'), 'rooms': [r['room']] if r.get('room') else [],
                       'room_kind': r['kind']})
 
 # apply overrides

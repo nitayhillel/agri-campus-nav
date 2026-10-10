@@ -130,7 +130,7 @@ export default function Page() {
           {results.map((d) => (
             <div key={d.id} onClick={() => pick(d)} role="option">
               <span>
-                {d.kind === 'room' ? d.name_en : (d.name_he || d.name_en)}
+                {d.name_he || d.name_en}
                 {d.kind === 'building' && d.rooms?.length ? ` · ${d.rooms.join(', ')}` : ''}
                 {d.confidence === 'low' && <div className="conf-low">מיקום לא מאומת</div>}
               </span>
@@ -155,7 +155,7 @@ export default function Page() {
           <span>
             {target ? (
               target.kind === 'room'
-                ? <><b>{target.name_en}</b><br /><small>בניין: {target.building_en}</small></>
+                ? <><b>{target.name_he || target.name_en}</b><br /><small>בניין: {target.building_he || target.building_en}</small></>
                 : <b>{target.name_he || target.name_en}</b>
             ) : 'בחר יעד מהחיפוש'}
             {routeM != null && ` · ${Math.round(routeM)} מ׳ (בערך ${Math.max(1, Math.round(routeM / 80))} דק׳)`}

@@ -44,6 +44,11 @@
     "block_ways": []
   },
   "buildings": {
-    "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Either set kml_name (exact name of a placemark in data/faculty-places.json) or lat/lng directly (WGS84). lat/lng wins over kml_name. Buildings with no location are listed in data/hierarchy.json and are not routable."
+    "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Either set kml_name (exact name of a placemark in data/faculty-places.json) or lat/lng directly (WGS84). lat/lng wins over kml_name. Buildings with no location are listed in data/hierarchy.json and are not routable.",
+    "dean-of-student-affairs": {
+      "lat": 31.9039068,
+      "lng": 34.8036975,
+      "note": "Google My Maps placemark 'יעוץ' (user-provided)"
+    }
   }
 }

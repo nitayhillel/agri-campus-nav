@@ -269,12 +269,18 @@
      "room": "",
      "name_en": "Animals Sciences",
      "kind": "unit"
+    },
+    {
+     "room": "",
+     "name_en": "Animal Sciences Seminar Room",
+     "name_he": "חדר סמינרים בעלי חיים",
+     "kind": "classroom"
     }
    ],
-   "kml_name": null,
-   "lat": null,
-   "lng": null,
-   "location_source": null
+   "kml_name": "בעלי חיים",
+   "lat": 31.905,
+   "lng": 34.8036704,
+   "location_source": "kml-ambiguous"
   },
   {
    "id": "plant-institute-a",
@@ -314,12 +320,18 @@
      "room": "3114",
      "name_en": "Room 3114",
      "kind": "classroom"
+    },
+    {
+     "room": "",
+     "name_en": "Plant Seminar Room",
+     "name_he": "חדר סמינרים צמח",
+     "kind": "classroom"
     }
    ],
-   "kml_name": null,
-   "lat": null,
-   "lng": null,
-   "location_source": null
+   "kml_name": "הדסה",
+   "lat": 31.9053776,
+   "lng": 34.8020884,
+   "location_source": "kml"
   },
   {
    "id": "cabin-8",
@@ -580,19 +592,19 @@
      "kind": "lab"
     }
    ],
-   "kml_name": null,
-   "lat": null,
-   "lng": null,
-   "location_source": null
+   "kml_name": "‎מעבדות הוראה",
+   "lat": 31.9059194,
+   "lng": 34.8028656,
+   "location_source": "kml-ambiguous"
   },
   {
    "id": "dean-of-student-affairs",
    "name_en": "Deanship of Student Affairs",
    "rooms": [],
    "kml_name": null,
-   "lat": null,
-   "lng": null,
-   "location_source": null
+   "lat": 31.9039068,
+   "lng": 34.8036975,
+   "location_source": "override"
   }
  ]
 }
