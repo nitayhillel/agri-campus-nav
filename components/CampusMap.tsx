@@ -4,19 +4,24 @@ import 'leaflet/dist/leaflet.css';
 
 export type LatLng = [number, number];
 
+export type LocateSignal = { center: LatLng; minZoom: number; tick: number } | null;
+
 type Props = {
   overlayBounds: [LatLng, LatLng] | null;
+  locale: 'he' | 'en';
   userPos: LatLng | null;
   route: LatLng[] | null;
   target: LatLng | null;
+  locateSignal: LocateSignal;
   onMapTap: (p: LatLng) => void;
 };
 
 // Leaflet is loaded only in the browser (it touches `window`).
-export default function CampusMap({ overlayBounds, userPos, route, target, onMapTap }: Props) {
+export default function CampusMap({ overlayBounds, locale, userPos, route, target, locateSignal, onMapTap }: Props) {
   const div = useRef<HTMLDivElement>(null);
   const L = useRef<any>(null);
   const layers = useRef<{ overlay?: any; user?: any; route?: any; target?: any; accuracy?: any }>({});
+  const tilesRef = useRef<any>(null);
   const mapRef = useRef<any>(null);
   // Set once the Leaflet map exists. Refs don't trigger re-renders, so without
   // this the layer effects below can run (and bail out) before the map is ready
@@ -31,8 +36,13 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       const leaflet = (await import('leaflet')).default;
       if (cancelled || !div.current || mapRef.current) return;
       L.current = leaflet;
-      const map = leaflet.map(div.current, { zoomControl: true, attributionControl: true })
-        .setView([31.9055, 34.8055], 17);
+      const map = leaflet.map(div.current, {
+        zoomControl: true,
+        attributionControl: true,
+        zoomSnap: 0.25,          // smooth fractional zoom (needed for an exact min-zoom fit)
+        zoomDelta: 0.5,
+        bounceAtZoomLimits: false, // zoom limits are hard stops, no rubber-band past them
+      }).setView([31.9055, 34.8055], 17);
       // Basemap: Esri WorldStreetMap (free, no API key). CARTO's raster tiles
       // started requiring an API key (tiles render "API KEY REQUIRED"), so they
       // are no longer used. If Esri tiles fail, fall back to the official OSM
@@ -42,6 +52,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       const fallbackUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
       const fallbackAttr = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
       const tiles = leaflet.tileLayer(primaryUrl, { maxZoom: 19, attribution: primaryAttr }).addTo(map);
+      tilesRef.current = tiles;
       let fellBack = false;
       let tileErrors = 0;
       tiles.on('tileerror', () => {
@@ -64,24 +75,35 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     return () => { cancelled = true; };
   }, []);
 
-  // poster overlay (north-up warp of the 2015 map). The map is locked to the
-  // overlay: the campus always fills the screen and the user can't pan or
-  // zoom out past it.
+  // poster overlay (north-up warp of the 2015 map, Hebrew or English to match
+  // the UI language). The map is locked to the overlay: the campus always fills
+  // the screen and the user can't pan or zoom out past it.
   useEffect(() => {
     const map = mapRef.current, Lf = L.current;
     if (!map || !Lf || !overlayBounds) return;
     if (layers.current.overlay) map.removeLayer(layers.current.overlay);
-    layers.current.overlay = Lf.imageOverlay('/poster-northup.png', overlayBounds, { opacity: 0.85 }).addTo(map);
+    const url = locale === 'he' ? '/poster-northup-he.png' : '/poster-northup.png';
+    layers.current.overlay = Lf.imageOverlay(url, overlayBounds, { opacity: 0.85 }).addTo(map);
     const bounds = Lf.latLngBounds(overlayBounds);
-    map.fitBounds(bounds, { padding: [10, 10] });
+    // Keep the basemap itself campus-only too: tiles outside the bounds are
+    // never loaded, so even a transient gap (resize, bounce) shows the map
+    // backdrop instead of surrounding streets. Set before fitBounds so the
+    // first tiles already respect it.
+    if (tilesRef.current) tilesRef.current.options.bounds = bounds;
+    // Asymmetric padding keeps the fitted campus clear of the floating search
+    // bar (top) and the info card (bottom).
+    map.fitBounds(bounds, { paddingTopLeft: [12, 88], paddingBottomRight: [12, 156] });
     map.setMaxBounds(bounds);
-    // Don't allow zooming out past the point where the campus fills the screen
-    // (recomputed on resize so rotation/resize can't open a gap at the edges).
-    const clampZoom = () => map.setMinZoom(map.getBoundsZoom(bounds));
+    // Minimum zoom = the level where the viewport fits *inside* the campus
+    // (inside=true), so no zoom-out can ever reveal surrounding tiles. (The
+    // plain getBoundsZoom floors to the zoom grid, which left tile margins
+    // visible around the poster.) Recomputed on resize so rotation/resize
+    // can't open a gap at the edges.
+    const clampZoom = () => map.setMinZoom(map.getBoundsZoom(bounds, true));
     clampZoom();
     map.on('resize', clampZoom);
     return () => { map.off('resize', clampZoom); };
-  }, [overlayBounds, mapReady]);
+  }, [overlayBounds, locale, mapReady]);
 
   // user position
   useEffect(() => {
@@ -93,7 +115,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
         icon: Lf.divIcon({ className: '', html: '<div class="pulse"></div>', iconSize: [16, 16] }),
       }).addTo(map);
     }
-  }, [userPos]);
+  }, [userPos, mapReady]);
 
   // route polyline
   useEffect(() => {
@@ -103,7 +125,7 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     if (route && route.length > 1) {
       layers.current.route = Lf.polyline(route, { color: '#1a73e8', weight: 6, opacity: 0.85 }).addTo(map);
     }
-  }, [route]);
+  }, [route, mapReady]);
 
   // destination marker: an inline-SVG pin via divIcon, so it needs no image
   // assets (Leaflet's default PNG marker 404s under bundlers and renders as a
@@ -123,6 +145,13 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       }).addTo(map);
     }
   }, [target, mapReady]);
+
+  // "locate me": smooth-fly to the user's position (never zooming out).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !locateSignal) return;
+    map.flyTo(locateSignal.center, Math.max(map.getZoom(), locateSignal.minZoom), { duration: 0.8 });
+  }, [locateSignal, mapReady]);
 
   return <div ref={div} className="map" />;
 }

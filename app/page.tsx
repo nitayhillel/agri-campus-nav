@@ -1,10 +1,10 @@
 'use client';
 import dynamic from 'next/dynamic';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { LatLng } from '../components/CampusMap';
+import type { LatLng, LocateSignal } from '../components/CampusMap';
 import { buildAdjacency, shortestPath, nearestNode, distanceToRoute, pathLatLngs, haversine } from '../lib/routing.js';
 import { searchDestinations } from '../lib/search.js';
-import { STRINGS, detectLocale, saveLocale } from '../lib/i18n.js';
+import { STRINGS, initialLocale, saveLocale } from '../lib/i18n.js';
 
 const CampusMap = dynamic(() => import('../components/CampusMap'), { ssr: false });
 
@@ -22,8 +22,8 @@ const REROUTE_OFF_M = 25;     // re-plan when the user is this far off the route
 const MOVE_REPLAN_M = 8;      // re-plan at least every time the user moves this far
 
 export default function Page() {
-  // 'he' matches the SSR HTML (see layout.tsx); the mount effect below corrects
-  // it from the saved choice / device language without a hydration mismatch.
+  // 'he' matches the SSR HTML (see layout.tsx); the mount effect below applies
+  // a remembered manual choice without a hydration mismatch.
   const [locale, setLocale] = useState<'he' | 'en'>('he');
   const t = STRINGS[locale];
   const [dests, setDests] = useState<Dest[]>([]);
@@ -38,12 +38,15 @@ export default function Page() {
   const [routeM, setRouteM] = useState<number | null>(null);
   const [tracking, setTracking] = useState(false);
   const [status, setStatus] = useState<Status>(null);
+  const [locateSignal, setLocateSignal] = useState<LocateSignal>(null);
+  const locateTick = useRef(0);
+  const centerOnFixRef = useRef(false);
   const adjRef = useRef<any>(null);
   const lastPlanRef = useRef<LatLng | null>(null);
   const pathRef = useRef<number[] | null>(null);
 
-  // default language: saved choice, else the device/browser language
-  useEffect(() => { setLocale(detectLocale()); }, []);
+  // default language: Hebrew, unless the user manually chose otherwise before
+  useEffect(() => { setLocale(initialLocale()); }, []);
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === 'he' ? 'rtl' : 'ltr';
@@ -122,6 +125,26 @@ export default function Page() {
     return () => navigator.geolocation.clearWatch(id);
   }, [tracking]);
 
+  // "locate me": enable GPS (asks permission on first use) and fly to the fix
+  function locate() {
+    if (!tracking) setTracking(true);
+    if (userPos) {
+      locateTick.current += 1;
+      setLocateSignal({ center: userPos, minZoom: 18, tick: locateTick.current });
+    } else {
+      centerOnFixRef.current = true;
+    }
+  }
+
+  // first fix after tapping locate: center on it
+  useEffect(() => {
+    if (userPos && centerOnFixRef.current) {
+      centerOnFixRef.current = false;
+      locateTick.current += 1;
+      setLocateSignal({ center: userPos, minZoom: 18, tick: locateTick.current });
+    }
+  }, [userPos]);
+
   function pick(d: Dest) {
     setTarget(d);
     setQuery(dname(d));
@@ -155,10 +178,7 @@ export default function Page() {
             EN
           </button>
         </div>
-        <button onClick={() => setTracking((s) => !s)} aria-pressed={tracking}>
-          {tracking ? t.gpsStop : t.gpsStart}
-        </button>
-        {target && <button onClick={clearAll} aria-label={t.clearAria}>✕</button>}
+        {target && <button className="icon-btn" onClick={clearAll} aria-label={t.clearAria}>✕</button>}
       </div>
 
       {open && results.length > 0 && (
@@ -180,13 +200,22 @@ export default function Page() {
 
       <CampusMap
         overlayBounds={overlay}
+        locale={locale}
         userPos={userPos}
         route={route}
         target={target ? [target.lat, target.lng] : null}
+        locateSignal={locateSignal}
         onMapTap={(p) => { setUserPos(p); setAcc(null); }}
       />
 
       <div className="panel">
+        <button type="button" className={`locate-btn${tracking ? ' active' : ''}`} onClick={locate} aria-label={t.locateAria} aria-pressed={tracking}>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+            <path d="M12 1.5v3.5M12 19v3.5M1.5 12H5M19 12h3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+        </button>
         <div className="row">
           <span>
             {target ? (
@@ -196,7 +225,7 @@ export default function Page() {
             ) : t.pickTarget}
             {routeM != null && t.routeSummary(Math.round(routeM), Math.max(1, Math.round(routeM / 80)))}
           </span>
-          <button onClick={() => userPos && target && plan(userPos, target)} disabled={!userPos || !target}>
+          <button className="recalc" onClick={() => userPos && target && plan(userPos, target)} disabled={!userPos || !target}>
             {t.recalc}
           </button>
         </div>

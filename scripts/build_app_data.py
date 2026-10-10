@@ -12,6 +12,7 @@ Outputs:
   public/data/destinations.json  same, for the app
   public/data/graph.json         walkway graph (nodes [lat,lng], edges with meters)
   public/poster-northup.png      poster warped to north-up (for the map overlay)
+  public/poster-northup-he.png   Hebrew poster warped to north-up (same bounds)
   public/data/overlay.json       overlay bounds [[south,west],[north,east]]
 """
 import os, json, math, heapq
@@ -202,9 +203,22 @@ json.dump({'nodes': out_nodes, 'edges': out_edges},
           open(os.path.join(PUB, 'data', 'graph.json'), 'w'), separators=(',', ':'))
 print('graph kept nodes:', len(out_nodes), 'edges:', len(out_edges), 'destinations routable:', len(dests))
 
-# ---------- north-up poster overlay ----------
-poster = cv2.imread(os.path.join(DATA, 'map-eng-2015-aligned.png'), cv2.IMREAD_COLOR)
-PH, PW = poster.shape[:2]
+# ---------- north-up poster overlays (English + Hebrew) ----------
+# Both posters share the same pixel geometry (the English one was warped into
+# Hebrew pixel space by compare_layouts.py), so one georeference serves both.
+OVERLAY_SOURCES = [
+    ('map-eng-2015-aligned.png', 'poster-northup.png'),
+    ('map-heb-2015.png', 'poster-northup-he.png'),
+]
+_sizes = set()
+for _s, _o in OVERLAY_SOURCES:
+    _im = cv2.imread(os.path.join(DATA, _s), cv2.IMREAD_COLOR)
+    if _im is None:
+        raise SystemExit(f'missing overlay source: {_s}')
+    _sizes.add(_im.shape[:2])
+if len(_sizes) != 1:
+    raise SystemExit(f'overlay sources have different geometries: {_sizes}; re-align before warping')
+PH, PW = _sizes.pop()
 corners = [px_to_ll(0, 0), px_to_ll(PW, 0), px_to_ll(0, PH), px_to_ll(PW, PH)]
 south = min(c[0] for c in corners); north = max(c[0] for c in corners)
 west = min(c[1] for c in corners); east = max(c[1] for c in corners)
@@ -222,13 +236,16 @@ rhs = np.stack([LNG - M[0, 2], LAT - M[1, 2]], 0)
 xy = np.einsum('ij,jhw->ihw', Ainv, rhs)
 mapx = xy[0].astype(np.float32)
 mapy = xy[1].astype(np.float32)
-warped = cv2.remap(poster, mapx, mapy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT,
-                   borderValue=(255, 255, 255))
 alpha = cv2.remap(np.full((PH, PW), 255, np.uint8), mapx, mapy, cv2.INTER_NEAREST,
                   borderMode=cv2.BORDER_CONSTANT, borderValue=0)
-rgba = cv2.cvtColor(warped, cv2.COLOR_BGR2RGBA)
-rgba[:, :, 3] = alpha
-Image.fromarray(rgba).save(os.path.join(PUB, 'poster-northup.png'), optimize=True)
+for src_name, out_name in OVERLAY_SOURCES:
+    poster = cv2.imread(os.path.join(DATA, src_name), cv2.IMREAD_COLOR)
+    warped = cv2.remap(poster, mapx, mapy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT,
+                       borderValue=(255, 255, 255))
+    rgba = cv2.cvtColor(warped, cv2.COLOR_BGR2RGBA)
+    rgba[:, :, 3] = alpha
+    Image.fromarray(rgba).save(os.path.join(PUB, out_name), optimize=True)
+    print('overlay', out_name, OUT_W, 'x', OUT_H)
 json.dump({'bounds': [[south, west], [north, east]]},
           open(os.path.join(PUB, 'data', 'overlay.json'), 'w'))
-print('overlay', OUT_W, 'x', OUT_H, 'bounds', [[round(south, 6), round(west, 6)], [round(north, 6), round(east, 6)]])
+print('bounds', [[round(south, 6), round(west, 6)], [round(north, 6), round(east, 6)]])

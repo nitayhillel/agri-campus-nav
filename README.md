@@ -3,7 +3,8 @@
 A free, installable, offline-capable PWA that shows the 2015 faculty map on a real
 map, lets you search rooms and buildings (Hebrew or English), and routes you from
 your GPS position with live re-routing. The UI is bilingual (Hebrew/English) with
-a top-bar switch; the default follows the browser language. Stack: Next.js (App Router)
+a top-bar switch (Hebrew by default); the 2015 overlay poster switches language
+too. Stack: Next.js (App Router)
 + TypeScript, Leaflet, OpenStreetMap tiles and data, a service worker. No API keys, no paid services.
 
 ## Status (read this first)
@@ -79,7 +80,9 @@ npm run dev       # http://localhost:3000
 npm run build && npm start
 ```
 
-On a desktop, tap the map to set your location (GPS is not available there).
+On a desktop, tap the map to set your location (GPS is not available there). The round
+location button at the bottom right enables GPS and centers the map on you. Panning
+and zooming are locked to the campus overlay.
 
 ## Deploy to Vercel (free Hobby tier)
 
