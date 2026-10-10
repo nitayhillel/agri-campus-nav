@@ -1,9 +1,10 @@
 'use client';
 import dynamic from 'next/dynamic';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { LatLng } from '../components/CampusMap';
+import type { LatLng, LocateSignal } from '../components/CampusMap';
 import { buildAdjacency, shortestPath, nearestNode, distanceToRoute, pathLatLngs, haversine } from '../lib/routing.js';
 import { searchDestinations } from '../lib/search.js';
+import { STRINGS, initialLocale, saveLocale } from '../lib/i18n.js';
 
 const CampusMap = dynamic(() => import('../components/CampusMap'), { ssr: false });
 
@@ -13,11 +14,18 @@ type Dest = {
   lat: number; lng: number; node: number; confidence?: string; ambiguous?: boolean; flag?: string;
 };
 type Graph = { nodes: LatLng[]; edges: [number, number, number][] };
+// Status messages are stored as keys (+ optional arg) so they re-render in the
+// active language instead of freezing in whatever language was active when set.
+type Status = { key: 'dataLoadFail' | 'noRoute' | 'offRoute' | 'tapToLocate' | 'gpsError'; arg?: string } | null;
 
 const REROUTE_OFF_M = 25;     // re-plan when the user is this far off the route
 const MOVE_REPLAN_M = 8;      // re-plan at least every time the user moves this far
 
 export default function Page() {
+  // 'he' matches the SSR HTML (see layout.tsx); the mount effect below applies
+  // a remembered manual choice without a hydration mismatch.
+  const [locale, setLocale] = useState<'he' | 'en'>('he');
+  const t = STRINGS[locale];
   const [dests, setDests] = useState<Dest[]>([]);
   const [graph, setGraph] = useState<Graph | null>(null);
   const [overlay, setOverlay] = useState<[LatLng, LatLng] | null>(null);
@@ -29,10 +37,33 @@ export default function Page() {
   const [route, setRoute] = useState<LatLng[] | null>(null);
   const [routeM, setRouteM] = useState<number | null>(null);
   const [tracking, setTracking] = useState(false);
-  const [status, setStatus] = useState<string>('');
+  const [status, setStatus] = useState<Status>(null);
+  const [locateSignal, setLocateSignal] = useState<LocateSignal>(null);
+  const locateTick = useRef(0);
+  const centerOnFixRef = useRef(false);
   const adjRef = useRef<any>(null);
   const lastPlanRef = useRef<LatLng | null>(null);
   const pathRef = useRef<number[] | null>(null);
+
+  // default language: Hebrew, unless the user manually chose otherwise before
+  useEffect(() => { setLocale(initialLocale()); }, []);
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = locale === 'he' ? 'rtl' : 'ltr';
+  }, [locale]);
+
+  function setLang(l: 'he' | 'en') {
+    saveLocale(l);
+    setLocale(l);
+  }
+
+  // locale-aware display names (fall back to whichever language exists)
+  const dname = (d: Dest): string =>
+    (locale === 'he' ? d.name_he || d.name_en : d.name_en || d.name_he) ?? '';
+  const bname = (d: Dest) =>
+    (locale === 'he' ? d.building_he || d.building_en : d.building_en || d.building_he) || '';
+
+  const statusText = !status ? '' : status.key === 'gpsError' ? t.gpsError(status.arg ?? '') : t[status.key];
 
   useEffect(() => {
     Promise.all([
@@ -44,7 +75,7 @@ export default function Page() {
       setGraph(g);
       adjRef.current = buildAdjacency(g);
       setOverlay(o.bounds);
-    }).catch(() => setStatus('לא ניתן לטעון את נתוני הקמפוס'));
+    }).catch(() => setStatus({ key: 'dataLoadFail' }));
   }, []);
 
   const results: Dest[] = useMemo(() => searchDestinations(dests, query, 25) as Dest[], [dests, query]);
@@ -58,14 +89,14 @@ export default function Page() {
       setRoute(null);
       setRouteM(null);
       pathRef.current = null;
-      setStatus('אין מסלול הליכה למיקום הזה');
+      setStatus({ key: 'noRoute' });
       return;
     }
     pathRef.current = r.path;
     setRoute([from, ...pathLatLngs(graph, r.path), [dest.lat, dest.lng]]);
     setRouteM(r.meters ?? null);
     lastPlanRef.current = from;
-    setStatus('');
+    setStatus(null);
   }
 
   // when the target or the position changes, decide whether to re-plan
@@ -75,7 +106,7 @@ export default function Page() {
     const offRoute = path ? distanceToRoute(graph, userPos[0], userPos[1], path) : Infinity;
     const movedFar = lastPlanRef.current ? haversine(lastPlanRef.current, userPos) > MOVE_REPLAN_M : true;
     if (!path || offRoute > REROUTE_OFF_M || (tracking && movedFar)) {
-      if (path && offRoute > REROUTE_OFF_M) setStatus('מחוץ למסלול, מחשב מחדש');
+      if (path && offRoute > REROUTE_OFF_M) setStatus({ key: 'offRoute' });
       plan(userPos, target);
     }
   }, [userPos, target, graph, tracking]);
@@ -88,17 +119,37 @@ export default function Page() {
         setUserPos([p.coords.latitude, p.coords.longitude]);
         setAcc(Math.round(p.coords.accuracy));
       },
-      (err) => setStatus(`שגיאת GPS: ${err.message}`),
+      (err) => setStatus({ key: 'gpsError', arg: err.message }),
       { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 }
     );
     return () => navigator.geolocation.clearWatch(id);
   }, [tracking]);
 
+  // "locate me": enable GPS (asks permission on first use) and fly to the fix
+  function locate() {
+    if (!tracking) setTracking(true);
+    if (userPos) {
+      locateTick.current += 1;
+      setLocateSignal({ center: userPos, minZoom: 18, tick: locateTick.current });
+    } else {
+      centerOnFixRef.current = true;
+    }
+  }
+
+  // first fix after tapping locate: center on it
+  useEffect(() => {
+    if (userPos && centerOnFixRef.current) {
+      centerOnFixRef.current = false;
+      locateTick.current += 1;
+      setLocateSignal({ center: userPos, minZoom: 18, tick: locateTick.current });
+    }
+  }, [userPos]);
+
   function pick(d: Dest) {
     setTarget(d);
-    setQuery(d.name_he || d.name_en);
+    setQuery(dname(d));
     setOpen(false);
-    if (!tracking && !userPos) setStatus('לחץ על המפה לקביעת המיקום שלך, או הפעל GPS');
+    if (!tracking && !userPos) setStatus({ key: 'tapToLocate' });
   }
 
   function clearAll() {
@@ -106,7 +157,7 @@ export default function Page() {
     setRoute(null);
     setRouteM(null);
     pathRef.current = null;
-    setStatus('');
+    setStatus(null);
   }
 
   return (
@@ -114,15 +165,20 @@ export default function Page() {
       <div className="topbar">
         <input
           value={query}
-          placeholder="חיפוש חדר או בניין / Search room or building"
+          placeholder={t.searchPlaceholder}
           onChange={(e) => { setQuery(e.target.value); setOpen(true); }}
           onFocus={() => setOpen(true)}
-          aria-label="חיפוש יעד"
+          aria-label={t.searchAria}
         />
-        <button onClick={() => setTracking((t) => !t)} aria-pressed={tracking}>
-          {tracking ? 'עצור GPS' : 'הפעל GPS'}
-        </button>
-        {target && <button onClick={clearAll} aria-label="נקה">✕</button>}
+        <div className="lang-switch" role="group" aria-label={t.langGroupAria}>
+          <button type="button" className={locale === 'he' ? 'on' : ''} onClick={() => setLang('he')} aria-pressed={locale === 'he'}>
+            עב
+          </button>
+          <button type="button" className={locale === 'en' ? 'on' : ''} onClick={() => setLang('en')} aria-pressed={locale === 'en'}>
+            EN
+          </button>
+        </div>
+        {target && <button className="icon-btn" onClick={clearAll} aria-label={t.clearAria}>✕</button>}
       </div>
 
       {open && results.length > 0 && (
@@ -130,12 +186,12 @@ export default function Page() {
           {results.map((d) => (
             <div key={d.id} onClick={() => pick(d)} role="option">
               <span>
-                {d.name_he || d.name_en}
+                {dname(d)}
                 {d.kind === 'building' && d.rooms?.length ? ` · ${d.rooms.join(', ')}` : ''}
-                {d.confidence === 'low' && <div className="conf-low">מיקום לא מאומת</div>}
+                {d.confidence === 'low' && <div className="conf-low">{t.unverified}</div>}
               </span>
               <small>
-                {d.kind === 'room' ? `${d.building_en} (ניווט לבניין)` : d.name_en}
+                {d.kind === 'room' ? `${bname(d)} (${t.routesToBuilding})` : locale === 'he' ? d.name_en : d.name_he || ''}
               </small>
             </div>
           ))}
@@ -144,39 +200,48 @@ export default function Page() {
 
       <CampusMap
         overlayBounds={overlay}
+        locale={locale}
         userPos={userPos}
         route={route}
         target={target ? [target.lat, target.lng] : null}
+        locateSignal={locateSignal}
         onMapTap={(p) => { setUserPos(p); setAcc(null); }}
       />
 
       <div className="panel">
+        <button type="button" className={`locate-btn${tracking ? ' active' : ''}`} onClick={locate} aria-label={t.locateAria} aria-pressed={tracking}>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+            <path d="M12 1.5v3.5M12 19v3.5M1.5 12H5M19 12h3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+        </button>
         <div className="row">
           <span>
             {target ? (
               target.kind === 'room'
-                ? <><b>{target.name_he || target.name_en}</b><br /><small>בניין: {target.building_he || target.building_en}</small></>
-                : <b>{target.name_he || target.name_en}</b>
-            ) : 'בחר יעד מהחיפוש'}
-            {routeM != null && ` · ${Math.round(routeM)} מ׳ (בערך ${Math.max(1, Math.round(routeM / 80))} דק׳)`}
+                ? <><b>{dname(target)}</b><br /><small>{t.buildingLabel}: {bname(target)}</small></>
+                : <b>{dname(target)}</b>
+            ) : t.pickTarget}
+            {routeM != null && t.routeSummary(Math.round(routeM), Math.max(1, Math.round(routeM / 80)))}
           </span>
-          <button onClick={() => userPos && target && plan(userPos, target)} disabled={!userPos || !target}>
-            חשב מחדש
+          <button className="recalc" onClick={() => userPos && target && plan(userPos, target)} disabled={!userPos || !target}>
+            {t.recalc}
           </button>
         </div>
-        {status && <div className="warn">{status}</div>}
-        {!status && userPos && (
+        {statusText && <div className="warn">{statusText}</div>}
+        {!statusText && userPos && (
           <div className="warn">
-            מיקום: {userPos[0].toFixed(5)}, {userPos[1].toFixed(5)}{acc != null ? ` · דיוק ±${acc} מ׳` : ' (נקבע ידנית)'}
+            {t.location(userPos[0].toFixed(5), userPos[1].toFixed(5))}{acc != null ? t.accuracy(acc) : t.manualPos}
           </div>
         )}
         {target && (
           <div className="warn">
-            <a href={`https://www.google.com/maps/dir/?api=1&destination=${target.lat},${target.lng}&travelmode=walking`} target="_blank" rel="noopener noreferrer">פתח בניווט של Google Maps</a>
+            <a href={`https://www.google.com/maps/dir/?api=1&destination=${target.lat},${target.lng}&travelmode=walking`} target="_blank" rel="noopener noreferrer">{t.gmapsLink}</a>
           </div>
         )}
-        {target?.ambiguous && <div className="warn">שים לב: מיקום היעד מוערך, ייתכן שאינו מדויק</div>}
-        {target?.flag && <div className="warn">שים לב: היעד רחוק מהשביל הקרוב ({target.flag})</div>}
+        {target?.ambiguous && <div className="warn">{t.ambiguousWarn}</div>}
+        {target?.flag && <div className="warn">{t.farWarn(target.flag)}</div>}
       </div>
     </div>
   );
