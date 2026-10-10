@@ -29,9 +29,14 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
       L.current = leaflet;
       const map = leaflet.map(div.current, { zoomControl: true, attributionControl: true })
         .setView([31.9055, 34.8055], 17);
-      leaflet.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      // CARTO Voyager raster tiles (OSM-based, free, no API key). The OSM volunteer
+      // tile servers return 403 to browsers that send no valid Referer/User-Agent,
+      // as happens inside the preview iframe, so they are not used for the basemap.
+      leaflet.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+        subdomains: 'abcd',
         maxZoom: 19,
-        attribution: '&copy; OpenStreetMap contributors',
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+        referrerPolicy: 'strict-origin-when-cross-origin',
       }).addTo(map);
       map.on('click', (e: any) => tapRef.current([e.latlng.lat, e.latlng.lng]));
       mapRef.current = map;

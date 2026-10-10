@@ -102,6 +102,6 @@ On a desktop, tap the map to set your location (GPS is not available there).
 
 ## Licences and attribution
 
-Map data © OpenStreetMap contributors (ODbL). Poster © The Center for Computational
+Map data © OpenStreetMap contributors (ODbL). Basemap tiles: CARTO Voyager (OSM-based, free, no key). The OSM volunteer tile servers are not used because they return 403 to browsers without a valid referer, as in the preview iframe. Poster © The Center for Computational
 Geography, The Hebrew University of Jerusalem (2015); used here for navigation with
 attribution. Check the poster's terms before publishing commercially.

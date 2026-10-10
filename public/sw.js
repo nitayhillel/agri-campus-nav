@@ -1,6 +1,6 @@
 // Service worker: precaches the app shell and campus data; runtime-caches the
 // Next.js bundles and OpenStreetMap tiles the user has already loaded.
-const VERSION = 'campus-nav-v1';
+const VERSION = 'campus-nav-v2';
 const SHELL = ['/', '/manifest.webmanifest', '/poster-northup.png', '/data/destinations.json',
   '/data/graph.json', '/data/overlay.json', '/icons/icon-192.png', '/icons/icon-512.png'];
 
@@ -20,7 +20,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  const isTile = url.hostname.endsWith('tile.openstreetmap.org');
+  const isTile = url.hostname.endsWith('basemaps.cartocdn.com') || url.hostname.endsWith('tile.openstreetmap.org');
   const isSameOrigin = url.origin === self.location.origin;
   if (!isTile && !isSameOrigin) return;
 
