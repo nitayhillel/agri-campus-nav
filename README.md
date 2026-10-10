@@ -2,8 +2,9 @@
 
 A free, installable, offline-capable PWA that shows the 2015 faculty map on a real
 map, lets you search rooms and buildings (Hebrew or English), and routes you from
-your GPS position with live re-routing. Stack: Next.js (App Router) + TypeScript,
-Leaflet, OpenStreetMap tiles and data, a service worker. No API keys, no paid services.
+your GPS position with live re-routing. The UI is bilingual (Hebrew/English) with
+a top-bar switch; the default follows the browser language. Stack: Next.js (App Router)
++ TypeScript, Leaflet, OpenStreetMap tiles and data, a service worker. No API keys, no paid services.
 
 ## Status (read this first)
 

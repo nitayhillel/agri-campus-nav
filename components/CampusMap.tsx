@@ -64,13 +64,23 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     return () => { cancelled = true; };
   }, []);
 
-  // poster overlay (north-up warp of the 2015 map)
+  // poster overlay (north-up warp of the 2015 map). The map is locked to the
+  // overlay: the campus always fills the screen and the user can't pan or
+  // zoom out past it.
   useEffect(() => {
     const map = mapRef.current, Lf = L.current;
     if (!map || !Lf || !overlayBounds) return;
     if (layers.current.overlay) map.removeLayer(layers.current.overlay);
     layers.current.overlay = Lf.imageOverlay('/poster-northup.png', overlayBounds, { opacity: 0.85 }).addTo(map);
-    map.fitBounds(overlayBounds, { padding: [10, 10] });
+    const bounds = Lf.latLngBounds(overlayBounds);
+    map.fitBounds(bounds, { padding: [10, 10] });
+    map.setMaxBounds(bounds);
+    // Don't allow zooming out past the point where the campus fills the screen
+    // (recomputed on resize so rotation/resize can't open a gap at the edges).
+    const clampZoom = () => map.setMinZoom(map.getBoundsZoom(bounds));
+    clampZoom();
+    map.on('resize', clampZoom);
+    return () => { map.off('resize', clampZoom); };
   }, [overlayBounds, mapReady]);
 
   // user position
@@ -95,12 +105,23 @@ export default function CampusMap({ overlayBounds, userPos, route, target, onMap
     }
   }, [route]);
 
-  // destination marker
+  // destination marker: an inline-SVG pin via divIcon, so it needs no image
+  // assets (Leaflet's default PNG marker 404s under bundlers and renders as a
+  // broken-image placeholder).
   useEffect(() => {
     const map = mapRef.current, Lf = L.current;
     if (!map || !Lf) return;
     if (layers.current.target) map.removeLayer(layers.current.target);
-    if (target) layers.current.target = Lf.marker(target).addTo(map);
+    if (target) {
+      layers.current.target = Lf.marker(target, {
+        icon: Lf.divIcon({
+          className: 'dest-pin',
+          html: '<svg width="30" height="42" viewBox="0 0 30 42" aria-hidden="true"><path d="M15 1.5C7.6 1.5 1.5 7.6 1.5 15c0 10.2 13.5 25.5 13.5 25.5S28.5 25.2 28.5 15C28.5 7.6 22.4 1.5 15 1.5z" fill="#d93025" stroke="#ffffff" stroke-width="2"/><circle cx="15" cy="15" r="5.5" fill="#ffffff"/></svg>',
+          iconSize: [30, 42],
+          iconAnchor: [15, 41],
+        }),
+      }).addTo(map);
+    }
   }, [target, mapReady]);
 
   return <div ref={div} className="map" />;
