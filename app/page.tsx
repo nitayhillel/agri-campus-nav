@@ -44,6 +44,7 @@ export default function Page() {
   const adjRef = useRef<any>(null);
   const lastPlanRef = useRef<LatLng | null>(null);
   const pathRef = useRef<number[] | null>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
 
   // default language: Hebrew, unless the user manually chose otherwise before
   useEffect(() => { setLocale(initialLocale()); }, []);
@@ -145,14 +146,41 @@ export default function Page() {
     }
   }, [userPos]);
 
+  // Back gesture cancels a selection: picking a destination pushes one history
+  // entry; popping it (back button / swipe) clears the selection and route.
+  useEffect(() => {
+    const onPop = () => clearSelection();
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  // keep the locate button floating just above the (variable-height) panel
+  useEffect(() => {
+    const el = panelRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => document.documentElement.style.setProperty('--panel-h', `${el.offsetHeight}px`));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [target]);
+
   function pick(d: Dest) {
+    if (window.history.state?.campusDest) window.history.replaceState({ campusDest: true }, '');
+    else window.history.pushState({ campusDest: true }, '');
     setTarget(d);
     setQuery(dname(d));
     setOpen(false);
     if (!tracking && !userPos) setStatus({ key: 'tapToLocate' });
   }
 
+  // X button: go back through our history entry (popstate clears), so the
+  // back stack stays consistent; otherwise clear directly.
   function clearAll() {
+    if (window.history.state?.campusDest) window.history.back();
+    else clearSelection();
+  }
+
+  function clearSelection() {
+    setQuery('');
     setTarget(null);
     setRoute(null);
     setRouteM(null);
@@ -208,7 +236,7 @@ export default function Page() {
         onMapTap={(p) => { setUserPos(p); setAcc(null); }}
       />
 
-      <div className="panel">
+      <div className={`locate-wrap${target ? ' with-panel' : ''}`}>
         <button type="button" className={`locate-btn${tracking ? ' active' : ''}`} onClick={locate} aria-label={t.locateAria} aria-pressed={tracking}>
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
             <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -216,6 +244,11 @@ export default function Page() {
             <path d="M12 1.5v3.5M12 19v3.5M1.5 12H5M19 12h3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </button>
+      </div>
+
+      {target && (
+      <div className="panel" ref={panelRef}>
+        <button type="button" className="panel-close" onClick={clearAll} aria-label={t.clearAria}>✕</button>
         <div className="row">
           <span>
             {target ? (
@@ -243,6 +276,8 @@ export default function Page() {
         {target?.ambiguous && <div className="warn">{t.ambiguousWarn}</div>}
         {target?.flag && <div className="warn">{t.farWarn(target.flag)}</div>}
       </div>
+      )}
+      {!target && statusText && <div className="toast">{statusText}</div>}
     </div>
   );
 }
