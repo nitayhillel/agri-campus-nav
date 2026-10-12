@@ -25,6 +25,11 @@ This is a **v1 with known data-quality gaps**. Things to check before relying on
 - **Room numbers** are cross-checked against the OCR output (`data/hierarchy.json` lists any not
   seen). Hebrew names for rooms are not yet available; only building names have Hebrew, taken from the KML.
 - Hebrew text in the poster comes **only from Tesseract OCR output**. No Hebrew was read by eye.
+- **Walkable ground is OSM-derived and unverified against imagery.** Routes may cut across lawns,
+  plazas and other open ground inside the faculty (see *Walkable ground* below). The areas
+  currently come from OSM tags (`leisure=park`, `highway=pedestrian`, ...) clipped to the faculty
+  precinct — not from aerial imagery. Treat them as a first draft and check them on
+  `/walkability` before trusting a route that leaves a mapped path.
 
 ## Manual corrections: `config/overrides.json`
 
@@ -42,6 +47,65 @@ All manual fixes live in one file, which the build reads. Edit it, then run
 The three control points in the file are **unverified examples** (gate locations). Replace
 them with landmarks you can check on the poster and on a map.
 
+## Walkable ground: cutting across lawns and plazas
+
+OSM only maps the ways: the footways, roads and steps. Real campuses also have ground you are
+allowed to cross anywhere — lawns, paved plazas, courtyards (Koret Plaza on the poster is lawn),
+which is often much shorter than following the mapped ways. `scripts/build_walkable.py` models
+that ground and adds **shortcut edges** to the routing graph.
+
+How it works:
+
+1. Walkable areas are collected (OSM polygons by tag, plus any you trace yourself) and clipped to
+   the faculty precinct (`walkable.campus_boundary`, default: the OSM
+   `amenity=university` polygon of the faculty, way 87092849). Nothing outside the faculty ever becomes cut-across ground.
+2. Obstacles are removed from them: buildings, walls, fences, hedges, water, forest/scrub,
+   planted beds, swimming pools and parking, each with a 1 m safety buffer. Closed barrier ways
+   are stroked (a wall ring), not filled.
+3. Every pair of existing graph nodes up to `max_shortcut_m` apart whose straight line stays
+   on walkable ground becomes a candidate edge. A candidate is kept if it beats the current
+   route between the two nodes by at least `min_saving_m` / `min_saving_frac`.
+4. Shortcut edges are written as `[a, b, metres, cost]` with `cost = metres × off_path_penalty`.
+   The router minimises **cost** but reports true **metres**, so a mapped walkway still wins when
+   the two options are comparable, while a genuine shortcut (crossing Koret Plaza instead of
+   walking around it) wins when it really is shorter.
+
+Tune it in `config/overrides.json` → `walkable`:
+
+| Key | What it does |
+|---|---|
+| `params.max_shortcut_m` | longest straight cut added (default 110 m) |
+| `params.off_path_penalty` | cost multiplier for off-path metres (default 1.25 = up to 25 % further off-path is still preferred) |
+| `params.min_saving_m`, `params.min_saving_frac` | ignore cuts that save less than this |
+| `params.obstacle_buffer_m` | safety margin kept around obstacles |
+| `params.enabled` | `false` = build the graph without any cut-across (pure OSM) |
+| `osm_rules.walkable` / `osm_rules.obstacles` | which OSM tags count as ground / as barriers |
+| `campus_boundary` | OSM way ids and/or polygons that bound the walkable campus |
+| `include_areas` | **hand-traced walkable polygons** — `{name, kind, source, polygon: [[lat,lng], ...]}`, `kind` is `lawn`, `paved-area` or `open-ground` |
+| `extra_obstacles` | hand-traced blockers — `{name, kind, polygon|line}` |
+| `exclude_osm_ways`, `exclude_osm_names`, `remove_areas` | drop areas that imagery shows are *not* walkable (planted beds, gravel, private plots) |
+
+### Checking and tracing ground on imagery
+
+`npm run dev`, then open **`/walkability`**. The page loads the campus on the **Esri World
+Imagery** basemap (your browser can reach Esri; the offline data pipeline cannot), draws
+everything the pipeline currently treats as walkable (green), as obstacle (red dashed) and every
+shortcut edge (blue), and lets you trace corrections:
+
+- *Add walkable area* → click the corners of a lawn/plaza → *Close polygon* → name it
+  (e.g. "Koret Plaza"). It appears in the JSON box with `kind: lawn | paved-area | open-ground`.
+- *Add obstacle* → same for fence/hedge/bed/grove rings.
+- *Copy JSON* → paste into `config/overrides.json` → `walkable.include_areas` (walkable shapes)
+  and `walkable.extra_obstacles` (obstacles) → `npm run data:build`.
+
+Aerial-imagery notes for the Esri tiles (World Imagery, Vantor/Vivid Advanced): z19 is about
+0.25 m per pixel at this latitude, so a school building, a hedge line or a paved path is
+unmistakable; tree canopies hide the ground under them (treat groves as obstacles) and shadows
+make dark grass look like dirt. `data/walkable-areas.json` and `data/walkable-edges.json` list
+every area and every added edge with its saving, for review; `data/_walkable-mask.png` is a
+debug render (green = walkable) that is not committed.
+
+
 ## Project layout
 
 ```
@@ -51,6 +115,9 @@ lib/routing.js       Dijkstra (binary heap), nearest node, off-route distance
 lib/search.js        Bilingual search (niqqud-insensitive, prefix, room numbers, aliases)
 public/              manifest, service worker, icons, north-up poster overlay, data/*.json
 config/overrides.json  manual corrections (see above)
+app/walkability/     /walkability review page: ground check + polygon tracing on Esri imagery
+scripts/walkable.py  walkable-ground model: OSM pick, raster mask, shortcut search
+scripts/build_walkable.py  stage 2 of the data pipeline (shortcuts + walkable.json)
 scripts/             data pipeline (OCR, georeference, graph, overlay)
 data/                intermediate outputs and OSM dumps
 vendor/tessroot/     vendored Tesseract 5.5 with heb/eng/osd data (for the pipeline)
@@ -69,7 +136,12 @@ python3 scripts/ocr_poster.py data/map-heb-2015.png heb heb
 python3 scripts/ocr_mapregion.py data/map-eng-2015-aligned.png eng eng
 python3 scripts/build_destinations_draft.py
 npm run data:build                   # georeference + hierarchy + destinations + graph + overlay
+                                     #   (ends with scripts/build_walkable.py: walkable ground +
+                                     #    shortcut edges; skip that stage with --no-graph)
 ```
+
+`npm run data:build` runs the Python pipeline, so it needs `numpy`, `opencv-python` and `Pillow`
+(and `shapely` for the scripts that use it).
 
 ## Develop
 

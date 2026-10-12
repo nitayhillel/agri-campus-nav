@@ -1,0 +1,212 @@
+{
+ "params": {
+  "enabled": true,
+  "raster_px_m": 1.0,
+  "bbox": [
+   31.9022876,
+   34.7967593,
+   31.908371,
+   34.8068925
+  ],
+  "max_shortcut_m": 120.0,
+  "off_path_penalty": 1.25,
+  "min_saving_m": 5.0,
+  "min_saving_frac": 0.05,
+  "max_edges_per_node": 8,
+  "obstacle_buffer_m": 1.0,
+  "end_trim_m": 2.0
+ },
+ "count": 10,
+ "edges": [
+  {
+   "a": 1803,
+   "b": 1829,
+   "from": [
+    31.906648,
+    34.803982
+   ],
+   "to": [
+    31.9066,
+    34.803863
+   ],
+   "meters": 12.5,
+   "cost": 15.6,
+   "saving_m": 52.6,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1798,
+   "b": 1828,
+   "from": [
+    31.906361,
+    34.804284
+   ],
+   "to": [
+    31.906323,
+    34.804243
+   ],
+   "meters": 5.7,
+   "cost": 7.2,
+   "saving_m": 25.0,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1312,
+   "b": 1802,
+   "from": [
+    31.90671,
+    34.804156
+   ],
+   "to": [
+    31.906557,
+    34.804092
+   ],
+   "meters": 18.1,
+   "cost": 22.6,
+   "saving_m": 22.6,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1797,
+   "b": 1828,
+   "from": [
+    31.906336,
+    34.804307
+   ],
+   "to": [
+    31.906323,
+    34.804243
+   ],
+   "meters": 6.2,
+   "cost": 7.8,
+   "saving_m": 20.9,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1798,
+   "b": 1827,
+   "from": [
+    31.906361,
+    34.804284
+   ],
+   "to": [
+    31.906291,
+    34.804266
+   ],
+   "meters": 8.0,
+   "cost": 10.0,
+   "saving_m": 18.0,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1797,
+   "b": 1827,
+   "from": [
+    31.906336,
+    34.804307
+   ],
+   "to": [
+    31.906291,
+    34.804266
+   ],
+   "meters": 6.3,
+   "cost": 7.9,
+   "saving_m": 16.6,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1311,
+   "b": 1802,
+   "from": [
+    31.906705,
+    34.804054
+   ],
+   "to": [
+    31.906557,
+    34.804092
+   ],
+   "meters": 16.9,
+   "cost": 21.1,
+   "saving_m": 14.5,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1798,
+   "b": 1826,
+   "from": [
+    31.906361,
+    34.804284
+   ],
+   "to": [
+    31.906259,
+    34.804279
+   ],
+   "meters": 11.4,
+   "cost": 14.2,
+   "saving_m": 10.0,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1311,
+   "b": 1803,
+   "from": [
+    31.906705,
+    34.804054
+   ],
+   "to": [
+    31.906648,
+    34.803982
+   ],
+   "meters": 9.3,
+   "cost": 11.6,
+   "saving_m": 9.5,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  },
+  {
+   "a": 1797,
+   "b": 1826,
+   "from": [
+    31.906336,
+    34.804307
+   ],
+   "to": [
+    31.906259,
+    34.804279
+   ],
+   "meters": 9.0,
+   "cost": 11.2,
+   "saving_m": 9.5,
+   "connector": false,
+   "crosses": [
+    "lawn"
+   ]
+  }
+ ]
+}

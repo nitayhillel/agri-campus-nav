@@ -9,8 +9,8 @@
     "start": "next start",
     "data:fetch-osm": "python3 scripts/fetch_osm_campus.py",
     "data:ocr": "python3 scripts/ocr_map.py",
-    "data:build": "python3 scripts/georef_points.py && python3 scripts/build_hierarchy.py && python3 scripts/build_app_data.py",
-    "test": "node --test tests/",
+    "data:build": "python3 scripts/georef_points.py && python3 scripts/build_hierarchy.py && python3 scripts/build_app_data.py && python3 scripts/build_walkable.py",
+    "test": "node --test \"tests/*.test.mjs\"",
     "icons": "python3 scripts/make_icons.py"
   },
   "dependencies": {

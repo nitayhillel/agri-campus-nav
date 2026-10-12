@@ -43,6 +43,84 @@
     "add_edges": [],
     "block_ways": []
   },
+  "walkable": {
+    "_comment": "Walkable ground = the areas you may legally cross anywhere, so routes may cut across them (e.g. Koret Plaza). Read by scripts/build_walkable.py. Polygons here are hand-drawn/verified (imagery or field survey) and win over OSM; OSM supplies the rest by tag.",
+    "params": {
+      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles.",
+      "enabled": true,
+      "raster_px_m": 1.0,
+      "max_shortcut_m": 120.0,
+      "off_path_penalty": 1.25,
+      "min_saving_m": 5.0,
+      "min_saving_frac": 0.05,
+      "max_edges_per_node": 8,
+      "obstacle_buffer_m": 1.0,
+      "end_trim_m": 2.0
+    },
+    "campus_boundary": {
+      "_comment": "Only ground inside these polygons may be walkable. Default: the faculty precinct polygon from OSM (amenity=university, 'הפקולטה לחקלאות...'). Add polygons or way ids if the boundary is wrong or a destination sits outside.",
+      "osm_way_ids": [
+        87092849
+      ],
+      "polygons": []
+    },
+    "osm_rules": {
+      "_comment": "Which OSM polygons count as walkable ground, and which count as obstacles. 'key=value' or bare 'key'; '+' combines (AND). Edit to taste; these are deliberately conservative.",
+      "walkable": [
+        "leisure=park",
+        "leisure=common",
+        "leisure=recreation_ground",
+        "landuse=grass",
+        "landuse=village_green",
+        "landuse=recreation_ground",
+        "highway=pedestrian",
+        "highway=footway:area",
+        "highway=living_street:area",
+        "area=yes+surface=paving_stones",
+        "area=yes+surface=grass"
+      ],
+      "obstacles": [
+        "building",
+        "barrier=wall",
+        "barrier=fence",
+        "barrier=hedge",
+        "barrier=city_wall",
+        "barrier=retaining_wall",
+        "barrier=guard_rail",
+        "natural=water",
+        "natural=wood",
+        "natural=scrub",
+        "natural=tree_row",
+        "landuse=forest",
+        "landuse=plant_nursery",
+        "leisure=swimming_pool",
+        "leisure=garden",
+        "amenity=parking",
+        "amenity=parking_space",
+        "man_made=bridge:railing",
+        "power=portal"
+      ]
+    },
+    "include_areas": [],
+    "extra_obstacles": [],
+    "exclude_osm_ways": [],
+    "exclude_osm_names": [],
+    "remove_areas": [],
+    "_include_areas_format": {
+      "name": "Koret Plaza (example)",
+      "kind": "lawn | paved-area | open-ground",
+      "source": "imagery-esri-z19 | survey | user",
+      "polygon": "[[lat, lng], ...] closed ring, >= 4 points",
+      "note": "why it is walkable"
+    },
+    "_extra_obstacles_format": {
+      "name": "Hedge along Hankin Rd (example)",
+      "kind": "hedge | fence | bed | grove | water",
+      "polygon": "[[lat, lng], ...] closed ring, or",
+      "line": "[[lat, lng], ...] open polyline (stroked 0.6 m wide)",
+      "note": "why it blocks"
+    }
+  },
   "buildings": {
     "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Either set kml_name (exact name of a placemark in data/faculty-places.json) or lat/lng directly (WGS84). lat/lng wins over kml_name. Buildings with no location are listed in data/hierarchy.json and are not routable.",
     "dean-of-student-affairs": {
