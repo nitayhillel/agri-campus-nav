@@ -1,0 +1,29 @@
+{
+ "source": "Esri World Imagery tile service (Vantor/Vivid Advanced)",
+ "zones": [
+  {
+   "name": "campus-grid-z19",
+   "file": "campus-grid-z19.jpg",
+   "zoom": 19,
+   "tiles": {
+    "x0": 312821,
+    "x1": 312849,
+    "y0": 213054,
+    "y1": 213085
+   },
+   "size_px": [
+    7424,
+    8192
+   ],
+   "metres_per_px_at_centre": 0.2535,
+   "bbox_lat_lng": {
+    "north": 31.916033192733178,
+    "west": 34.79713439941406,
+    "south": 31.897380389104026,
+    "east": 34.817047119140625
+   },
+   "missing_tiles": 0
+  }
+ ],
+ "fetched_utc": "2026-10-12T06:24:35Z"
+}
