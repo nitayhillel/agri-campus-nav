@@ -1,0 +1,44 @@
+name: imagery-probe
+
+# TEMPORARY: fetches satellite imagery for a one-off walkability review.
+# Delete this workflow (and the imagery-probe branch it creates) when done.
+
+on:
+  push:
+    branches: ['arena/33591ca8-agri-campus-nav']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'zones | grid19 | grid20'
+        default: grid19
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imagery-probe
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps
+        run: pip install --quiet pillow
+      - name: Fetch imagery
+        run: python scripts/fetch_imagery_probe.py "${{ github.event.inputs.mode || 'grid19' }}"
+      - name: Publish imagery to the imagery-probe branch
+        run: |
+          set -euo pipefail
+          git config user.name "imagery-probe-bot"
+          git config user.email "imagery-probe-bot@users.noreply.github.com"
+          git checkout --orphan imagery-probe
+          git rm -rf --cached . >/dev/null
+          git add -f imagery-probe
+          git commit -m "Esri World Imagery probe tiles for walkability review"
+          git push -f origin imagery-probe
