@@ -104,19 +104,26 @@ def way_kind(tags):
     return 'open-ground'
 
 
-def extract_osm(core, bbox_ll, walkable_rules, obstacle_rules):
+def extract_osm(core, bbox_ll, walkable_rules, obstacle_rules, skip_ids=()):
     """Pull candidate walkable areas and obstacles out of the OSM dump.
 
     bbox_ll = (south, west, north, east). Only polygons whose centroid is inside
     are considered; each returned area carries its OSM way id and tags so the
     review page and the config can refer to them.
+
+    skip_ids: ways to ignore entirely — the campus boundary polygon carries
+    barrier=fence for its perimeter but is a precinct outline, not a barrier to
+    be filled; passing its id keeps it out of the obstacle set.
     """
+    skip_ids = set(skip_ids)
     s, w, n, e = bbox_ll
     walkable, obstacles = [], []
     for el in core.get('elements', []):
         if el.get('type') != 'way' or not el.get('geometry'):
             continue
         t = el.get('tags', {})
+        if el['id'] in skip_ids or t.get('amenity') == 'university':
+            continue
         pts = [(p['lat'], p['lon']) for p in el['geometry']]
         if len(pts) < 4 or pts[0] != pts[-1]:
             continue  # only closed polygons

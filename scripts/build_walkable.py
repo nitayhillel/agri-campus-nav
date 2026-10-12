@@ -76,7 +76,9 @@ def main():
     obst_rules = rules.get('obstacles', DEFAULT_OBSTACLE_RULES)
 
     core = load_json(os.path.join(DATA, 'osm-campus-core.json'), {'elements': []})
-    osm_walk, osm_obst = extract_osm(core, params['bbox'], walk_rules, obst_rules)
+    boundary_conf0 = wconf.get('campus_boundary', {'osm_way_ids': [87092849]})
+    osm_walk, osm_obst = extract_osm(core, params['bbox'], walk_rules, obst_rules,
+                                     skip_ids=boundary_conf0.get('osm_way_ids', []))
 
     exclude_ids = set(wconf.get('exclude_osm_ways', []))
     exclude_names = set(wconf.get('exclude_osm_names', []))

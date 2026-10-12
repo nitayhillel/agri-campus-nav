@@ -98,6 +98,26 @@ shortcut edge (blue), and lets you trace corrections:
 - *Copy JSON* → paste into `config/overrides.json` → `walkable.include_areas` (walkable shapes)
   and `walkable.extra_obstacles` (obstacles) → `npm run data:build`.
 
+#### Drafting areas from imagery automatically
+
+```
+# tiles + metadata downloaded outside this repo (the pipeline cannot reach Esri)
+python3 scripts/tile_slice.py data/imagery/campus-grid-z19.json \
+    --box 31.9050,34.8039,31.9073,34.8052 --out data/_imagery --name koret    # readable crops
+python3 scripts/imagery_classify.py data/imagery/campus-grid-z19.json          # draft areas
+```
+
+`tile_slice.py` georeferences a tile mosaic from the metadata alone (Web Mercator,
+`x = floor((lng+180)/360·2^z)`), prints metre-per-pixel and cross-checks it against the
+declared bbox, and cuts boxes/grids that are named by their centre coordinates — this is how
+imagery gets *read*. `imagery_classify.py` resamples the mosaic at 0.5 m/px, fits a diagonal
+Gaussian classifier on OSM seeds (grass/park = open ground, buildings = built, road lines =
+paved) over (L, a, b, texture), reports hold-out accuracy, cleans the label raster, subtracts
+obstacles and writes `data/imagery-draft.json` + `.geojson` + a green/red review PNG
+(`data/_imagery-draft.png`). Below ~85% seed accuracy the draft should not be trusted — trace
+by hand on `/walkability` instead. Copy `data/imagery-draft.json` to `public/data/` and the
+draft shows up on `/walkability` as dashed cyan polygons, ready to accept, trim or discard.
+
 Aerial-imagery notes for the Esri tiles (World Imagery, Vantor/Vivid Advanced): z19 is about
 0.25 m per pixel at this latitude, so a school building, a hedge line or a paved path is
 unmistakable; tree canopies hide the ground under them (treat groves as obstacles) and shadows
@@ -118,6 +138,8 @@ config/overrides.json  manual corrections (see above)
 app/walkability/     /walkability review page: ground check + polygon tracing on Esri imagery
 scripts/walkable.py  walkable-ground model: OSM pick, raster mask, shortcut search
 scripts/build_walkable.py  stage 2 of the data pipeline (shortcuts + walkable.json)
+scripts/tile_slice.py      georeference a tile mosaic and cut readable crops
+scripts/imagery_classify.py  draft walkable areas from aerial imagery (reviewable)
 scripts/             data pipeline (OCR, georeference, graph, overlay)
 data/                intermediate outputs and OSM dumps
 vendor/tessroot/     vendored Tesseract 5.5 with heb/eng/osd data (for the pipeline)

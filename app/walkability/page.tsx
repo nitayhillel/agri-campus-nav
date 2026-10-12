@@ -44,6 +44,16 @@ export default function Walkability() {
         attribution: 'Imagery &copy; Esri, Vantor/Vivid Advanced',
       }).addTo(m);
       draftLayer.current = leaflet.layerGroup().addTo(m);
+      // /walkability?focus=31.9066,34.8045&z=19 centres on a spot; useful for
+      // "is this the lawn you mean?" questions.
+      const q = new URLSearchParams(window.location.search);
+      const focus = q.get('focus');
+      if (focus) {
+        const [lat, lng] = focus.split(',').map(Number);
+        if (Number.isFinite(lat) && Number.isFinite(lng)) {
+          m.setView([lat, lng], Number(q.get('z')) || 19);
+        }
+      }
       m.on('click', (e: any) => {
         if (!modeRef.current) return;
         setDraft((d) => [...d, [Number(e.latlng.lat.toFixed(7)), Number(e.latlng.lng.toFixed(7))]]);
@@ -74,6 +84,14 @@ export default function Walkability() {
           Lf.polygon(p, { color: '#ffb300', weight: 2, dashArray: '8,6', fill: false, interactive: false }).addTo(m);
         }
       }
+      // optional draft produced from aerial imagery by scripts/imagery_classify.py
+      fetch('/data/imagery-draft.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
+        if (!d) return;
+        for (const a of d.areas || []) {
+          Lf.polygon(a.polygon, { color: '#00bcd4', weight: 2, dashArray: '6,4', fillColor: '#00bcd4', fillOpacity: 0.12, interactive: false })
+            .bindTooltip(`${a.kind || 'draft'} · ${a.area_m2 || '?'} m²`, { sticky: true }).addTo(m);
+        }
+      });
       let shortcuts = 0;
       if (g) {
         for (const e of g.edges) {
