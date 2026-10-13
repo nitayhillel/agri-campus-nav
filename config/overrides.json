@@ -46,7 +46,7 @@
   "walkable": {
     "_comment": "Walkable ground = the areas you may legally cross anywhere, so routes may cut across them (e.g. Koret Plaza). Read by scripts/build_walkable.py. Polygons here are hand-drawn/verified (imagery or field survey) and win over OSM; OSM supplies the rest by tag.",
     "params": {
-      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles.",
+      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles. access_radius_m / max_access_nodes: how far from a destination a walkway node can be for the router to use it as an entrance (a destination reachable from several sides never forces a walk around the building).",
       "enabled": true,
       "raster_px_m": 1.0,
       "max_shortcut_m": 120.0,
@@ -55,7 +55,9 @@
       "min_saving_frac": 0.05,
       "max_edges_per_node": 8,
       "obstacle_buffer_m": 1.0,
-      "end_trim_m": 2.0
+      "end_trim_m": 2.0,
+      "access_radius_m": 45.0,
+      "max_access_nodes": 6
     },
     "campus_boundary": {
       "_comment": "Only ground inside these polygons may be walkable. Default: the faculty precinct polygon from OSM (amenity=university, 'הפקולטה לחקלאות...'). Add polygons or way ids if the boundary is wrong or a destination sits outside.",
@@ -122,11 +124,15 @@
     }
   },
   "buildings": {
-    "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Either set kml_name (exact name of a placemark in data/faculty-places.json) or lat/lng directly (WGS84). lat/lng wins over kml_name. Buildings with no location are listed in data/hierarchy.json and are not routable.",
+    "_comment": "Per-building location fixes, keyed by building id from config/rooms.json. Options: lat/lng (WGS84, wins over everything), kml_name (exact name of a placemark in data/faculty-places.json), or same_as (id of another building this one sits inside, e.g. a hall inside a building). Buildings with no location are listed in data/hierarchy.json and are not routable.",
     "dean-of-student-affairs": {
       "lat": 31.9039068,
       "lng": 34.8036975,
       "note": "Google My Maps placemark 'יעוץ' (user-provided)"
+    },
+    "abrahams-auditorium": {
+      "same_as": "franklin-alper",
+      "note": "Abrahams Auditorium (room 15) is inside the Franklin Alper building (user-provided, Oct 2026). Location copied from franklin-alper; the name stays 'Abrahams Auditorium'."
     }
   }
 }

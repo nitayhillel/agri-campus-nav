@@ -22,6 +22,9 @@ This is a **v1 with known data-quality gaps**. Things to check before relying on
   65 rooms and units in 27 buildings). Only 23 buildings have a location. Four are unlocated
   (Ariowitsch C, Plant Institute H, Laboratory Teaching Building, Deanship of Student Affairs),
   and five have ambiguous matches (see `data/hierarchy.json`). Buildings with no location are not routable.
+- **Abrahams Auditorium (room 15)** is set to the Franklin Alper building via
+  `buildings.abrahams-auditorium.same_as` (user-provided: the auditorium is inside Franklin
+  Alper). The poster legend groups it elsewhere, so this is an override, not a data fix.
 - **Room numbers** are cross-checked against the OCR output (`data/hierarchy.json` lists any not
   seen). Hebrew names for rooms are not yet available; only building names have Hebrew, taken from the KML.
 - Hebrew text in the poster comes **only from Tesseract OCR output**. No Hebrew was read by eye.
@@ -39,7 +42,7 @@ All manual fixes live in one file, which the build reads. Edit it, then run
 | Section | What it does |
 |---|---|
 | `georef.control_points` | Poster pixel → lat/lng pairs. Needs ≥3 entries; they **replace** the automatic georeference. Pixel coordinates are in the 2336×1652 poster space. |
-| `buildings` | Per-building location fixes keyed by building id from `config/rooms.json`: `kml_name` (exact placemark name) or `lat`/`lng`. |
+| `buildings` | Per-building location fixes keyed by building id from `config/rooms.json`: `lat`/`lng` (wins over everything), `kml_name` (exact placemark name), or `same_as` (id of another building this one sits inside, e.g. a hall inside a building — the location is copied, the name is not). |
 | `destinations.overrides` | Per-entry fixes keyed by id (`b-<building>` or `r-<building>-<n>`): `name_en`, `rooms`, `hidden`, `search_aliases`. |
 | `graph.add_edges` | Force a walkable connection: `[[lat1,lng1],[lat2,lng2]]`. |
 | `graph.block_ways` | OSM way ids to exclude from routing. |
@@ -70,6 +73,20 @@ How it works:
    the two options are comparable, while a genuine shortcut (crossing Koret Plaza instead of
    walking around it) wins when it really is shorter.
 
+### Entrances: a destination can be entered from any side
+
+Snapping a destination to its single nearest walkway node made routes walk *past* a
+building to reach that node and then double back (Franklin Alper → Kennedy-Leigh A room 8
+walked 269 m around the north side). `scripts/build_walkable.py` now gives every
+destination the walkway nodes it can be entered from — every node within
+`access_radius_m` (45 m) whose straight line to the building does not cross a hard blocker
+(building, wall, fence, water, dense grove); legs under 12 m are always kept, since that is
+a forecourt or a doorway. `public/data/destinations.json` carries them as
+`nodes: [[node, leg_meters], ...]`, and the app routes source→node→…→node→destination,
+picking the cheapest entrance for where you are standing (`shortestPathVia` in
+`lib/routing.js`). Across all 702 building-to-building pairs on campus this is never worse
+and 8 % shorter in total. `dest.node`/`node_dist_m` remain as the primary (nearest) entrance.
+
 Tune it in `config/overrides.json` → `walkable`:
 
 | Key | What it does |
@@ -79,6 +96,7 @@ Tune it in `config/overrides.json` → `walkable`:
 | `params.min_saving_m`, `params.min_saving_frac` | ignore cuts that save less than this |
 | `params.obstacle_buffer_m` | safety margin kept around obstacles |
 | `params.enabled` | `false` = build the graph without any cut-across (pure OSM) |
+| `params.access_radius_m`, `params.max_access_nodes` | how far from a destination a walkway node may be to count as an entrance, and how many entrances to keep |
 | `osm_rules.walkable` / `osm_rules.obstacles` | which OSM tags count as ground / as barriers |
 | `campus_boundary` | OSM way ids and/or polygons that bound the walkable campus |
 | `include_areas` | **hand-traced walkable polygons** — `{name, kind, source, polygon: [[lat,lng], ...]}`, `kind` is `lawn`, `paved-area` or `open-ground` |

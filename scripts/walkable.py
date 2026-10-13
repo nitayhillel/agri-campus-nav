@@ -137,8 +137,11 @@ def extract_osm(core, bbox_ll, walkable_rules, obstacle_rules, skip_ids=()):
                          'building', 'amenity', 'area', 'name')},
                'polygon': [[round(la, 7), round(lo, 7)] for la, lo in pts]}
         if any(_matches(t, r) for r in obstacle_rules):
-            rec['kind'] = (t.get('barrier') or t.get('natural') or t.get('landuse')
-                           or t.get('leisure') or t.get('amenity') or 'obstacle')
+            if 'building' in t:
+                rec['kind'] = 'building'
+            else:
+                rec['kind'] = (t.get('barrier') or t.get('natural') or t.get('landuse')
+                               or t.get('leisure') or t.get('amenity') or 'obstacle')
             obstacles.append(rec)
         elif any(_matches(t, r) for r in walkable_rules):
             rec['kind'] = way_kind(t)
@@ -228,6 +231,52 @@ class GroundMask:
             ok = self.mask[rows, cols] > 0
             out[sl] = np.all(np.where(valid, ok, True), axis=1) & inside[sl]
         return out
+
+
+# ------------------------------------------------------- destination access
+
+# Obstacle kinds that must never be crossed by the straight leg from a walkway
+# node to a building: you cannot walk through a wall, a fence or a pond.
+HARD_BLOCK_KINDS = {'building', 'wall', 'fence', 'hedge', 'city_wall', 'retaining_wall',
+                    'guard_rail', 'water', 'swimming_pool', 'water_park', 'roof', 'sty',
+                    'train_station', 'bridge:railing', 'tree_row',
+                    'wood', 'forest', 'plant_nursery', 'obstacle'}
+
+
+def access_nodes(nodes_ll, dest_ll, free_mask, radius_m=45.0, max_nodes=6,
+                 end_trim_m=6.0, hard_min_leg_m=12.0):
+    """Walkway nodes a destination can be entered from.
+
+    Candidates are all graph nodes within radius_m whose straight line to the
+    destination does not cross a hard blocker (building, wall, fence, water) —
+    the last `end_trim_m` metres are ignored because the destination point sits
+    on or inside its own building. Legs this short (< hard_min_leg_m) are kept
+    whatever they cross: that is a forecourt/doorway hop.
+
+    Returns [[node, leg_meters], ...] sorted by leg, closest first.
+    """
+    dl, dg = dest_ll
+    cands = []
+    for i, n in enumerate(nodes_ll):
+        d = haversine((dl, dg), tuple(n))
+        if d <= radius_m:
+            cands.append((i, d, n))
+    if not cands:
+        best = min(range(len(nodes_ll)), key=lambda i: haversine((dl, dg), tuple(nodes_ll[i])))
+        return [[best, round(haversine((dl, dg), tuple(nodes_ll[best])), 1)]]
+    cands.sort(key=lambda c: c[1])
+    shorts = [c for c in cands if c[1] < hard_min_leg_m]
+    longs = [c for c in cands if c[1] >= hard_min_leg_m]
+    if longs:
+        ok = free_mask.segments_ok([(dl, dg)] * len(longs), [tuple(c[2]) for c in longs],
+                                   end_trim_m=end_trim_m)
+        keep = shorts + [c for c, good in zip(longs, ok) if good]
+    else:
+        keep = shorts
+    keep.sort(key=lambda c: c[1])
+    if not keep:                     # nothing connects cleanly: keep the nearest node
+        keep = cands[:1]
+    return [[int(i), round(float(d), 1)] for i, d, _n in keep[:max_nodes]]
 
 
 # -------------------------------------------------------------- graph search

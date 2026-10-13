@@ -211,10 +211,11 @@
      "kind": "classroom"
     }
    ],
-   "kml_name": "אודיטוריום",
-   "lat": 31.905715,
-   "lng": 34.805382,
-   "location_source": "kml-ambiguous"
+   "kml_name": null,
+   "lat": 31.905173,
+   "lng": 34.8025071,
+   "location_source": "same-as:franklin-alper",
+   "same_as": "franklin-alper"
   },
   {
    "id": "ariowitsch-auditorium",

@@ -2,7 +2,7 @@
 import dynamic from 'next/dynamic';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { LatLng, LocateSignal } from '../components/CampusMap';
-import { buildAdjacency, shortestPath, nearestNode, distanceToRoute, pathLatLngs, haversine } from '../lib/routing.js';
+import { buildAdjacency, shortestPathVia, nearestNodes, distanceToRoute, pathLatLngs, haversine } from '../lib/routing.js';
 import { searchDestinations } from '../lib/search.js';
 import { STRINGS, initialLocale, saveLocale } from '../lib/i18n.js';
 
@@ -12,6 +12,10 @@ type Dest = {
   id: string; kind?: 'building' | 'room'; name_en: string; name_he: string | null; rooms: string[];
   building_id?: string; building_en?: string; building_he?: string | null;
   lat: number; lng: number; node: number; confidence?: string; ambiguous?: boolean; flag?: string;
+  // Walkway nodes this destination can be entered from, with the straight walk from
+  // the node to the building ([[node, meters], ...], closest first). Built by
+  // scripts/build_walkable.py; `node` alone forces a route to one side of a building.
+  nodes?: [number, number][];
 };
 type Graph = { nodes: LatLng[]; edges: [number, number, number][] };
 // Status messages are stored as keys (+ optional arg) so they re-render in the
@@ -20,6 +24,8 @@ type Status = { key: 'dataLoadFail' | 'noRoute' | 'offRoute' | 'tapToLocate' | '
 
 const REROUTE_OFF_M = 25;     // re-plan when the user is this far off the route
 const MOVE_REPLAN_M = 8;      // re-plan at least every time the user moves this far
+const ORIGIN_ACCESS_M = 30;   // walkway nodes this close to the user are all considered
+const ORIGIN_MAX_NODES = 3;
 
 export default function Page() {
   // 'he' matches the SSR HTML (see layout.tsx); the mount effect below applies
@@ -84,8 +90,12 @@ export default function Page() {
   // plan a route from a position to the current target
   function plan(from: LatLng, dest: Dest) {
     if (!graph) return;
-    const start = nearestNode(graph, from[0], from[1]);
-    const r = shortestPath(adjRef.current, start.node, dest.node);
+    // Enter and leave the walkway network at whichever nodes are cheapest overall,
+    // not at the single closest node: otherwise a route walks past a building to
+    // reach the one node it is pinned to and then comes back.
+    const sources = nearestNodes(graph, from[0], from[1], ORIGIN_ACCESS_M, ORIGIN_MAX_NODES);
+    const targets: [number, number][] = dest.nodes?.length ? dest.nodes : [[dest.node, 0]];
+    const r = shortestPathVia(adjRef.current, sources, targets);
     if (!r) {
       setRoute(null);
       setRouteM(null);

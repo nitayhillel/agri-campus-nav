@@ -14,7 +14,9 @@
   "min_saving_frac": 0.05,
   "max_edges_per_node": 8,
   "obstacle_buffer_m": 1.0,
-  "end_trim_m": 2.0
+  "end_trim_m": 2.0,
+  "access_radius_m": 45.0,
+  "max_access_nodes": 6
  },
  "campus_boundary": {
   "osm_way_ids": [
@@ -2570,7 +2572,7 @@
      34.8037181
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2598,7 +2600,7 @@
      34.8027268
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2626,7 +2628,7 @@
      34.8039652
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2662,7 +2664,7 @@
      34.8031711
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2690,7 +2692,7 @@
      34.8038979
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2718,7 +2720,7 @@
      34.8041844
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2745,7 +2747,7 @@
      34.8043533
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2773,7 +2775,7 @@
      34.8052078
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2801,7 +2803,7 @@
      34.8050115
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2829,7 +2831,7 @@
      34.8052648
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2873,7 +2875,7 @@
      34.8053859
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2920,7 +2922,7 @@
      34.8066063
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2951,7 +2953,7 @@
      34.8060683
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -2990,7 +2992,7 @@
      34.8063864
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3021,7 +3023,7 @@
      34.8066527
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3056,7 +3058,7 @@
      34.8059259
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3103,7 +3105,7 @@
      34.806275
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3138,7 +3140,7 @@
      34.8061718
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3169,7 +3171,7 @@
      34.8065764
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3200,7 +3202,7 @@
      34.8061357
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3239,7 +3241,7 @@
      34.8040101
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3270,7 +3272,7 @@
      34.8056321
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3301,7 +3303,7 @@
      34.8061183
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3340,7 +3342,7 @@
      34.8065725
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3371,7 +3373,7 @@
      34.8044558
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3402,7 +3404,7 @@
      34.8053941
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3465,7 +3467,7 @@
      34.8051441
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3504,7 +3506,7 @@
      34.8058998
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3551,7 +3553,7 @@
      34.8047549
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3590,7 +3592,7 @@
      34.8067572
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3621,7 +3623,7 @@
      34.8047296
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3652,7 +3654,7 @@
      34.8049332
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3691,7 +3693,7 @@
      34.8052742
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3722,7 +3724,7 @@
      34.8052037
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3753,7 +3755,7 @@
      34.8047985
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3792,7 +3794,7 @@
      34.804793
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3839,7 +3841,7 @@
      34.8055905
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3886,7 +3888,7 @@
      34.8066913
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3933,7 +3935,7 @@
      34.8054839
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3964,7 +3966,7 @@
      34.804655
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -3995,7 +3997,7 @@
      34.805085
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4034,7 +4036,7 @@
      34.8056425
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4061,7 +4063,7 @@
      34.8051636
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4092,7 +4094,7 @@
      34.8058337
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4123,7 +4125,7 @@
      34.8062557
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4154,7 +4156,7 @@
      34.8048545
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4185,7 +4187,7 @@
      34.8042693
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4216,7 +4218,7 @@
      34.8056757
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4255,7 +4257,7 @@
      34.8044962
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4286,7 +4288,7 @@
      34.8052203
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4333,7 +4335,7 @@
      34.8060371
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4364,7 +4366,7 @@
      34.8063142
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4435,7 +4437,7 @@
      34.8058507
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4466,7 +4468,7 @@
      34.8048959
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4497,7 +4499,7 @@
      34.8064319
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4528,7 +4530,7 @@
      34.8043508
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4559,7 +4561,7 @@
      34.8060384
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4590,7 +4592,7 @@
      34.8044543
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4621,7 +4623,7 @@
      34.8064098
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4652,7 +4654,7 @@
      34.8054039
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4683,7 +4685,7 @@
      34.8042405
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4722,7 +4724,7 @@
      34.8056289
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4757,7 +4759,7 @@
      34.8056681
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4796,7 +4798,7 @@
      34.8032715
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4859,7 +4861,7 @@
      34.8029861
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4906,7 +4908,7 @@
      34.803835
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4949,7 +4951,7 @@
      34.8027727
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -4980,7 +4982,7 @@
      34.8034321
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5019,7 +5021,7 @@
      34.8029631
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5050,7 +5052,7 @@
      34.8057943
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5105,7 +5107,7 @@
      34.8036662
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5136,7 +5138,7 @@
      34.8023241
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5167,7 +5169,7 @@
      34.8039825
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5198,7 +5200,7 @@
      34.8047067
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5229,7 +5231,7 @@
      34.8052153
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5276,7 +5278,7 @@
      34.8037973
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5331,7 +5333,7 @@
      34.8040053
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5370,7 +5372,7 @@
      34.8045257
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5417,7 +5419,7 @@
      34.8053329
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5464,7 +5466,7 @@
      34.8050973
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5503,7 +5505,7 @@
      34.8049553
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5534,7 +5536,7 @@
      34.8042047
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5565,7 +5567,7 @@
      34.8004318
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5620,7 +5622,7 @@
      34.8014389
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5651,7 +5653,7 @@
      34.8005542
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5682,7 +5684,7 @@
      34.8007157
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5729,7 +5731,7 @@
      34.8017646
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5760,7 +5762,7 @@
      34.8008698
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5791,7 +5793,7 @@
      34.8011657
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5822,7 +5824,7 @@
      34.7996232
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5857,7 +5859,7 @@
      34.7994711
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5924,7 +5926,7 @@
      34.8000217
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -5955,7 +5957,7 @@
      34.7994457
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6002,7 +6004,7 @@
      34.8000458
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6041,7 +6043,7 @@
      34.7997045
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6080,7 +6082,7 @@
      34.7999492
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6111,7 +6113,7 @@
      34.7993822
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6138,7 +6140,7 @@
      34.8003555
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6173,7 +6175,7 @@
      34.8016013
     ]
    ],
-   "kind": "fitness_centre",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6237,7 +6239,7 @@
      34.8017383
     ]
    ],
-   "kind": "dancing_school",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6272,7 +6274,7 @@
      34.8016566
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6299,7 +6301,7 @@
      34.8009936
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6326,7 +6328,7 @@
      34.8017722
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6361,7 +6363,7 @@
      34.8016248
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6388,7 +6390,7 @@
      34.8013833
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6431,7 +6433,7 @@
      34.8014179
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6458,7 +6460,7 @@
      34.800333
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6485,7 +6487,7 @@
      34.8013677
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6512,7 +6514,7 @@
      34.8001721
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6539,7 +6541,7 @@
      34.8001821
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6566,7 +6568,7 @@
      34.8007411
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6593,7 +6595,7 @@
      34.8000695
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6620,7 +6622,7 @@
      34.8013799
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6655,7 +6657,7 @@
      34.7998056
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6682,7 +6684,7 @@
      34.8013573
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6709,7 +6711,7 @@
      34.8012674
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6736,7 +6738,7 @@
      34.800477
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6763,7 +6765,7 @@
      34.8015313
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6790,7 +6792,7 @@
      34.8013348
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6817,7 +6819,7 @@
      34.8004245
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6844,7 +6846,7 @@
      34.8009569
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6879,7 +6881,7 @@
      34.8011709
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6906,7 +6908,7 @@
      34.8000433
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6933,7 +6935,7 @@
      34.8006811
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6960,7 +6962,7 @@
      34.8009907
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -6987,7 +6989,7 @@
      34.8008957
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7014,7 +7016,7 @@
      34.8012341
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7041,7 +7043,7 @@
      34.8006309
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7068,7 +7070,7 @@
      34.8017606
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7095,7 +7097,7 @@
      34.800469
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7122,7 +7124,7 @@
      34.800294
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7157,7 +7159,7 @@
      34.8056748
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7192,7 +7194,7 @@
      34.8032213
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7219,7 +7221,7 @@
      34.8028419
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7246,7 +7248,7 @@
      34.802514
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7273,7 +7275,7 @@
      34.8022017
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7300,7 +7302,7 @@
      34.8030135
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7327,7 +7329,7 @@
      34.8029603
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7354,7 +7356,7 @@
      34.8032068
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7381,7 +7383,7 @@
      34.8028813
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7409,7 +7411,7 @@
      34.802335
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7436,7 +7438,7 @@
      34.8028277
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7463,7 +7465,7 @@
      34.802235
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7490,7 +7492,7 @@
      34.8030943
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7517,7 +7519,7 @@
      34.803322
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7544,7 +7546,7 @@
      34.8024711
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7579,7 +7581,7 @@
      34.8015108
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7606,7 +7608,7 @@
      34.802371
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7633,7 +7635,7 @@
      34.8019179
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7660,7 +7662,7 @@
      34.8026759
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7687,7 +7689,7 @@
      34.8021152
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7715,7 +7717,7 @@
      34.8051375
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7759,7 +7761,7 @@
      34.8048321
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7811,7 +7813,7 @@
      34.8052982
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7846,7 +7848,7 @@
      34.8048055
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7873,7 +7875,7 @@
      34.8043218
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7900,7 +7902,7 @@
      34.8035233
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7927,7 +7929,7 @@
      34.804217
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7954,7 +7956,7 @@
      34.804353
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -7981,7 +7983,7 @@
      34.8037198
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8008,7 +8010,7 @@
      34.804431
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8035,7 +8037,7 @@
      34.8039257
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8062,7 +8064,7 @@
      34.803461
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8089,7 +8091,7 @@
      34.8041654
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8125,7 +8127,7 @@
      34.8040096
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8152,7 +8154,7 @@
      34.8036263
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8179,7 +8181,7 @@
      34.8044925
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8214,7 +8216,7 @@
      34.8033824
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8241,7 +8243,7 @@
      34.8037344
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8268,7 +8270,7 @@
      34.8042802
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8296,7 +8298,7 @@
      34.803036
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8328,7 +8330,7 @@
      34.8020339
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8356,7 +8358,7 @@
      34.8026623
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8391,7 +8393,7 @@
      34.8024857
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8450,7 +8452,7 @@
      34.8037101
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8493,7 +8495,7 @@
      34.803092
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8536,7 +8538,7 @@
      34.8025944
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8611,7 +8613,7 @@
      34.8025818
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8638,7 +8640,7 @@
      34.8031752
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8681,7 +8683,7 @@
      34.8031313
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8709,7 +8711,7 @@
      34.80429
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8736,7 +8738,7 @@
      34.8040615
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8772,7 +8774,7 @@
      34.8045775
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8800,7 +8802,7 @@
      34.8047547
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8827,7 +8829,7 @@
      34.8039064
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8854,7 +8856,7 @@
      34.8036115
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8881,7 +8883,7 @@
      34.8048252
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8908,7 +8910,7 @@
      34.8044123
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8935,7 +8937,7 @@
      34.8052395
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8962,7 +8964,7 @@
      34.8055209
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -8989,7 +8991,7 @@
      34.8057001
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9016,7 +9018,7 @@
      34.8059263
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9043,7 +9045,7 @@
      34.8050651
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9169,7 +9171,7 @@
      34.8064488
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9196,7 +9198,7 @@
      34.8065963
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9223,7 +9225,7 @@
      34.8067567
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9250,7 +9252,7 @@
      34.8064276
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9277,7 +9279,7 @@
      34.8064212
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9345,7 +9347,7 @@
      34.8062145
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9372,7 +9374,7 @@
      34.8066031
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9399,7 +9401,7 @@
      34.8067121
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9426,7 +9428,7 @@
      34.806506
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9453,7 +9455,7 @@
      34.8064176
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9480,7 +9482,7 @@
      34.8066558
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9507,7 +9509,7 @@
      34.8065579
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9534,7 +9536,7 @@
      34.8066898
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9647,7 +9649,7 @@
      34.8059068
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9674,7 +9676,7 @@
      34.8041626
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9755,7 +9757,7 @@
      34.8039766
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9843,7 +9845,7 @@
      34.8024018
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   },
   {
@@ -9871,7 +9873,7 @@
      34.8023156
     ]
    ],
-   "kind": "obstacle",
+   "kind": "building",
    "source": "osm"
   }
  ],

@@ -37,6 +37,7 @@ PUB = os.path.join(ROOT, 'public')
 sys.path.insert(0, HERE)
 
 from walkable import (GroundMask, extract_osm, find_shortcuts, way_polygon,  # noqa: E402
+                      access_nodes, HARD_BLOCK_KINDS,
                       DEFAULT_WALKABLE_RULES, DEFAULT_OBSTACLE_RULES)
 
 # South, west, north, east: exactly the poster overlay bounds (the campus the
@@ -66,6 +67,8 @@ def main():
         'max_edges_per_node': 6,
         'obstacle_buffer_m': 1.0,
         'end_trim_m': 2.0,
+        'access_radius_m': 45.0,
+        'max_access_nodes': 6,
     }
     # Only ground inside the faculty counts; the poster covers streets and
     # neighbours too, and those must not become cut-across areas.
@@ -234,6 +237,44 @@ def main():
     total_cut = sum(r['meters'] for r in rows)
     print(f'shortcut edges: {len(rows)} ({total_cut:.0f} m of open-ground paths), '
           f'median saving {np.median([r["saving_m"] for r in rows]) if rows else 0:.1f} m')
+
+    # ---- destination access nodes ----------------------------------------
+    # A destination snapped to one walkway node forces the route to that node even
+    # when a node on another side of the building is much better (walking past the
+    # building and back). Give every destination the nodes it can be entered from.
+    dest_path = os.path.join(PUB, 'data', 'destinations.json')
+    dests = load_json(dest_path, [])
+    hard = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
+    for o in obst_areas:
+        if o.get('kind') not in HARD_BLOCK_KINDS or not o.get('polygon'):
+            continue
+        if o.get('line'):
+            hard.stroke_lines([o['line']], width_m=0.6)
+        elif o['kind'] in ('wall', 'fence', 'hedge', 'city_wall', 'retaining_wall',
+                           'guard_rail', 'bridge:railing', 'tree_row'):
+            hard.stroke_lines([o['polygon']], width_m=0.5)
+        else:
+            hard.fill_polygons([o['polygon']])
+    free = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
+    free.mask[:] = 255
+    free.subtract(hard.mask, buffer_m=0.5)
+
+    radius = float(params.get('access_radius_m', 45.0))
+    max_nodes = int(params.get('max_access_nodes', 6))
+    n_multi = 0
+    for d in dests:
+        acc = access_nodes(nodes, (d['lat'], d['lng']), free, radius_m=radius, max_nodes=max_nodes)
+        d['nodes'] = acc
+        best = min(acc, key=lambda a: a[1])
+        d['node'], d['node_dist_m'] = best[0], best[1]
+        if len(acc) > 1:
+            n_multi += 1
+    for out in (dest_path, os.path.join(DATA, 'destinations.json')):
+        with open(out, 'w') as fh:
+            json.dump(dests, fh, ensure_ascii=False, indent=1 if out.endswith('destinations.json')
+                      and 'data/destinations' in out.replace('\\\\', '/') else None)
+    print(f'destination access nodes: {n_multi}/{len(dests)} destinations have more than one way in '
+          f'(radius {radius:.0f} m)')
 
 
 if __name__ == '__main__':
