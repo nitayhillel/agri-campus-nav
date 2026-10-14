@@ -8,7 +8,7 @@
    31.908371,
    34.8068925
   ],
-  "max_shortcut_m": 120.0,
+  "max_shortcut_m": 140.0,
   "off_path_penalty": 1.25,
   "min_saving_m": 5.0,
   "min_saving_frac": 0.05,
@@ -16,7 +16,9 @@
   "obstacle_buffer_m": 1.0,
   "end_trim_m": 2.0,
   "access_radius_m": 45.0,
-  "max_access_nodes": 6
+  "max_access_nodes": 6,
+  "gap_bridge_m": 4.0,
+  "end_free_m": 10.0
  },
  "campus_boundary": {
   "osm_way_ids": [
@@ -2475,6 +2477,114 @@
    "source": "osm"
   },
   {
+   "osm_id": 1427064547,
+   "polygon": [
+    [
+     31.9055158,
+     34.8037982
+    ],
+    [
+     31.9055586,
+     34.8039903
+    ],
+    [
+     31.905459,
+     34.8040211
+    ],
+    [
+     31.9054162,
+     34.803829
+    ],
+    [
+     31.9055158,
+     34.8037982
+    ]
+   ],
+   "kind": "open-ground",
+   "source": "osm"
+  },
+  {
+   "osm_id": 1427064557,
+   "polygon": [
+    [
+     31.9052508,
+     34.8027361
+    ],
+    [
+     31.9052296,
+     34.8026474
+    ],
+    [
+     31.9051509,
+     34.8026736
+    ],
+    [
+     31.9051721,
+     34.8027623
+    ],
+    [
+     31.9052508,
+     34.8027361
+    ]
+   ],
+   "kind": "open-ground",
+   "source": "osm"
+  },
+  {
+   "osm_id": 1427082421,
+   "polygon": [
+    [
+     31.9051875,
+     34.80247
+    ],
+    [
+     31.9051653,
+     34.8023781
+    ],
+    [
+     31.9050849,
+     34.8024051
+    ],
+    [
+     31.9051071,
+     34.802497
+    ],
+    [
+     31.9051875,
+     34.80247
+    ]
+   ],
+   "kind": "open-ground",
+   "source": "osm"
+  },
+  {
+   "osm_id": 1427082422,
+   "polygon": [
+    [
+     31.9055817,
+     34.8041418
+    ],
+    [
+     31.9055606,
+     34.8040487
+    ],
+    [
+     31.9054713,
+     34.8040768
+    ],
+    [
+     31.9054924,
+     34.8041699
+    ],
+    [
+     31.9055817,
+     34.8041418
+    ]
+   ],
+   "kind": "open-ground",
+   "source": "osm"
+  },
+  {
    "osm_id": 1427707888,
    "polygon": [
     [
@@ -2500,6 +2610,121 @@
    ],
    "kind": "lawn",
    "source": "osm"
+  },
+  {
+   "osm_id": 1427707892,
+   "polygon": [
+    [
+     31.905957,
+     34.8032768
+    ],
+    [
+     31.9059759,
+     34.803364
+    ],
+    [
+     31.9059193,
+     34.803381
+    ],
+    [
+     31.9059004,
+     34.8032938
+    ],
+    [
+     31.905957,
+     34.8032768
+    ]
+   ],
+   "kind": "open-ground",
+   "source": "osm"
+  },
+  {
+   "name": "Koret Plaza",
+   "kind": "open-ground",
+   "source": "poster-2015",
+   "polygon": [
+    [
+     31.905241,
+     34.803995
+    ],
+    [
+     31.905256,
+     34.80383
+    ],
+    [
+     31.905583,
+     34.80373
+    ],
+    [
+     31.905565,
+     34.803561
+    ],
+    [
+     31.905672,
+     34.803552
+    ],
+    [
+     31.905701,
+     34.803505
+    ],
+    [
+     31.905598,
+     34.803257
+    ],
+    [
+     31.905499,
+     34.802767
+    ],
+    [
+     31.905414,
+     34.802798
+    ],
+    [
+     31.905432,
+     34.802945
+    ],
+    [
+     31.905403,
+     34.802967
+    ],
+    [
+     31.905094,
+     34.803023
+    ],
+    [
+     31.905064,
+     34.803071
+    ],
+    [
+     31.905046,
+     34.80291
+    ],
+    [
+     31.904924,
+     34.802919
+    ],
+    [
+     31.904898,
+     34.802958
+    ],
+    [
+     31.904935,
+     34.803123
+    ],
+    [
+     31.905038,
+     34.80314
+    ],
+    [
+     31.905204,
+     34.803973
+    ],
+    [
+     31.905241,
+     34.803995
+    ]
+   ],
+   "note": "Traced from the 2015 poster (scripts/poster_walkable.py --name 'Koret Plaza' --seed 31.90545,34.80315): the open ground between Franklin Alper/Fribourg/Kennedy-Leigh B and Kennedy-Leigh A, down to Moscona and Ariowitsch C. The poster draws it as an open paved plaza; the user describes it as lawn — either way it is crossable, which is what routing needs. OSM maps this area only in patches, which is why it is traced here."
   }
  ],
  "obstacles": [
@@ -9878,7 +10103,7 @@
   }
  ],
  "stats": {
-  "walkable_m2_before_obstacles": 30946,
-  "walkable_m2": 30528
+  "walkable_m2_before_obstacles": 35549,
+  "walkable_m2": 35215
  }
 }

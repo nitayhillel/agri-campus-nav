@@ -22,6 +22,9 @@ This is a **v1 with known data-quality gaps**. Things to check before relying on
   65 rooms and units in 27 buildings). Only 23 buildings have a location. Four are unlocated
   (Ariowitsch C, Plant Institute H, Laboratory Teaching Building, Deanship of Student Affairs),
   and five have ambiguous matches (see `data/hierarchy.json`). Buildings with no location are not routable.
+- **Kennedy-Leigh A** is entered from its west side (facing Koret Plaza, the usual way in) or
+  from its east side (Brody Boulevard); the router picks whichever is cheaper from where you
+  stand. A route from Franklin Alper now crosses Koret Plaza and enters the west side.
 - **Abrahams Auditorium (room 15)** is set to the Franklin Alper building via
   `buildings.abrahams-auditorium.same_as` (user-provided: the auditorium is inside Franklin
   Alper). The poster legend groups it elsewhere, so this is an override, not a data fix.
@@ -66,12 +69,32 @@ How it works:
    planted beds, swimming pools and parking, each with a 1 m safety buffer. Closed barrier ways
    are stroked (a wall ring), not filled.
 3. Every pair of existing graph nodes up to `max_shortcut_m` apart whose straight line stays
-   on walkable ground becomes a candidate edge. A candidate is kept if it beats the current
+   on walkable ground (with the two ends relaxed by `end_free_m`) becomes a candidate edge. A candidate is kept if it beats the current
    route between the two nodes by at least `min_saving_m` / `min_saving_frac`.
 4. Shortcut edges are written as `[a, b, metres, cost]` with `cost = metres × off_path_penalty`.
    The router minimises **cost** but reports true **metres**, so a mapped walkway still wins when
    the two options are comparable, while a genuine shortcut (crossing Koret Plaza instead of
    walking around it) wins when it really is shorter.
+
+### Koret Plaza and other ground only the poster shows
+
+OSM maps Koret Plaza — the open ground between Franklin Alper/Fribourg/Kennedy-Leigh B and
+Kennedy-Leigh A — only in patches, so the crossing between those buildings was not walkable.
+`scripts/poster_walkable.py` traces it from the 2015 poster instead: seed a point you know is
+open, and the script flood-fills the poster's open (white) ground inside a bounding box, throws
+away corridors narrower than `--min-width-m`, subtracts the poster's grey buildings, simplifies
+the outline and writes `data/poster-areas.json` + a review crop. The result is committed as
+`walkable.include_areas[0]` ("Koret Plaza", ~4 900 m²) and the routing graph now crosses
+it.
+
+```
+python3 scripts/poster_walkable.py --name "Koret Plaza" --seed 31.90545,34.80315 \
+    --limit 31.90470,34.80260,31.90585,34.80400 --min-width-m 7
+```
+
+Walkable ground is also bridged across small unmapped slivers (`params.gap_bridge_m`, 4 m) and a
+crossing may start/end on ground that is not mapped as an area but has nothing blocking it
+(`params.end_free_m`, 10 m) — walkway nodes sit on footway *lines*, not inside area polygons.
 
 ### Entrances: a destination can be entered from any side
 
@@ -91,12 +114,14 @@ Tune it in `config/overrides.json` → `walkable`:
 
 | Key | What it does |
 |---|---|
-| `params.max_shortcut_m` | longest straight cut added (default 110 m) |
+| `params.max_shortcut_m` | longest straight cut added (default 140 m) |
 | `params.off_path_penalty` | cost multiplier for off-path metres (default 1.25 = up to 25 % further off-path is still preferred) |
 | `params.min_saving_m`, `params.min_saving_frac` | ignore cuts that save less than this |
 | `params.obstacle_buffer_m` | safety margin kept around obstacles |
 | `params.enabled` | `false` = build the graph without any cut-across (pure OSM) |
 | `params.access_radius_m`, `params.max_access_nodes` | how far from a destination a walkway node may be to count as an entrance, and how many entrances to keep |
+| `params.gap_bridge_m` | bridge unmapped slivers up to 2 x this between walkable polygons (before obstacles are cut out) |
+| `params.end_free_m` | at the ends of a crossing, ground this close to a walkway node may be non-walkable as long as nothing blocks it |
 | `osm_rules.walkable` / `osm_rules.obstacles` | which OSM tags count as ground / as barriers |
 | `campus_boundary` | OSM way ids and/or polygons that bound the walkable campus |
 | `include_areas` | **hand-traced walkable polygons** — `{name, kind, source, polygon: [[lat,lng], ...]}`, `kind` is `lawn`, `paved-area` or `open-ground` |

@@ -180,6 +180,20 @@ class GroundMask:
             pts = np.round(np.array([self.px(la, lo) for la, lo in line], np.float32)).astype(np.int32)
             cv2.polylines(self.mask, [pts], False, 255, px_w)
 
+    def close_gaps(self, radius_m):
+        """Bridge unmapped slivers between walkable polygons (morphological closing).
+
+        Mapped ground often leaves a few metres between two polygons that are really
+        the same pavement or lawn. Closing merges regions up to 2 x radius_m apart.
+        Applied to the walkable mask *before* obstacles are subtracted, so a wall,
+        fence or water body still cuts through afterwards.
+        """
+        r = int(round(radius_m * self.res))
+        if r < 1:
+            return
+        k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
+        self.mask = cv2.morphologyEx(self.mask, cv2.MORPH_CLOSE, k)
+
     def subtract(self, other_mask, buffer_m=0.0):
         """Remove other_mask (dilated by buffer_m) from this mask."""
         m = other_mask
@@ -197,12 +211,19 @@ class GroundMask:
 
     # ---- queries -----------------------------------------------------------
 
-    def segments_ok(self, a_ll, b_ll, end_trim_m=2.0, chunk=4000):
+    def segments_ok(self, a_ll, b_ll, end_trim_m=2.0, chunk=4000,
+                    free_mask=None, end_free_m=0.0):
         """Vectorised test: for each (a, b) pair, is the whole segment walkable?
 
         a_ll, b_ll: sequences of (lat, lng). Returns a boolean numpy array.
         The first/last `end_trim_m` are ignored so that a node sitting exactly
         on the rim of a polygon still connects to it.
+
+        free_mask + end_free_m: within `end_free_m` of either end, ground that is
+        not walkable *but is free of hard blockers* (no building, wall, fence,
+        water) is accepted too. Graph nodes sit on footway lines, which are not
+        area polygons, so the first few metres of a legitimate crossing can fall
+        outside every walkable area.
         """
         n = len(a_ll)
         out = np.zeros(n, bool)
@@ -229,6 +250,10 @@ class GroundMask:
             cols = np.clip(np.round(xs).astype(np.int64), 0, self.cols - 1)
             rows = np.clip(np.round(ys).astype(np.int64), 0, self.rows - 1)
             ok = self.mask[rows, cols] > 0
+            if free_mask is not None and end_free_m > 0:
+                near_end = np.minimum(frac, 1.0 - frac) * d[:, None] <= end_free_m
+                free_ok = free_mask.mask[rows, cols] > 0
+                ok = ok | (near_end & free_ok)
             out[sl] = np.all(np.where(valid, ok, True), axis=1) & inside[sl]
         return out
 
@@ -308,7 +333,7 @@ def bounded_dijkstra(adj, src, cutoff):
     return dist
 
 
-def find_shortcuts(nodes_ll, edges, ground, params):
+def find_shortcuts(nodes_ll, edges, ground, params, free_mask=None):
     """Candidate shortcut edges across walkable ground.
 
     Returns a list of dicts: {a, b, meters, cost, saving} where `saving` is how
@@ -357,7 +382,8 @@ def find_shortcuts(nodes_ll, edges, ground, params):
 
     a_ll = [nodes_ll[i] for i, _j, _d in pairs]
     b_ll = [nodes_ll[j] for _i, j, _d in pairs]
-    ok = ground.segments_ok(a_ll, b_ll, end_trim_m=end_trim)
+    ok = ground.segments_ok(a_ll, b_ll, end_trim_m=end_trim,
+                            free_mask=free_mask, end_free_m=float(params.get('end_free_m', 0.0)))
     pairs = [p for p, keep in zip(pairs, ok) if keep]
 
     cutoff = max_len * penalty + min_saving + 1.0

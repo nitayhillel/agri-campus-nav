@@ -40,6 +40,23 @@ from walkable import (GroundMask, extract_osm, find_shortcuts, way_polygon,  # n
                       access_nodes, HARD_BLOCK_KINDS,
                       DEFAULT_WALKABLE_RULES, DEFAULT_OBSTACLE_RULES)
 
+
+def hard_blocker_mask(obstacles, bbox, px_per_m):
+    """Raster of things a person cannot cross: buildings, walls, fences, water..."""
+    hard = GroundMask(tuple(bbox), px_per_m=px_per_m)
+    linear = {'wall', 'fence', 'hedge', 'city_wall', 'retaining_wall', 'guard_rail',
+              'bridge:railing', 'tree_row'}
+    for o in obstacles:
+        if o.get('kind') not in HARD_BLOCK_KINDS:
+            continue
+        if o.get('line'):
+            hard.stroke_lines([o['line']], width_m=0.6)
+        elif o['kind'] in linear and o.get('polygon'):
+            hard.stroke_lines([o['polygon']], width_m=0.5)
+        elif o.get('polygon'):
+            hard.fill_polygons([o['polygon']])
+    return hard
+
 # South, west, north, east: exactly the poster overlay bounds (the campus the
 # app can show and route in). Nothing outside is treated as walkable ground, so
 # no shortcut is created in the surrounding neighbourhood.
@@ -69,6 +86,8 @@ def main():
         'end_trim_m': 2.0,
         'access_radius_m': 45.0,
         'max_access_nodes': 6,
+        'gap_bridge_m': 4.0,
+        'end_free_m': 10.0,
     }
     # Only ground inside the faculty counts; the poster covers streets and
     # neighbours too, and those must not become cut-across areas.
@@ -147,6 +166,9 @@ def main():
 
     if boundary.mask.any():
         ground.mask[boundary.mask == 0] = 0   # nothing outside the faculty is walkable
+    ground.close_gaps(float(params.get('gap_bridge_m', 0.0)))
+    if boundary.mask.any():
+        ground.mask[boundary.mask == 0] = 0   # closing must not spill past the fence
 
     obstacles = np.zeros_like(ground.mask)
     obst_mask = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
@@ -204,7 +226,11 @@ def main():
     graph = load_json(graph_path)
     nodes = graph['nodes']
     base_edges = [e for e in graph['edges'] if len(e) == 3]   # drop old shortcuts
-    shortcuts = find_shortcuts(nodes, base_edges, ground, params)
+    hard = hard_blocker_mask(obst_areas, params['bbox'], params['raster_px_m'])
+    free = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
+    free.mask[:] = 255
+    free.subtract(hard.mask, buffer_m=0.5)
+    shortcuts = find_shortcuts(nodes, base_edges, ground, params, free_mask=free)
 
     # provenance: which walkable polygon each shortcut crosses (majority vote)
     edges_out = [[e[0], e[1], e[2]] for e in base_edges]
@@ -244,20 +270,6 @@ def main():
     # building and back). Give every destination the nodes it can be entered from.
     dest_path = os.path.join(PUB, 'data', 'destinations.json')
     dests = load_json(dest_path, [])
-    hard = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
-    for o in obst_areas:
-        if o.get('kind') not in HARD_BLOCK_KINDS or not o.get('polygon'):
-            continue
-        if o.get('line'):
-            hard.stroke_lines([o['line']], width_m=0.6)
-        elif o['kind'] in ('wall', 'fence', 'hedge', 'city_wall', 'retaining_wall',
-                           'guard_rail', 'bridge:railing', 'tree_row'):
-            hard.stroke_lines([o['polygon']], width_m=0.5)
-        else:
-            hard.fill_polygons([o['polygon']])
-    free = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
-    free.mask[:] = 255
-    free.subtract(hard.mask, buffer_m=0.5)
 
     radius = float(params.get('access_radius_m', 45.0))
     max_nodes = int(params.get('max_access_nodes', 6))

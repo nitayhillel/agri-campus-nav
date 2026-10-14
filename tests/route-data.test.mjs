@@ -39,16 +39,22 @@ test('most destinations can be entered from more than one side', () => {
   assert.ok(multi / dests.length > 0.5, `only ${multi}/${dests.length} have several entrances`);
 });
 
-// The reported problem: Franklin Alper -> Kennedy-Leigh A room 8 walked north
-// past the building and came back to the only node it could reach.
-test('Franklin Alper to Kennedy-Leigh A room 8 does not loop around the building', () => {
+// The reported problem: Franklin Alper -> Kennedy-Leigh A room 8 walked 269 m
+// north around the building and came back to the only node it could reach.
+// Kennedy-Leigh A is entered from the west (facing Koret Plaza) or the east
+// (facing Brody Boulevard) — from Franklin Alper it must use the west side.
+test('Franklin Alper enters Kennedy-Leigh A from the west, without going around it', () => {
   const from = get('b-franklin-alper');
   const dest = get('r-kennedy-leigh-a-0');
-  const { poly, meters } = plan([from.lat, from.lng], dest);
-  const northmost = Math.max(...poly.map((p) => p[0]));
-  const overshootM = (northmost - dest.lat) * 111320;
-  assert.ok(overshootM <= 2, `route overshoots the destination by ${overshootM.toFixed(1)} m north`);
-  assert.ok(meters < 210, `route is ${meters.toFixed(0)} m (was 269 m before multi-entrance routing)`);
+  const { r, poly, meters } = plan([from.lat, from.lng], dest);
+  const finalNode = graph.nodes[r.path[r.path.length - 1]];
+  const westOf = (dest.lng - finalNode[1]) * 111320 * Math.cos((dest.lat * Math.PI) / 180);
+  assert.ok(westOf > 10, `final approach is only ${westOf.toFixed(0)} m west of the target`);
+  const straight = haversine([from.lat, from.lng], [dest.lat, dest.lng]);
+  assert.ok(meters < 1.4 * straight,
+    `route ${meters.toFixed(0)} m is ${(meters / straight).toFixed(2)}x the ${straight.toFixed(0)} m straight line`);
+  assert.ok(meters < 210, `route is ${meters.toFixed(0)} m (was 269 m before the fix)`);
+  assert.ok(poly.length > 2);
 });
 
 test('a hall inside another building routes to that building', () => {
