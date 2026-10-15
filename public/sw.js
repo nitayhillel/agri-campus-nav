@@ -1,6 +1,6 @@
 // Service worker: precaches the app shell and campus data; runtime-caches the
 // Next.js bundles and basemap tiles the user has already loaded.
-const VERSION = 'campus-nav-v6';   // v6: Koret Plaza crossable, shortcuts rebuilt, multi-entrance destinations
+const VERSION = 'campus-nav-v7';   // v7: named doors (Kennedy-Leigh A) in graph.json + destinations.json
 const SHELL = ['/', '/manifest.webmanifest', '/poster-northup.png', '/poster-northup-he.png', '/data/destinations.json',
   '/data/graph.json', '/data/overlay.json', '/icons/icon-192.png', '/icons/icon-512.png'];
 

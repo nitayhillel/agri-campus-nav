@@ -37,7 +37,7 @@ PUB = os.path.join(ROOT, 'public')
 sys.path.insert(0, HERE)
 
 from walkable import (GroundMask, extract_osm, find_shortcuts, way_polygon,  # noqa: E402
-                      access_nodes, HARD_BLOCK_KINDS,
+                      access_nodes, haversine, HARD_BLOCK_KINDS,
                       DEFAULT_WALKABLE_RULES, DEFAULT_OBSTACLE_RULES)
 
 
@@ -255,8 +255,6 @@ def main():
                      'cost': s['cost'], 'saving_m': s['saving'],
                      'connector': bool(s.get('connector')), 'crosses': kinds})
 
-    with open(graph_path, 'w') as fh:
-        json.dump({'nodes': nodes, 'edges': edges_out}, fh, separators=(',', ':'))
     with open(os.path.join(DATA, 'walkable-edges.json'), 'w') as fh:
         json.dump({'params': params, 'count': len(shortcuts), 'edges': rows},
                   fh, ensure_ascii=False, indent=1)
@@ -281,10 +279,56 @@ def main():
         d['node'], d['node_dist_m'] = best[0], best[1]
         if len(acc) > 1:
             n_multi += 1
-    for out in (dest_path, os.path.join(DATA, 'destinations.json')):
-        with open(out, 'w') as fh:
-            json.dump(dests, fh, ensure_ascii=False, indent=1 if out.endswith('destinations.json')
-                      and 'data/destinations' in out.replace('\\\\', '/') else None)
+
+    # ---- named entrances (doors) -----------------------------------------
+    # config/overrides.json -> "entrances": building id -> named points. Each point
+    # becomes a graph node linked to the walkways around it and replaces that
+    # building's automatic entrances, so a route can end at the actual door.
+    conf_entrances = conf.get('entrances', {})
+    link_radius = float(params.get('door_link_radius_m', 60.0))
+    max_links = int(params.get('max_door_links', 4))
+    door_nodes = {}
+    door_records = []
+    for bid, doors in conf_entrances.items():
+        if bid.startswith('_') or not isinstance(doors, dict):
+            continue
+        for label, door in doors.items():
+            if not isinstance(door, dict) or 'lat' not in door or 'lng' not in door:
+                continue
+            pt = (float(door['lat']), float(door['lng']))
+            cand = sorted(((i, haversine(pt, tuple(n))) for i, n in enumerate(nodes)
+                           if haversine(pt, tuple(n)) <= link_radius), key=lambda kv: kv[1])[:max_links]
+            if not cand:
+                raise SystemExit(f'entrance {bid}.{label} has no walkway node within {link_radius:.0f} m')
+            ok = free.segments_ok([pt] * len(cand), [tuple(nodes[i]) for i, _ in cand], end_trim_m=2.0)
+            keep = [kv for kv, good in zip(cand, ok) if good] or cand[:1]
+            idx = len(nodes)
+            nodes.append([round(pt[0], 6), round(pt[1], 6)])
+            for i, dist in keep:
+                edges_out.append([idx, i, round(dist, 1)])   # a door is on the walkway network
+            door_nodes.setdefault(bid, []).append({'node': idx, 'label': label,
+                                                   'lat': pt[0], 'lng': pt[1],
+                                                   'links': [[i, round(d, 1)] for i, d in keep]})
+            door_records.append({'building': bid, 'label': label, 'node': idx,
+                                 'links': len(keep), 'note': door.get('note')})
+    for d in dests:
+        got = door_nodes.get(d.get('building_id'))
+        if not got:
+            continue
+        d['nodes'] = [[g['node'], 0.0] for g in got]      # door nodes are the building itself
+        d['door_nodes'] = [g['node'] for g in got]
+        d['node'], d['node_dist_m'] = got[0]['node'], 0.0
+    if door_records:
+        print('named entrances: ' + ', '.join(f"{r['building']}.{r['label']} -> node {r['node']} "
+                                              f"({r['links']} links)" for r in door_records))
+
+    with open(graph_path, 'w') as fh:
+        json.dump({'nodes': nodes, 'edges': edges_out, 'entrances': door_records},
+                  fh, separators=(',', ':'))
+    with open(dest_path, 'w') as fh:                                  # app copy
+        json.dump(dests, fh, ensure_ascii=False, separators=(',', ':'))
+    with open(os.path.join(DATA, 'destinations.json'), 'w') as fh:    # review copy
+        json.dump(dests, fh, ensure_ascii=False, indent=1)
     print(f'destination access nodes: {n_multi}/{len(dests)} destinations have more than one way in '
           f'(radius {radius:.0f} m)')
 

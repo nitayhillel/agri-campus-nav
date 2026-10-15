@@ -41,20 +41,46 @@ test('most destinations can be entered from more than one side', () => {
 
 // The reported problem: Franklin Alper -> Kennedy-Leigh A room 8 walked 269 m
 // north around the building and came back to the only node it could reach.
-// Kennedy-Leigh A is entered from the west (facing Koret Plaza) or the east
-// (facing Brody Boulevard) — from Franklin Alper it must use the west side.
-test('Franklin Alper enters Kennedy-Leigh A from the west, without going around it', () => {
+// Kennedy-Leigh A has a named door in the middle of its west side (facing Koret
+// Plaza) and another in the middle of its east side (facing Brody Boulevard).
+const doorOf = (label) => graph.nodes[graph.entrances.find(
+  (e) => e.building === 'kennedy-leigh-a' && e.label === label).node];
+
+test('Franklin Alper enters Kennedy-Leigh A through the west door', () => {
   const from = get('b-franklin-alper');
   const dest = get('r-kennedy-leigh-a-0');
-  const { r, poly, meters } = plan([from.lat, from.lng], dest);
-  const finalNode = graph.nodes[r.path[r.path.length - 1]];
-  const westOf = (dest.lng - finalNode[1]) * 111320 * Math.cos((dest.lat * Math.PI) / 180);
-  assert.ok(westOf > 10, `final approach is only ${westOf.toFixed(0)} m west of the target`);
-  const straight = haversine([from.lat, from.lng], [dest.lat, dest.lng]);
-  assert.ok(meters < 1.4 * straight,
-    `route ${meters.toFixed(0)} m is ${(meters / straight).toFixed(2)}x the ${straight.toFixed(0)} m straight line`);
-  assert.ok(meters < 210, `route is ${meters.toFixed(0)} m (was 269 m before the fix)`);
-  assert.ok(poly.length > 2);
+  const { r, meters } = plan([from.lat, from.lng], dest);
+  const end = graph.nodes[r.path[r.path.length - 1]];
+  const dWest = haversine(end, doorOf('west'));
+  const dEast = haversine(end, doorOf('east'));
+  assert.ok(dWest < 1, `route ends ${dWest.toFixed(1)} m from the west door`);
+  assert.ok(dEast > 20, `route ends ${dEast.toFixed(1)} m from the east door`);
+  assert.ok(meters < 200, `route is ${meters.toFixed(0)} m (was 269 m before the fix)`);
+});
+
+test('a destination east of Kennedy-Leigh A enters through the east door', () => {
+  const from = get('b-lubell');            // east of the building, across Brody Boulevard area
+  const dest = get('b-kennedy-leigh-a');
+  const { r } = plan([from.lat, from.lng], dest);
+  const end = graph.nodes[r.path[r.path.length - 1]];
+  assert.ok(haversine(end, doorOf('east')) < 1,
+    `route ends ${haversine(end, doorOf('east')).toFixed(1)} m from the east door`);
+});
+
+test('every named entrance is a graph node linked into the network', () => {
+  assert.ok(graph.entrances?.length, 'no entrances in the graph');
+  const adj = buildAdjacency(graph);
+  for (const e of graph.entrances) {
+    assert.ok(graph.nodes[e.node], `${e.building}.${e.label} node ${e.node} missing`);
+    assert.ok(adj[e.node].length > 0, `${e.building}.${e.label} is not linked to any walkway`);
+    assert.ok(e.links > 0);
+  }
+});
+
+test('buildings without named doors still route to many entrances', () => {
+  const dest = get('b-lubell');
+  assert.equal(dest.door_nodes, undefined);
+  assert.ok((dest.nodes?.length ?? 0) > 1);
 });
 
 test('a hall inside another building routes to that building', () => {

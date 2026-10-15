@@ -18,7 +18,9 @@
   "access_radius_m": 45.0,
   "max_access_nodes": 6,
   "gap_bridge_m": 4.0,
-  "end_free_m": 10.0
+  "end_free_m": 10.0,
+  "door_link_radius_m": 60.0,
+  "max_door_links": 4
  },
  "campus_boundary": {
   "osm_way_ids": [

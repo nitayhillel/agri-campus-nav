@@ -12,6 +12,9 @@ type Dest = {
   id: string; kind?: 'building' | 'room'; name_en: string; name_he: string | null; rooms: string[];
   building_id?: string; building_en?: string; building_he?: string | null;
   lat: number; lng: number; node: number; confidence?: string; ambiguous?: boolean; flag?: string;
+  // Named entrances (doors) from config/overrides.json -> "entrances". When present
+  // these are the only ways in, and a route ends at the door it used.
+  door_nodes?: number[];
   // Walkway nodes this destination can be entered from, with the straight walk from
   // the node to the building ([[node, meters], ...], closest first). Built by
   // scripts/build_walkable.py; `node` alone forces a route to one side of a building.
@@ -45,6 +48,9 @@ export default function Page() {
   const [tracking, setTracking] = useState(false);
   const [status, setStatus] = useState<Status>(null);
   const [locateSignal, setLocateSignal] = useState<LocateSignal>(null);
+  // where the destination pin sits: the door the current route uses, or the
+  // building point when no route is planned yet
+  const [pin, setPin] = useState<LatLng | null>(null);
   const locateTick = useRef(0);
   const centerOnFixRef = useRef(false);
   const adjRef = useRef<any>(null);
@@ -104,7 +110,13 @@ export default function Page() {
       return;
     }
     pathRef.current = r.path;
-    setRoute([from, ...pathLatLngs(graph, r.path), [dest.lat, dest.lng]]);
+    const pts = pathLatLngs(graph, r.path);
+    const endNode = r.path[r.path.length - 1];
+    const atDoor = (dest.door_nodes ?? []).includes(endNode);
+    // A route that ends at a named door stops there: no fabricated leg back
+    // through the building wall, and the pin marks the door.
+    setRoute(atDoor ? [from, ...pts] : [from, ...pts, [dest.lat, dest.lng]]);
+    setPin(atDoor ? pts[pts.length - 1] : null);
     setRouteM(r.meters ?? null);
     lastPlanRef.current = from;
     setStatus(null);
@@ -194,6 +206,7 @@ export default function Page() {
     setTarget(null);
     setRoute(null);
     setRouteM(null);
+    setPin(null);
     pathRef.current = null;
     setStatus(null);
   }
@@ -241,7 +254,7 @@ export default function Page() {
         locale={locale}
         userPos={userPos}
         route={route}
-        target={target ? [target.lat, target.lng] : null}
+        target={target ? pin ?? [target.lat, target.lng] : null}
         locateSignal={locateSignal}
         onMapTap={(p) => { setUserPos(p); setAcc(null); }}
       />

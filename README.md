@@ -96,6 +96,26 @@ Walkable ground is also bridged across small unmapped slivers (`params.gap_bridg
 crossing may start/end on ground that is not mapped as an area but has nothing blocking it
 (`params.end_free_m`, 10 m) — walkway nodes sit on footway *lines*, not inside area polygons.
 
+### Named entrances (doors)
+
+`config/overrides.json` → `entrances`: keyed by building id, each named point
+(e.g. `kennedy-leigh-a.west`) becomes a graph node linked to the walkways around it and
+**replaces** that building's automatic entrances. Routes then end at the real door, and the
+destination pin marks the door the route used. Kennedy-Leigh A is set up this way: a door in the
+middle of its west side (facing Koret Plaza, the usual way in) and one in the middle of its east
+side (facing Brody Boulevard) — both placed from the user's description, measured on the poster
+footprint's north-up rectangle (`scripts/` helpers). Tune with `params.door_link_radius_m` and
+`params.max_door_links`.
+
+```json
+"entrances": {
+  "kennedy-leigh-a": {
+    "west": { "lat": 31.9053702, "lng": 34.8037918, "note": "middle of the side facing Koret Plaza" },
+    "east": { "lat": 31.9054635, "lng": 34.8042629, "note": "middle of the side facing Brody Boulevard" }
+  }
+}
+```
+
 ### Entrances: a destination can be entered from any side
 
 Snapping a destination to its single nearest walkway node made routes walk *past* a

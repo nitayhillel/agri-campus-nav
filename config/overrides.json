@@ -46,7 +46,7 @@
   "walkable": {
     "_comment": "Walkable ground = the areas you may legally cross anywhere, so routes may cut across them (e.g. Koret Plaza). Read by scripts/build_walkable.py. Polygons here are hand-drawn/verified (imagery or field survey) and win over OSM; OSM supplies the rest by tag.",
     "params": {
-      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles. end_free_m: at the ends of a crossing, ground this close to a walkway node may be non-walkable as long as nothing blocks it (nodes sit on footway lines, not inside area polygons). access_radius_m / max_access_nodes: how far from a destination a walkway node can be for the router to use it as an entrance (a destination reachable from several sides never forces a walk around the building).",
+      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles. end_free_m: at the ends of a crossing, ground this close to a walkway node may be non-walkable as long as nothing blocks it (nodes sit on footway lines, not inside area polygons). door_link_radius_m / max_door_links: how far a named entrance may reach for walkway nodes to link to, and how many links to keep. access_radius_m / max_access_nodes: how far from a destination a walkway node can be for the router to use it as an entrance (a destination reachable from several sides never forces a walk around the building).",
       "enabled": true,
       "raster_px_m": 1.0,
       "max_shortcut_m": 140.0,
@@ -59,7 +59,9 @@
       "access_radius_m": 45.0,
       "max_access_nodes": 6,
       "gap_bridge_m": 4.0,
-      "end_free_m": 10.0
+      "end_free_m": 10.0,
+      "door_link_radius_m": 60.0,
+      "max_door_links": 4
     },
     "campus_boundary": {
       "_comment": "Only ground inside these polygons may be walkable. Default: the faculty precinct polygon from OSM (amenity=university, 'הפקולטה לחקלאות...'). Add polygons or way ids if the boundary is wrong or a destination sits outside.",
@@ -213,6 +215,21 @@
       "polygon": "[[lat, lng], ...] closed ring, or",
       "line": "[[lat, lng], ...] open polyline (stroked 0.6 m wide)",
       "note": "why it blocks"
+    }
+  },
+  "entrances": {
+    "_comment": "Named entrances (doors), keyed by building id from config/rooms.json. Each point becomes a graph node linked to the walkways around it, and REPLACES that building's automatic entrances, so routes can end at the real door (and the destination marker sits on it). Doors are on the walkway network, so no off-path penalty applies. Measured from the 2015 poster footprints unless noted.",
+    "kennedy-leigh-a": {
+      "west": {
+        "lat": 31.9053702,
+        "lng": 34.8037918,
+        "note": "middle of the side facing Koret Plaza (user-provided position; measured on the poster footprint). Usual entrance."
+      },
+      "east": {
+        "lat": 31.9054635,
+        "lng": 34.8042629,
+        "note": "middle of the side facing Brody Boulevard (user-provided position; measured on the poster footprint)."
+      }
     }
   },
   "buildings": {
