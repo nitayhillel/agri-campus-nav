@@ -4,35 +4,43 @@
   {
    "id": "franklin-alper",
    "name_en": "Franklin Alper Building",
+   "name_he": "פרנקלין אלפר",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "1",
      "name_en": "Classroom 1",
+     "name_he": "1",
+     "room": "1",
      "kind": "classroom"
     },
     {
-     "room": "2",
      "name_en": "Classroom 2",
+     "name_he": "2",
+     "room": "2",
      "kind": "classroom"
     },
     {
-     "room": "3",
      "name_en": "Classroom 3",
+     "name_he": "3",
+     "room": "3",
      "kind": "classroom"
     },
     {
-     "room": "5",
      "name_en": "Classroom 5",
+     "name_he": "5",
+     "room": "5",
      "kind": "classroom"
     },
     {
-     "room": "6",
      "name_en": "Classroom 6",
+     "name_he": "6",
+     "room": "6",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Educational Kitchen",
+     "name_he": "מטבח לימודי",
+     "room": "",
      "kind": "lab"
     }
    ],
@@ -44,30 +52,39 @@
   {
    "id": "ica-pica",
    "name_en": "ICA-PICA Building",
+   "name_he": "יק״א",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "7",
      "name_en": "Classroom 7",
+     "name_he": "7",
+     "room": "7",
      "kind": "classroom"
     },
     {
-     "room": "14",
      "name_en": "Laboratory 14",
+     "name_he": "מעבדה 14",
+     "name_he_aliases": [
+      "ביוטכנולוגיה"
+     ],
+     "room": "14",
      "kind": "lab"
     },
     {
-     "room": "18",
      "name_en": "Classroom 18",
+     "room": "18",
      "kind": "classroom"
     },
     {
-     "room": "19",
      "name_en": "Classroom 19",
+     "name_he": "19",
+     "room": "19",
      "kind": "classroom"
     },
     {
-     "room": "20",
      "name_en": "Classroom 20",
+     "name_he": "20",
+     "room": "20",
      "kind": "classroom"
     }
    ],
@@ -79,50 +96,61 @@
   {
    "id": "kennedy-leigh-a",
    "name_en": "Kennedy-Leigh A",
+   "name_he": "קנדי לי א׳",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "8",
      "name_en": "Classroom 8",
+     "name_he": "8",
+     "room": "8",
      "kind": "classroom"
     },
     {
-     "room": "9",
      "name_en": "Classroom 9",
+     "name_he": "9",
+     "room": "9",
      "kind": "classroom"
     },
     {
-     "room": "10",
      "name_en": "Classroom 10",
+     "name_he": "10",
+     "room": "10",
      "kind": "classroom"
     },
     {
-     "room": "11",
      "name_en": "Classroom 11",
+     "name_he": "11",
+     "room": "11",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Soundproof Room",
+     "name_he": "חדר רעש",
+     "room": "",
      "kind": "classroom"
     },
     {
-     "room": "101",
      "name_en": "Laboratory 101",
+     "name_he": "מעבדה 101",
+     "room": "101",
      "kind": "lab"
     },
     {
-     "room": "110",
      "name_en": "Laboratory 110",
+     "name_he": "מעבדה 110",
+     "room": "110",
      "kind": "lab"
     },
     {
-     "room": "201",
      "name_en": "Laboratory 201",
+     "name_he": "מעבדה 201",
+     "room": "201",
      "kind": "lab"
     },
     {
-     "room": "210",
      "name_en": "Laboratory 210",
+     "name_he": "מעבדה 210",
+     "room": "210",
      "kind": "lab"
     }
    ],
@@ -134,50 +162,61 @@
   {
    "id": "kennedy-leigh-b-library",
    "name_en": "Kennedy-Leigh B (Library)",
+   "name_he": "קנדי לי ב׳ ספריה",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "101",
      "name_en": "Library Room 101",
+     "name_he": "ספרייה 101",
+     "room": "101",
      "kind": "classroom"
     },
     {
-     "room": "102",
      "name_en": "Library Room 102",
+     "name_he": "ספרייה 102",
+     "room": "102",
      "kind": "classroom"
     },
     {
-     "room": "103",
      "name_en": "Library Room 103",
+     "name_he": "ספרייה 103",
+     "room": "103",
      "kind": "classroom"
     },
     {
-     "room": "104",
      "name_en": "Library Room 104",
+     "name_he": "ספרייה 104",
+     "room": "104",
      "kind": "classroom"
     },
     {
-     "room": "105",
      "name_en": "Library Room 105",
+     "name_he": "ספרייה 105",
+     "room": "105",
      "kind": "classroom"
     },
     {
-     "room": "106",
      "name_en": "Library Room 106",
+     "name_he": "ספרייה 106",
+     "room": "106",
      "kind": "classroom"
     },
     {
-     "room": "108",
      "name_en": "Library Room 108",
+     "name_he": "ספרייה 108",
+     "room": "108",
      "kind": "classroom"
     },
     {
-     "room": "109",
      "name_en": "Library Room 109",
+     "name_he": "ספרייה 109",
+     "room": "109",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Student Union",
+     "name_he": "אגודת הסטודנטים",
+     "room": "",
      "kind": "service"
     }
    ],
@@ -189,10 +228,16 @@
   {
    "id": "kennedy-leigh-c",
    "name_en": "Kennedy-Leigh C",
+   "name_he": "קנדי לי ג׳",
+   "name_he_aliases": [
+    "קנדי לי סמית",
+    "סמית"
+   ],
    "rooms": [
     {
-     "room": "115",
      "name_en": "Shelter 115",
+     "name_he": "מקלט 115",
+     "room": "115",
      "kind": "classroom"
     }
    ],
@@ -204,10 +249,13 @@
   {
    "id": "abrahams-auditorium",
    "name_en": "Abrahams Auditorium",
+   "name_he": "אודיטוריום אברהמס",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "15",
      "name_en": "Auditorium 15",
+     "name_he": "15",
+     "room": "15",
      "kind": "classroom"
     }
    ],
@@ -220,10 +268,13 @@
   {
    "id": "ariowitsch-auditorium",
    "name_en": "Ariowitsch Auditorium",
+   "name_he": "אודיטוריום אריוביץ׳",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Auditorium",
+     "name_he": "אודיטוריום",
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -235,25 +286,40 @@
   {
    "id": "ariowitsch-b",
    "name_en": "Ariowitsch B",
+   "name_he": "אריוביץ׳ ב",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "3",
      "name_en": "Agroecology Lab 3",
+     "name_he": "מעבדה 3",
+     "name_he_aliases": [
+      "אגרואקולוגיה"
+     ],
+     "room": "3",
      "kind": "lab"
     },
     {
-     "room": "4",
      "name_en": "Soil and Water Lab 4",
+     "name_he": "מעבדה 4",
+     "name_he_aliases": [
+      "קרקע ומים"
+     ],
+     "room": "4",
      "kind": "lab"
     },
     {
-     "room": "5",
      "name_en": "Soil and Water Lab 5",
+     "name_he": "מעבדה 5",
+     "name_he_aliases": [
+      "קרקע ומים"
+     ],
+     "room": "5",
      "kind": "lab"
     },
     {
-     "room": "",
      "name_en": "Groundwater",
+     "name_he": "מי תהום",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -265,16 +331,22 @@
   {
    "id": "ariowitsch-c",
    "name_en": "Ariowitsch C",
+   "name_he": "אריוביץ׳ ג׳",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Animals Sciences",
+     "name_he": "בעלי חיים",
+     "room": "",
      "kind": "unit"
     },
     {
-     "room": "",
      "name_en": "Animal Sciences Seminar Room",
-     "name_he": "חדר סמינרים בעלי חיים",
+     "name_he": "כיתה בעלי חיים",
+     "name_he_aliases": [
+      "חדר סמינרים"
+     ],
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -286,20 +358,26 @@
   {
    "id": "plant-institute-a",
    "name_en": "Plant Institute A",
+   "name_he": "מדעי הצמח בניין A",
+   "name_he_aliases": [
+    "פיטוטרון"
+   ],
    "rooms": [
     {
-     "room": "2216",
      "name_en": "Room 2216",
+     "room": "2216",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Citron Classroom",
+     "name_he": "כיתת אתרוג",
+     "room": "",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Zimen Hall",
+     "name_he": "אולם זימן",
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -311,21 +389,25 @@
   {
    "id": "plant-institute-h",
    "name_en": "Plant Institute H",
+   "name_he": "מדעי הצמח בניין H",
+   "name_he_aliases": [
+    "הדסה"
+   ],
    "rooms": [
     {
-     "room": "3104",
      "name_en": "Room 3104",
+     "room": "3104",
      "kind": "classroom"
     },
     {
-     "room": "3114",
      "name_en": "Room 3114",
+     "room": "3114",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Plant Seminar Room",
      "name_he": "חדר סמינרים צמח",
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -337,10 +419,13 @@
   {
    "id": "cabin-8",
    "name_en": "Cabin 8",
+   "name_he": "צריף 8",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Meeting Room",
+     "name_he": "חדר ישיבות",
+     "room": "",
      "kind": "service"
     }
    ],
@@ -352,15 +437,19 @@
   {
    "id": "cabin-9",
    "name_en": "Cabin 9",
+   "name_he": "צריף 9",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "9A",
      "name_en": "Classroom 9A",
+     "name_he": "כיתה 9א׳",
+     "room": "9A",
      "kind": "classroom"
     },
     {
-     "room": "9B",
      "name_en": "Classroom 9B",
+     "name_he": "כיתה 9ב׳",
+     "room": "9B",
      "kind": "classroom"
     }
    ],
@@ -372,10 +461,13 @@
   {
    "id": "cabin-11",
    "name_en": "Cabin 11",
+   "name_he": "צריף 11",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Baby Care Room",
+     "name_he": "חדר תינוקייה",
+     "room": "",
      "kind": "service"
     }
    ],
@@ -387,15 +479,19 @@
   {
    "id": "division-external-studies",
    "name_en": "Division for External Studies",
+   "name_he": "לימודי חוץ",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Shelter",
+     "name_he": "מקלט",
+     "room": "",
      "kind": "classroom"
     },
     {
-     "room": "",
      "name_en": "Classroom",
+     "name_he": "כיתה",
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -407,15 +503,17 @@
   {
    "id": "aaronsohn",
    "name_en": "Aaronsohn Building",
+   "name_he": "אהרונסון",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "16",
      "name_en": "Classroom 16",
+     "room": "16",
      "kind": "classroom"
     },
     {
-     "room": "17",
      "name_en": "Classroom 17",
+     "room": "17",
      "kind": "classroom"
     }
    ],
@@ -427,15 +525,18 @@
   {
    "id": "moscona",
    "name_en": "Moscona Building",
+   "name_he": "מוסקונה",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Faculty Club",
+     "name_he": "מועדון סגל",
+     "room": "",
      "kind": "service"
     },
     {
-     "room": "",
      "name_en": "Computer Center",
+     "room": "",
      "kind": "service"
     }
    ],
@@ -447,10 +548,13 @@
   {
    "id": "lubell",
    "name_en": "Lubell Building",
+   "name_he": "לובל",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Soil and Water",
+     "name_he": "קרקע ומים",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -462,10 +566,13 @@
   {
    "id": "volcani",
    "name_en": "Volcani Building",
+   "name_he": "וולקני",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Economics",
+     "name_he": "כלכלה",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -477,20 +584,25 @@
   {
    "id": "fribourg",
    "name_en": "Fribourg Building",
+   "name_he": "פריבורג",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "12",
      "name_en": "Laboratory 12",
+     "name_he": "מעבדה 12",
+     "room": "12",
      "kind": "lab"
     },
     {
-     "room": "18",
      "name_en": "Laboratory 18",
+     "name_he": "מעבדה 18",
+     "room": "18",
      "kind": "lab"
     },
     {
-     "room": "",
      "name_en": "Biochemistry",
+     "name_he": "ביוכימיה",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -502,10 +614,13 @@
   {
    "id": "lauterman",
    "name_en": "Lauterman Building",
+   "name_he": "לאוטרמן",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Plant Pathology and Microbiology",
+     "name_he": "מח״צ ומיקרו",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -517,10 +632,13 @@
   {
    "id": "eisenberg",
    "name_en": "Eisenberg Building",
+   "name_he": "איזנברג",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "",
      "name_en": "Entomology",
+     "name_he": "אנטומולוגיה",
+     "room": "",
      "kind": "unit"
     }
    ],
@@ -532,10 +650,13 @@
   {
    "id": "veterinary-school",
    "name_en": "Veterinary School",
+   "name_he": "וטרינריה",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "020",
      "name_en": "Room 020",
+     "name_he": "020",
+     "room": "020",
      "kind": "classroom"
     }
    ],
@@ -547,6 +668,8 @@
   {
    "id": "academon",
    "name_en": "Academon",
+   "name_he": "אקדמון",
+   "name_he_aliases": [],
    "rooms": [],
    "kml_name": "אקדמון",
    "lat": 31.9034187,
@@ -556,10 +679,16 @@
   {
    "id": "reisfeld-guest-house",
    "name_en": "Reisfeld Guest House",
+   "name_he": "מעונות בית ריזפלד",
+   "name_he_aliases": [
+    "בית רייספלד",
+    "רייספלד"
+   ],
    "rooms": [
     {
-     "room": "",
      "name_en": "Classroom",
+     "name_he": "כיתה",
+     "room": "",
      "kind": "classroom"
     }
    ],
@@ -571,25 +700,31 @@
   {
    "id": "laboratory-teaching-building",
    "name_en": "Laboratory Teaching Building",
+   "name_he": "בניין מעבדות הוראה",
+   "name_he_aliases": [],
    "rooms": [
     {
-     "room": "11",
      "name_en": "Lab 11 (Entrance Level)",
+     "name_he": "מעבדה 11 (קומת כניסה)",
+     "room": "11",
      "kind": "lab"
     },
     {
-     "room": "12",
      "name_en": "Lab 12 (Entrance Level)",
+     "name_he": "מעבדה 12 (קומת כניסה)",
+     "room": "12",
      "kind": "lab"
     },
     {
-     "room": "21",
      "name_en": "Lab 21 (First Level)",
+     "name_he": "מעבדה 21 (קומה 1)",
+     "room": "21",
      "kind": "lab"
     },
     {
-     "room": "22",
      "name_en": "Lab 22 (First Level)",
+     "name_he": "מעבדה 22 (קומה 1)",
+     "room": "22",
      "kind": "lab"
     }
    ],
@@ -601,6 +736,8 @@
   {
    "id": "dean-of-student-affairs",
    "name_en": "Deanship of Student Affairs",
+   "name_he": "דיקנט הסטודנטים",
+   "name_he_aliases": [],
    "rooms": [],
    "kml_name": null,
    "lat": 31.9039068,

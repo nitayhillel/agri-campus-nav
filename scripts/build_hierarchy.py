@@ -41,7 +41,8 @@ buildings = []
 for b in rooms_cfg['buildings']:
     bid = b['id']
     ov = ov_b.get(bid, {})
-    entry = {'id': bid, 'name_en': b['name_en'], 'rooms': b['rooms'],
+    entry = {'id': bid, 'name_en': b['name_en'], 'name_he': b.get('name_he'),
+             'name_he_aliases': b.get('name_he_aliases', []), 'rooms': b['rooms'],
              'kml_name': None, 'lat': None, 'lng': None, 'location_source': None}
 
     # 1) manual lat/lng wins
@@ -73,6 +74,11 @@ for b in rooms_cfg['buildings']:
             report['ambiguous'].append({'id': bid, 'candidates': [c['name'] for c in cand]})
         else:
             report['unlocated'].append(bid)
+
+    # The Hebrew name hand-written in config/rooms.json wins; the placemark name from
+    # Google My Maps is only a fallback (it is often the department, not the building).
+    if not entry.get('name_he'):
+        entry['name_he'] = entry['kml_name']
 
     if entry['location_source'] in ('kml', 'kml-ambiguous', 'override'):
         report['located'].append(bid)

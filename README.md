@@ -189,6 +189,42 @@ every area and every added edge with its saving, for review; `data/_walkable-mas
 debug render (green = walkable) that is not committed.
 
 
+### Hebrew names for buildings and rooms
+
+`config/rooms.json` is the hierarchy (buildings and rooms) and the single place where the
+Hebrew names live: `name_he` on a building or a room, plus `name_he_aliases` for the names
+people still use for the same place. The pipeline carries them into `destinations.json`
+(`name_he`, `building_he`, `search_aliases`), so they are both displayed in Hebrew mode and
+searchable. The Google My Maps placemark name is only a **fallback**: it is often the
+department rather than the building ("בעלי חיים", "הדסה", "פיטוטרון"), so where a Hebrew
+name is set here it wins, and the placemark name belongs in `name_he_aliases` if it is still
+useful.
+
+```json
+{
+  "id": "kennedy-leigh-c",
+  "name_en": "Kennedy-Leigh C",
+  "name_he": "קנדי לי ג׳",
+  "name_he_aliases": ["קנדי לי סמית", "סמית"],
+  "rooms": [
+    { "name_en": "Shelter 115", "name_he": "מקלט 115", "room": "115", "kind": "classroom" }
+  ]
+}
+```
+
+The names follow the faculty's Hebrew room list (building + room, e.g. `אריוביץ ב׳ קרקע ומים מעבדה 4`,
+`קנדי לי ב׳ ספרייה 101`, `בניין מעבדות הוראה קומת כניסה מעבדה 11`). Notes:
+
+- Where the Hebrew list gives only a number for a room (`פרנקלין אלפר 1`, `קנדי לי א׳ 8`), the
+  Hebrew name is that number and the English name keeps the type word from the poster legend
+  (`Classroom 1`). Rooms are never routed inside a building — a room search routes to its building.
+- Department words that are not part of the room name are aliases: `יק״א ביוטכנולוגיה מעבדה 14` is
+  stored as room `מעבדה 14` with the alias `ביוטכנולוגיה`; `אריוביץ ב׳ אגרואקולוגיה מעבדה 3` is
+  `מעבדה 3` with the alias `אגרואקולוגיה` (so a search for the room number stays unambiguous).
+- Aliases are inherited by the rooms of a building: `הדסה` finds Plant Institute H and its rooms.
+- `tests/hebrew-names.test.mjs` holds the official list as a regression set: every line must find
+  its destination.
+
 ## Search
 
 Search matches building names, room names, room numbers and `search_aliases`, in Hebrew or
@@ -209,6 +245,7 @@ components/          CampusMap (Leaflet), RegisterSW
 lib/routing.js       Dijkstra (binary heap), nearest node, off-route distance
 lib/search.js        Bilingual search (niqqud-insensitive, prefix, room numbers, aliases)
 public/              manifest, service worker, icons, north-up poster overlay, data/*.json
+config/rooms.json    building/room hierarchy incl. the Hebrew names (see Hebrew names above)
 config/overrides.json  manual corrections (see above)
 app/walkability/     /walkability review page: ground check + polygon tracing on Esri imagery
 scripts/walkable.py  walkable-ground model: OSM pick, raster mask, shortcut search
