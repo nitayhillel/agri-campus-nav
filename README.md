@@ -189,6 +189,18 @@ every area and every added edge with its saving, for review; `data/_walkable-mas
 debug render (green = walkable) that is not committed.
 
 
+## Search
+
+Search matches building names, room names, room numbers and `search_aliases`, in Hebrew or
+English. Words that say nothing about *where* a place is are **ignored** (`SEARCH_STOPWORDS` in
+`lib/search.js`): `חדר`, `חדרים`, `החדר`, `כיתה`, `כיתות`, `room`, `classroom`, `class`. So
+`חדר 8`, `כיתה 8`, `classroom 8` and `8` all find Classroom 8, `lubell 5` matches the room
+number inside a building name, and a query consisting only of stopwords (`חדר`) shows the
+default list instead of hiding everything that is not literally called that — places actually
+named with a stopword (`חדר סמינרים בעלי חיים`) are still found by their other words.
+Multi-word queries match token by token (each token may hit a different field) and the whole
+phrase ranks highest. Add a word to `SEARCH_STOPWORDS` to extend the list.
+
 ## Project layout
 
 ```
