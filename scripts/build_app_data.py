@@ -91,8 +91,17 @@ for bi, b in enumerate(hier['buildings']):
     for ri, r in enumerate(b['rooms']):
         dests.append({**base, 'id': f'r-{b["id"]}-{ri}', 'kind': 'room', 'name_en': r['name_en'],
                       'name_en_raw': r['name_en'], 'name_he': r.get('name_he'), 'rooms': [r['room']] if r.get('room') else [],
-                      'search_aliases': he_aliases + list(r.get('name_he_aliases') or []),
+                      'search_aliases': he_aliases + list(r.get('name_he_aliases') or [])
+                                        + list(r.get('search_aliases') or []),
                       'room_kind': r['kind']})
+
+# a name that repeats (e.g. a building alias inherited by a room) is listed once
+for d in dests:
+    seen, uniq = set(), []
+    for a in d.get('search_aliases') or []:
+        if a and a not in seen:
+            seen.add(a); uniq.append(a)
+    d['search_aliases'] = uniq
 
 # apply overrides
 ov = CONF.get('destinations', {}).get('overrides', {})

@@ -40,6 +40,7 @@ const OFFICIAL = [
   // halls and special rooms
   ['אודיטוריום אריוביץ׳', 'r-ariowitsch-auditorium-0'],
   ['מדעי הצמח בניין A כיתת אתרוג', 'r-plant-institute-a-1'],
+  ['מדעי הצמח בניין H 311', 'r-plant-institute-h-3'],
   ['מדעי הצמח בניין A אולם זימן', 'r-plant-institute-a-2'],
   ['צריף 8 חדר ישיבות', 'r-cabin-8-0'],
   ['קנדי לי ב׳ ספרייה 101', 'r-kennedy-leigh-b-library-0'],
@@ -57,7 +58,7 @@ const OFFICIAL = [
   ['צריף 9 כיתה 9ב׳', 'r-cabin-9-1'],
   ['מעונות בית ריזפלד כיתה', 'r-reisfeld-guest-house-0'],
   ['מוסקונה מועדון סגל', 'r-moscona-0'],
-  ['אריוביץ׳ ג׳ כיתה בעלי חיים', 'r-ariowitsch-c-1'],
+  ['אריוביץ׳ ג׳ כיתה בעלי חיים', 'r-ariowitsch-c-0'],
   // labs
   ['אריוביץ ב׳ אגרואקולוגיה מעבדה 3', 'r-ariowitsch-b-0'],
   ['אריוביץ ב׳ קרקע ומים מעבדה 4', 'r-ariowitsch-b-1'],
@@ -104,7 +105,10 @@ test('alternate Hebrew names still resolve (aliases)', () => {
     ['בית רייספלד', 'r-reisfeld-guest-house-0'],
     ['ביוטכנולוגיה', 'r-ica-pica-1'],
     ['אגרואקולוגיה', 'r-ariowitsch-b-0'],
-    ['חדר סמינרים', 'r-ariowitsch-c-1'],
+    ['חדר סמינרים', 'r-ariowitsch-c-0'],
+    ['בעלי חיים', 'r-ariowitsch-c-'],
+    ['Animal Sciences Seminar Room', 'r-ariowitsch-c-0'],
+    ['מרכז מחשבים', 'r-moscona-1'],
   ];
   const failures = [];
   for (const [query, prefix] of cases) {
@@ -119,6 +123,11 @@ test('Hebrew names are wired to the right place', () => {
     'b-kennedy-leigh-c': { building_he: 'קנדי לי ג׳' },
     'r-kennedy-leigh-c-0': { name_he: 'מקלט 115' },
     'r-lubell-0': { name_he: 'קרקע ומים' },
+    'r-kennedy-leigh-a-0': { name_he: 'כיתה 8' },
+    'r-veterinary-school-0': { name_he: 'חדר 020' },
+    'r-abrahams-auditorium-0': { name_he: 'אודיטוריום 15' },
+    'r-plant-institute-h-3': { name_he: 'חדר 311', rooms: ['311'] },
+    'r-ariowitsch-c-0': { name_he: 'כיתה בעלי חיים' },
     'r-lauterman-0': { name_he: 'מח״צ ומיקרו' },
     'b-plant-institute-h': { name_he: 'מדעי הצמח בניין H' },
     'r-plant-institute-a-2': { name_he: 'אולם זימן' },
@@ -128,7 +137,7 @@ test('Hebrew names are wired to the right place', () => {
   for (const [id, fields] of Object.entries(expect)) {
     const d = byId.get(id);
     assert.ok(d, `missing destination ${id}`);
-    for (const [k, v] of Object.entries(fields)) assert.equal(d[k], v, `${id}.${k}`);
+    for (const [k, v] of Object.entries(fields)) assert.deepEqual(d[k], v, `${id}.${k}`);
   }
   // the U+200E that crept into the Google My Maps name is gone
   assert.equal(byId.get('b-laboratory-teaching-building').name_he, 'בניין מעבדות הוראה');
