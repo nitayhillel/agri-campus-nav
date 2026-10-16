@@ -23,13 +23,39 @@
    "6"
   ],
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "כיתה 1",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -46,13 +72,39 @@
   ],
   "room_kind": "classroom",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "כיתה 2",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -69,13 +121,39 @@
   ],
   "room_kind": "classroom",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "כיתה 3",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -92,13 +170,39 @@
   ],
   "room_kind": "classroom",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "כיתה 5",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -115,13 +219,39 @@
   ],
   "room_kind": "classroom",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "כיתה 6",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -138,13 +268,39 @@
   ],
   "room_kind": "classroom",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "franklin-alper",
   "building_en": "Franklin Alper Building",
   "building_he": "פרנקלין אלפר",
-  "name_he": null,
+  "name_he": "מטבח לימודי",
   "lat": 31.905173,
   "lng": 34.8025071,
   "source": "kml",
@@ -159,7 +315,33 @@
   "rooms": [],
   "room_kind": "lab",
   "node": 4533,
-  "node_dist_m": 13.3
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
@@ -185,13 +367,39 @@
    "20"
   ],
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
   "building_en": "ICA-PICA Building",
   "building_he": "יק״א",
-  "name_he": null,
+  "name_he": "כיתה 7",
   "lat": 31.906812,
   "lng": 34.805491,
   "source": "kml",
@@ -208,20 +416,48 @@
   ],
   "room_kind": "classroom",
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
   "building_en": "ICA-PICA Building",
   "building_he": "יק״א",
-  "name_he": null,
+  "name_he": "מעבדה 14",
   "lat": 31.906812,
   "lng": 34.805491,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "ביוטכנולוגיה"
+  ],
   "id": "r-ica-pica-1",
   "kind": "room",
   "name_en": "Laboratory 14",
@@ -231,13 +467,39 @@
   ],
   "room_kind": "lab",
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
   "building_en": "ICA-PICA Building",
   "building_he": "יק״א",
-  "name_he": null,
+  "name_he": "כיתה 18",
   "lat": 31.906812,
   "lng": 34.805491,
   "source": "kml",
@@ -254,13 +516,39 @@
   ],
   "room_kind": "classroom",
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
   "building_en": "ICA-PICA Building",
   "building_he": "יק״א",
-  "name_he": null,
+  "name_he": "כיתה 19",
   "lat": 31.906812,
   "lng": 34.805491,
   "source": "kml",
@@ -277,13 +565,39 @@
   ],
   "room_kind": "classroom",
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "ica-pica",
   "building_en": "ICA-PICA Building",
   "building_he": "יק״א",
-  "name_he": null,
+  "name_he": "כיתה 20",
   "lat": 31.906812,
   "lng": 34.805491,
   "source": "kml",
@@ -300,7 +614,33 @@
   ],
   "room_kind": "classroom",
   "node": 1770,
-  "node_dist_m": 5.4
+  "node_dist_m": 5.4,
+  "nodes": [
+   [
+    1770,
+    5.4
+   ],
+   [
+    1769,
+    5.4
+   ],
+   [
+    1768,
+    9.9
+   ],
+   [
+    1767,
+    12.0
+   ],
+   [
+    1771,
+    12.4
+   ],
+   [
+    3656,
+    18.5
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
@@ -328,14 +668,28 @@
    "201",
    "210"
   ],
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "כיתה 8",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -351,14 +705,28 @@
    "8"
   ],
   "room_kind": "classroom",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "כיתה 9",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -374,14 +742,28 @@
    "9"
   ],
   "room_kind": "classroom",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "כיתה 10",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -397,14 +779,28 @@
    "10"
   ],
   "room_kind": "classroom",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "כיתה 11",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -420,14 +816,28 @@
    "11"
   ],
   "room_kind": "classroom",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "חדר רעש",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -441,14 +851,28 @@
   "name_en_raw": "Soundproof Room",
   "rooms": [],
   "room_kind": "classroom",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "מעבדה 101",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -464,14 +888,28 @@
    "101"
   ],
   "room_kind": "lab",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "מעבדה 110",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -487,14 +925,28 @@
    "110"
   ],
   "room_kind": "lab",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "מעבדה 201",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -510,14 +962,28 @@
    "201"
   ],
   "room_kind": "lab",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-a",
   "building_en": "Kennedy-Leigh A",
   "building_he": "קנדי לי א׳",
-  "name_he": null,
+  "name_he": "מעבדה 210",
   "lat": 31.9055372,
   "lng": 34.8040418,
   "source": "kml",
@@ -533,14 +999,28 @@
    "210"
   ],
   "room_kind": "lab",
-  "node": 1221,
-  "node_dist_m": 19.5
+  "node": 4718,
+  "node_dist_m": 0.0,
+  "nodes": [
+   [
+    4718,
+    0.0
+   ],
+   [
+    4719,
+    0.0
+   ]
+  ],
+  "door_nodes": [
+   4718,
+   4719
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": "ספריה",
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "קנדי לי ב׳ ספריה",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -563,13 +1043,39 @@
    "109"
   ],
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 101",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -586,13 +1092,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 102",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -609,13 +1141,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 103",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -632,13 +1190,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 104",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -655,13 +1239,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 105",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -678,13 +1288,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 106",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -701,13 +1337,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 108",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -724,13 +1386,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "ספרייה 109",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -747,13 +1435,39 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-b-library",
   "building_en": "Kennedy-Leigh B (Library)",
-  "building_he": "ספריה",
-  "name_he": null,
+  "building_he": "קנדי לי ב׳ ספריה",
+  "name_he": "אגודת הסטודנטים",
   "lat": 31.9059762,
   "lng": 34.8034989,
   "source": "kml",
@@ -768,20 +1482,49 @@
   "rooms": [],
   "room_kind": "service",
   "node": 4536,
-  "node_dist_m": 12.8
+  "node_dist_m": 12.8,
+  "nodes": [
+   [
+    4536,
+    12.8
+   ],
+   [
+    1256,
+    31.6
+   ],
+   [
+    1257,
+    32.7
+   ],
+   [
+    1228,
+    33.5
+   ],
+   [
+    1184,
+    34.5
+   ],
+   [
+    1205,
+    34.6
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-c",
   "building_en": "Kennedy-Leigh C",
-  "building_he": "קנדי לי סמית",
-  "name_he": "קנדי לי סמית",
+  "building_he": "קנדי לי ג׳",
+  "name_he": "קנדי לי ג׳",
   "lat": 31.906042,
   "lng": 34.803379,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "קנדי לי סמית",
+   "סמית"
+  ],
   "id": "b-kennedy-leigh-c",
   "kind": "building",
   "name_en": "Kennedy-Leigh C",
@@ -790,20 +1533,49 @@
    "115"
   ],
   "node": 4536,
-  "node_dist_m": 24.9
+  "node_dist_m": 24.9,
+  "nodes": [
+   [
+    4536,
+    24.9
+   ],
+   [
+    1228,
+    29.9
+   ],
+   [
+    267,
+    34.9
+   ],
+   [
+    268,
+    40.4
+   ],
+   [
+    1257,
+    41.8
+   ],
+   [
+    1256,
+    42.9
+   ]
+  ]
  },
  {
   "building_id": "kennedy-leigh-c",
   "building_en": "Kennedy-Leigh C",
-  "building_he": "קנדי לי סמית",
-  "name_he": null,
+  "building_he": "קנדי לי ג׳",
+  "name_he": "מקלט 115",
   "lat": 31.906042,
   "lng": 34.803379,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "קנדי לי סמית",
+   "סמית"
+  ],
   "id": "r-kennedy-leigh-c-0",
   "kind": "room",
   "name_en": "Shelter 115",
@@ -813,18 +1585,44 @@
   ],
   "room_kind": "classroom",
   "node": 4536,
-  "node_dist_m": 24.9
+  "node_dist_m": 24.9,
+  "nodes": [
+   [
+    4536,
+    24.9
+   ],
+   [
+    1228,
+    29.9
+   ],
+   [
+    267,
+    34.9
+   ],
+   [
+    268,
+    40.4
+   ],
+   [
+    1257,
+    41.8
+   ],
+   [
+    1256,
+    42.9
+   ]
+  ]
  },
  {
   "building_id": "abrahams-auditorium",
   "building_en": "Abrahams Auditorium",
-  "building_he": "אודיטוריום",
-  "name_he": "אודיטוריום",
-  "lat": 31.905715,
-  "lng": 34.805382,
-  "source": "kml-ambiguous",
+  "building_he": "אודיטוריום אברהמס",
+  "name_he": "אודיטוריום אברהמס",
+  "lat": 31.905173,
+  "lng": 34.8025071,
+  "source": "same-as:franklin-alper",
   "confidence": "low",
-  "ambiguous": true,
+  "ambiguous": false,
   "hidden": false,
   "search_aliases": [],
   "id": "b-abrahams-auditorium",
@@ -834,19 +1632,45 @@
   "rooms": [
    "15"
   ],
-  "node": 4509,
-  "node_dist_m": 13.4
+  "node": 4533,
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "abrahams-auditorium",
   "building_en": "Abrahams Auditorium",
-  "building_he": "אודיטוריום",
-  "name_he": null,
-  "lat": 31.905715,
-  "lng": 34.805382,
-  "source": "kml-ambiguous",
+  "building_he": "אודיטוריום אברהמס",
+  "name_he": "אודיטוריום 15",
+  "lat": 31.905173,
+  "lng": 34.8025071,
+  "source": "same-as:franklin-alper",
   "confidence": "low",
-  "ambiguous": true,
+  "ambiguous": false,
   "hidden": false,
   "search_aliases": [],
   "id": "r-abrahams-auditorium-0",
@@ -857,14 +1681,40 @@
    "15"
   ],
   "room_kind": "classroom",
-  "node": 4509,
-  "node_dist_m": 13.4
+  "node": 4533,
+  "node_dist_m": 13.3,
+  "nodes": [
+   [
+    4533,
+    13.3
+   ],
+   [
+    4534,
+    15.0
+   ],
+   [
+    4516,
+    16.4
+   ],
+   [
+    4515,
+    28.5
+   ],
+   [
+    4538,
+    29.4
+   ],
+   [
+    1212,
+    32.4
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-auditorium",
   "building_en": "Ariowitsch Auditorium",
-  "building_he": "אריוביץ ב",
-  "name_he": "אריוביץ ב",
+  "building_he": "אודיטוריום אריוביץ׳",
+  "name_he": "אודיטוריום אריוביץ׳",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
@@ -877,14 +1727,36 @@
   "name_en": "Ariowitsch Auditorium",
   "name_en_raw": "Ariowitsch Auditorium",
   "rooms": [],
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-auditorium",
   "building_en": "Ariowitsch Auditorium",
-  "building_he": "אריוביץ ב",
-  "name_he": null,
+  "building_he": "אודיטוריום אריוביץ׳",
+  "name_he": "אודיטוריום",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
@@ -898,14 +1770,36 @@
   "name_en_raw": "Auditorium",
   "rooms": [],
   "room_kind": "classroom",
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-b",
   "building_en": "Ariowitsch B",
-  "building_he": "אריוביץ ב",
-  "name_he": "אריוביץ ב",
+  "building_he": "אריוביץ׳ ב",
+  "name_he": "אריוביץ׳ ב",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
@@ -922,21 +1816,45 @@
    "4",
    "5"
   ],
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-b",
   "building_en": "Ariowitsch B",
-  "building_he": "אריוביץ ב",
-  "name_he": null,
+  "building_he": "אריוביץ׳ ב",
+  "name_he": "מעבדה 3",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "אגרואקולוגיה"
+  ],
   "id": "r-ariowitsch-b-0",
   "kind": "room",
   "name_en": "Agroecology Lab 3",
@@ -945,21 +1863,45 @@
    "3"
   ],
   "room_kind": "lab",
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-b",
   "building_en": "Ariowitsch B",
-  "building_he": "אריוביץ ב",
-  "name_he": null,
+  "building_he": "אריוביץ׳ ב",
+  "name_he": "מעבדה 4",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "קרקע ומים"
+  ],
   "id": "r-ariowitsch-b-1",
   "kind": "room",
   "name_en": "Soil and Water Lab 4",
@@ -968,21 +1910,45 @@
    "4"
   ],
   "room_kind": "lab",
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-b",
   "building_en": "Ariowitsch B",
-  "building_he": "אריוביץ ב",
-  "name_he": null,
+  "building_he": "אריוביץ׳ ב",
+  "name_he": "מעבדה 5",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "קרקע ומים"
+  ],
   "id": "r-ariowitsch-b-2",
   "kind": "room",
   "name_en": "Soil and Water Lab 5",
@@ -991,14 +1957,36 @@
    "5"
   ],
   "room_kind": "lab",
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-b",
   "building_en": "Ariowitsch B",
-  "building_he": "אריוביץ ב",
-  "name_he": null,
+  "building_he": "אריוביץ׳ ב",
+  "name_he": "מי תהום",
   "lat": 31.905412,
   "lng": 34.805113,
   "source": "kml",
@@ -1012,83 +2000,104 @@
   "name_en_raw": "Groundwater",
   "rooms": [],
   "room_kind": "unit",
-  "node": 4537,
-  "node_dist_m": 16.1
+  "node": 1254,
+  "node_dist_m": 27.6,
+  "nodes": [
+   [
+    1254,
+    27.6
+   ],
+   [
+    4510,
+    33.2
+   ],
+   [
+    1255,
+    39.1
+   ],
+   [
+    1720,
+    42.8
+   ],
+   [
+    1721,
+    43.0
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-c",
   "building_en": "Ariowitsch C",
-  "building_he": "בעלי חיים",
-  "name_he": "בעלי חיים",
+  "building_he": "אריוביץ׳ ג׳",
+  "name_he": "אריוביץ׳ ג׳",
   "lat": 31.905,
   "lng": 34.8036704,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "בעלי חיים"
+  ],
   "id": "b-ariowitsch-c",
   "kind": "building",
   "name_en": "Ariowitsch C",
   "name_en_raw": "Ariowitsch C",
   "rooms": [],
   "node": 1832,
-  "node_dist_m": 20.5
+  "node_dist_m": 20.5,
+  "nodes": [
+   [
+    1832,
+    20.5
+   ]
+  ]
  },
  {
   "building_id": "ariowitsch-c",
   "building_en": "Ariowitsch C",
-  "building_he": "בעלי חיים",
-  "name_he": null,
+  "building_he": "אריוביץ׳ ג׳",
+  "name_he": "כיתה בעלי חיים",
   "lat": 31.905,
   "lng": 34.8036704,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "בעלי חיים",
+   "חדר סמינרים",
+   "Animal Sciences Seminar Room"
+  ],
   "id": "r-ariowitsch-c-0",
   "kind": "room",
-  "name_en": "Animals Sciences",
-  "name_en_raw": "Animals Sciences",
-  "rooms": [],
-  "room_kind": "unit",
-  "node": 1832,
-  "node_dist_m": 20.5
- },
- {
-  "building_id": "ariowitsch-c",
-  "building_en": "Ariowitsch C",
-  "building_he": "בעלי חיים",
-  "name_he": "חדר סמינרים בעלי חיים",
-  "lat": 31.905,
-  "lng": 34.8036704,
-  "source": "kml-ambiguous",
-  "confidence": "low",
-  "ambiguous": true,
-  "hidden": false,
-  "search_aliases": [],
-  "id": "r-ariowitsch-c-1",
-  "kind": "room",
-  "name_en": "Animal Sciences Seminar Room",
-  "name_en_raw": "Animal Sciences Seminar Room",
+  "name_en": "Animal Sciences Classroom",
+  "name_en_raw": "Animal Sciences Classroom",
   "rooms": [],
   "room_kind": "classroom",
   "node": 1832,
-  "node_dist_m": 20.5
+  "node_dist_m": 20.5,
+  "nodes": [
+   [
+    1832,
+    20.5
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-a",
   "building_en": "Plant Institute A",
-  "building_he": "פיטוטרון",
-  "name_he": "פיטוטרון",
+  "building_he": "מדעי הצמח בניין A",
+  "name_he": "מדעי הצמח בניין A",
   "lat": 31.9057416,
   "lng": 34.8015838,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "פיטוטרון"
+  ],
   "id": "b-plant-institute-a",
   "kind": "building",
   "name_en": "Plant Institute A",
@@ -1097,20 +2106,36 @@
    "2216"
   ],
   "node": 1175,
-  "node_dist_m": 32.0
+  "node_dist_m": 32.0,
+  "nodes": [
+   [
+    1175,
+    32.0
+   ],
+   [
+    1155,
+    35.8
+   ],
+   [
+    271,
+    42.6
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-a",
   "building_en": "Plant Institute A",
-  "building_he": "פיטוטרון",
-  "name_he": null,
+  "building_he": "מדעי הצמח בניין A",
+  "name_he": "חדר 2216",
   "lat": 31.9057416,
   "lng": 34.8015838,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "פיטוטרון"
+  ],
   "id": "r-plant-institute-a-0",
   "kind": "room",
   "name_en": "Room 2216",
@@ -1120,20 +2145,36 @@
   ],
   "room_kind": "classroom",
   "node": 1175,
-  "node_dist_m": 32.0
+  "node_dist_m": 32.0,
+  "nodes": [
+   [
+    1175,
+    32.0
+   ],
+   [
+    1155,
+    35.8
+   ],
+   [
+    271,
+    42.6
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-a",
   "building_en": "Plant Institute A",
-  "building_he": "פיטוטרון",
-  "name_he": null,
+  "building_he": "מדעי הצמח בניין A",
+  "name_he": "כיתת אתרוג",
   "lat": 31.9057416,
   "lng": 34.8015838,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "פיטוטרון"
+  ],
   "id": "r-plant-institute-a-1",
   "kind": "room",
   "name_en": "Citron Classroom",
@@ -1141,20 +2182,36 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 1175,
-  "node_dist_m": 32.0
+  "node_dist_m": 32.0,
+  "nodes": [
+   [
+    1175,
+    32.0
+   ],
+   [
+    1155,
+    35.8
+   ],
+   [
+    271,
+    42.6
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-a",
   "building_en": "Plant Institute A",
-  "building_he": "פיטוטרון",
-  "name_he": null,
+  "building_he": "מדעי הצמח בניין A",
+  "name_he": "אולם זימן",
   "lat": 31.9057416,
   "lng": 34.8015838,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "פיטוטרון"
+  ],
   "id": "r-plant-institute-a-2",
   "kind": "room",
   "name_en": "Zimen Hall",
@@ -1162,43 +2219,68 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 1175,
-  "node_dist_m": 32.0
+  "node_dist_m": 32.0,
+  "nodes": [
+   [
+    1175,
+    32.0
+   ],
+   [
+    1155,
+    35.8
+   ],
+   [
+    271,
+    42.6
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-h",
   "building_en": "Plant Institute H",
-  "building_he": "הדסה",
-  "name_he": "הדסה",
+  "building_he": "מדעי הצמח בניין H",
+  "name_he": "מדעי הצמח בניין H",
   "lat": 31.9053776,
   "lng": 34.8020884,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "הדסה"
+  ],
   "id": "b-plant-institute-h",
   "kind": "building",
   "name_en": "Plant Institute H",
   "name_en_raw": "Plant Institute H",
   "rooms": [
    "3104",
-   "3114"
+   "3114",
+   "311"
   ],
   "node": 4540,
-  "node_dist_m": 22.7
+  "node_dist_m": 22.7,
+  "nodes": [
+   [
+    4540,
+    22.7
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-h",
   "building_en": "Plant Institute H",
-  "building_he": "הדסה",
-  "name_he": null,
+  "building_he": "מדעי הצמח בניין H",
+  "name_he": "חדר 3104",
   "lat": 31.9053776,
   "lng": 34.8020884,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "הדסה"
+  ],
   "id": "r-plant-institute-h-0",
   "kind": "room",
   "name_en": "Room 3104",
@@ -1208,20 +2290,28 @@
   ],
   "room_kind": "classroom",
   "node": 4540,
-  "node_dist_m": 22.7
+  "node_dist_m": 22.7,
+  "nodes": [
+   [
+    4540,
+    22.7
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-h",
   "building_en": "Plant Institute H",
-  "building_he": "הדסה",
-  "name_he": null,
+  "building_he": "מדעי הצמח בניין H",
+  "name_he": "חדר 3114",
   "lat": 31.9053776,
   "lng": 34.8020884,
   "source": "kml",
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "הדסה"
+  ],
   "id": "r-plant-institute-h-1",
   "kind": "room",
   "name_en": "Room 3114",
@@ -1231,12 +2321,18 @@
   ],
   "room_kind": "classroom",
   "node": 4540,
-  "node_dist_m": 22.7
+  "node_dist_m": 22.7,
+  "nodes": [
+   [
+    4540,
+    22.7
+   ]
+  ]
  },
  {
   "building_id": "plant-institute-h",
   "building_en": "Plant Institute H",
-  "building_he": "הדסה",
+  "building_he": "מדעי הצמח בניין H",
   "name_he": "חדר סמינרים צמח",
   "lat": 31.9053776,
   "lng": 34.8020884,
@@ -1244,7 +2340,9 @@
   "confidence": "high",
   "ambiguous": false,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "הדסה"
+  ],
   "id": "r-plant-institute-h-2",
   "kind": "room",
   "name_en": "Plant Seminar Room",
@@ -1252,7 +2350,44 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 4540,
-  "node_dist_m": 22.7
+  "node_dist_m": 22.7,
+  "nodes": [
+   [
+    4540,
+    22.7
+   ]
+  ]
+ },
+ {
+  "building_id": "plant-institute-h",
+  "building_en": "Plant Institute H",
+  "building_he": "מדעי הצמח בניין H",
+  "name_he": "חדר 311",
+  "lat": 31.9053776,
+  "lng": 34.8020884,
+  "source": "kml",
+  "confidence": "high",
+  "ambiguous": false,
+  "hidden": false,
+  "search_aliases": [
+   "הדסה"
+  ],
+  "id": "r-plant-institute-h-3",
+  "kind": "room",
+  "name_en": "Room 311",
+  "name_en_raw": "Room 311",
+  "rooms": [
+   "311"
+  ],
+  "room_kind": "classroom",
+  "node": 4540,
+  "node_dist_m": 22.7,
+  "nodes": [
+   [
+    4540,
+    22.7
+   ]
+  ]
  },
  {
   "building_id": "cabin-8",
@@ -1271,14 +2406,24 @@
   "name_en": "Cabin 8",
   "name_en_raw": "Cabin 8",
   "rooms": [],
-  "node": 4504,
-  "node_dist_m": 16.3
+  "node": 269,
+  "node_dist_m": 23.1,
+  "nodes": [
+   [
+    269,
+    23.1
+   ],
+   [
+    268,
+    32.9
+   ]
+  ]
  },
  {
   "building_id": "cabin-8",
   "building_en": "Cabin 8",
   "building_he": "צריף 8",
-  "name_he": null,
+  "name_he": "חדר ישיבות",
   "lat": 31.9064494,
   "lng": 34.8037935,
   "source": "kml",
@@ -1292,8 +2437,18 @@
   "name_en_raw": "Meeting Room",
   "rooms": [],
   "room_kind": "service",
-  "node": 4504,
-  "node_dist_m": 16.3
+  "node": 269,
+  "node_dist_m": 23.1,
+  "nodes": [
+   [
+    269,
+    23.1
+   ],
+   [
+    268,
+    32.9
+   ]
+  ]
  },
  {
   "building_id": "cabin-9",
@@ -1316,13 +2471,35 @@
    "9B"
   ],
   "node": 1830,
-  "node_dist_m": 16.9
+  "node_dist_m": 16.9,
+  "nodes": [
+   [
+    1830,
+    16.9
+   ],
+   [
+    1294,
+    17.5
+   ],
+   [
+    1295,
+    24.9
+   ],
+   [
+    1296,
+    37.4
+   ],
+   [
+    1306,
+    39.3
+   ]
+  ]
  },
  {
   "building_id": "cabin-9",
   "building_en": "Cabin 9",
   "building_he": "צריף 9",
-  "name_he": null,
+  "name_he": "כיתה 9א׳",
   "lat": 31.9065589,
   "lng": 34.8036862,
   "source": "kml",
@@ -1339,13 +2516,35 @@
   ],
   "room_kind": "classroom",
   "node": 1830,
-  "node_dist_m": 16.9
+  "node_dist_m": 16.9,
+  "nodes": [
+   [
+    1830,
+    16.9
+   ],
+   [
+    1294,
+    17.5
+   ],
+   [
+    1295,
+    24.9
+   ],
+   [
+    1296,
+    37.4
+   ],
+   [
+    1306,
+    39.3
+   ]
+  ]
  },
  {
   "building_id": "cabin-9",
   "building_en": "Cabin 9",
   "building_he": "צריף 9",
-  "name_he": null,
+  "name_he": "כיתה 9ב׳",
   "lat": 31.9065589,
   "lng": 34.8036862,
   "source": "kml",
@@ -1362,7 +2561,29 @@
   ],
   "room_kind": "classroom",
   "node": 1830,
-  "node_dist_m": 16.9
+  "node_dist_m": 16.9,
+  "nodes": [
+   [
+    1830,
+    16.9
+   ],
+   [
+    1294,
+    17.5
+   ],
+   [
+    1295,
+    24.9
+   ],
+   [
+    1296,
+    37.4
+   ],
+   [
+    1306,
+    39.3
+   ]
+  ]
  },
  {
   "building_id": "cabin-11",
@@ -1381,14 +2602,40 @@
   "name_en": "Cabin 11",
   "name_en_raw": "Cabin 11",
   "rooms": [],
-  "node": 1296,
-  "node_dist_m": 13.4
+  "node": 1102,
+  "node_dist_m": 15.9,
+  "nodes": [
+   [
+    1102,
+    15.9
+   ],
+   [
+    1297,
+    22.0
+   ],
+   [
+    1302,
+    23.1
+   ],
+   [
+    1301,
+    23.1
+   ],
+   [
+    1300,
+    23.3
+   ],
+   [
+    1303,
+    24.0
+   ]
+  ]
  },
  {
   "building_id": "cabin-11",
   "building_en": "Cabin 11",
   "building_he": "צריף 11",
-  "name_he": null,
+  "name_he": "חדר תינוקייה",
   "lat": 31.9067984,
   "lng": 34.8034739,
   "source": "kml",
@@ -1402,8 +2649,34 @@
   "name_en_raw": "Baby Care Room",
   "rooms": [],
   "room_kind": "service",
-  "node": 1296,
-  "node_dist_m": 13.4
+  "node": 1102,
+  "node_dist_m": 15.9,
+  "nodes": [
+   [
+    1102,
+    15.9
+   ],
+   [
+    1297,
+    22.0
+   ],
+   [
+    1302,
+    23.1
+   ],
+   [
+    1301,
+    23.1
+   ],
+   [
+    1300,
+    23.3
+   ],
+   [
+    1303,
+    24.0
+   ]
+  ]
  },
  {
   "building_id": "division-external-studies",
@@ -1423,13 +2696,39 @@
   "name_en_raw": "Division for External Studies",
   "rooms": [],
   "node": 1130,
-  "node_dist_m": 9.2
+  "node_dist_m": 9.2,
+  "nodes": [
+   [
+    1130,
+    9.2
+   ],
+   [
+    1131,
+    18.9
+   ],
+   [
+    1767,
+    25.2
+   ],
+   [
+    1768,
+    28.6
+   ],
+   [
+    1769,
+    35.7
+   ],
+   [
+    1770,
+    40.8
+   ]
+  ]
  },
  {
   "building_id": "division-external-studies",
   "building_en": "Division for External Studies",
   "building_he": "לימודי חוץ",
-  "name_he": null,
+  "name_he": "מקלט",
   "lat": 31.906894,
   "lng": 34.805122,
   "source": "kml",
@@ -1444,13 +2743,39 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 1130,
-  "node_dist_m": 9.2
+  "node_dist_m": 9.2,
+  "nodes": [
+   [
+    1130,
+    9.2
+   ],
+   [
+    1131,
+    18.9
+   ],
+   [
+    1767,
+    25.2
+   ],
+   [
+    1768,
+    28.6
+   ],
+   [
+    1769,
+    35.7
+   ],
+   [
+    1770,
+    40.8
+   ]
+  ]
  },
  {
   "building_id": "division-external-studies",
   "building_en": "Division for External Studies",
   "building_he": "לימודי חוץ",
-  "name_he": null,
+  "name_he": "כיתה",
   "lat": 31.906894,
   "lng": 34.805122,
   "source": "kml",
@@ -1465,7 +2790,33 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 1130,
-  "node_dist_m": 9.2
+  "node_dist_m": 9.2,
+  "nodes": [
+   [
+    1130,
+    9.2
+   ],
+   [
+    1131,
+    18.9
+   ],
+   [
+    1767,
+    25.2
+   ],
+   [
+    1768,
+    28.6
+   ],
+   [
+    1769,
+    35.7
+   ],
+   [
+    1770,
+    40.8
+   ]
+  ]
  },
  {
   "building_id": "aaronsohn",
@@ -1488,13 +2839,19 @@
    "17"
   ],
   "node": 4531,
-  "node_dist_m": 6.1
+  "node_dist_m": 6.1,
+  "nodes": [
+   [
+    4531,
+    6.1
+   ]
+  ]
  },
  {
   "building_id": "aaronsohn",
   "building_en": "Aaronsohn Building",
   "building_he": "אהרונסון",
-  "name_he": null,
+  "name_he": "כיתה 16",
   "lat": 31.906254,
   "lng": 34.805111,
   "source": "kml",
@@ -1511,13 +2868,19 @@
   ],
   "room_kind": "classroom",
   "node": 4531,
-  "node_dist_m": 6.1
+  "node_dist_m": 6.1,
+  "nodes": [
+   [
+    4531,
+    6.1
+   ]
+  ]
  },
  {
   "building_id": "aaronsohn",
   "building_en": "Aaronsohn Building",
   "building_he": "אהרונסון",
-  "name_he": null,
+  "name_he": "כיתה 17",
   "lat": 31.906254,
   "lng": 34.805111,
   "source": "kml",
@@ -1534,7 +2897,13 @@
   ],
   "room_kind": "classroom",
   "node": 4531,
-  "node_dist_m": 6.1
+  "node_dist_m": 6.1,
+  "nodes": [
+   [
+    4531,
+    6.1
+   ]
+  ]
  },
  {
   "building_id": "moscona",
@@ -1554,13 +2923,23 @@
   "name_en_raw": "Moscona Building",
   "rooms": [],
   "node": 4514,
-  "node_dist_m": 8.2
+  "node_dist_m": 8.2,
+  "nodes": [
+   [
+    4514,
+    8.2
+   ],
+   [
+    1208,
+    10.3
+   ]
+  ]
  },
  {
   "building_id": "moscona",
   "building_en": "Moscona Building",
   "building_he": "מוסקונה",
-  "name_he": null,
+  "name_he": "מועדון סגל",
   "lat": 31.9048918,
   "lng": 34.8031929,
   "source": "kml",
@@ -1575,13 +2954,23 @@
   "rooms": [],
   "room_kind": "service",
   "node": 4514,
-  "node_dist_m": 8.2
+  "node_dist_m": 8.2,
+  "nodes": [
+   [
+    4514,
+    8.2
+   ],
+   [
+    1208,
+    10.3
+   ]
+  ]
  },
  {
   "building_id": "moscona",
   "building_en": "Moscona Building",
   "building_he": "מוסקונה",
-  "name_he": null,
+  "name_he": "מרכז מחשבים",
   "lat": 31.9048918,
   "lng": 34.8031929,
   "source": "kml",
@@ -1596,7 +2985,17 @@
   "rooms": [],
   "room_kind": "service",
   "node": 4514,
-  "node_dist_m": 8.2
+  "node_dist_m": 8.2,
+  "nodes": [
+   [
+    4514,
+    8.2
+   ],
+   [
+    1208,
+    10.3
+   ]
+  ]
  },
  {
   "building_id": "lubell",
@@ -1615,14 +3014,40 @@
   "name_en": "Lubell Building",
   "name_en_raw": "Lubell Building",
   "rooms": [],
-  "node": 4505,
-  "node_dist_m": 18.4
+  "node": 1252,
+  "node_dist_m": 21.8,
+  "nodes": [
+   [
+    1252,
+    21.8
+   ],
+   [
+    1251,
+    21.8
+   ],
+   [
+    1242,
+    22.4
+   ],
+   [
+    1241,
+    23.9
+   ],
+   [
+    4506,
+    25.2
+   ],
+   [
+    1231,
+    36.9
+   ]
+  ]
  },
  {
   "building_id": "lubell",
   "building_en": "Lubell Building",
   "building_he": "לובל",
-  "name_he": null,
+  "name_he": "קרקע ומים",
   "lat": 31.90505,
   "lng": 34.804823,
   "source": "kml",
@@ -1636,8 +3061,34 @@
   "name_en_raw": "Soil and Water",
   "rooms": [],
   "room_kind": "unit",
-  "node": 4505,
-  "node_dist_m": 18.4
+  "node": 1252,
+  "node_dist_m": 21.8,
+  "nodes": [
+   [
+    1252,
+    21.8
+   ],
+   [
+    1251,
+    21.8
+   ],
+   [
+    1242,
+    22.4
+   ],
+   [
+    1241,
+    23.9
+   ],
+   [
+    4506,
+    25.2
+   ],
+   [
+    1231,
+    36.9
+   ]
+  ]
  },
  {
   "building_id": "volcani",
@@ -1656,14 +3107,24 @@
   "name_en": "Volcani Building",
   "name_en_raw": "Volcani Building",
   "rooms": [],
-  "node": 1197,
-  "node_dist_m": 17.9
+  "node": 4508,
+  "node_dist_m": 26.7,
+  "nodes": [
+   [
+    4508,
+    26.7
+   ],
+   [
+    4509,
+    33.7
+   ]
+  ]
  },
  {
   "building_id": "volcani",
   "building_en": "Volcani Building",
   "building_he": "וולקני",
-  "name_he": null,
+  "name_he": "כלכלה",
   "lat": 31.9054418,
   "lng": 34.8057414,
   "source": "kml-ambiguous",
@@ -1677,8 +3138,18 @@
   "name_en_raw": "Economics",
   "rooms": [],
   "room_kind": "unit",
-  "node": 1197,
-  "node_dist_m": 17.9
+  "node": 4508,
+  "node_dist_m": 26.7,
+  "nodes": [
+   [
+    4508,
+    26.7
+   ],
+   [
+    4509,
+    33.7
+   ]
+  ]
  },
  {
   "building_id": "fribourg",
@@ -1701,13 +3172,19 @@
    "18"
   ],
   "node": 1240,
-  "node_dist_m": 12.7
+  "node_dist_m": 12.7,
+  "nodes": [
+   [
+    1240,
+    12.7
+   ]
+  ]
  },
  {
   "building_id": "fribourg",
   "building_en": "Fribourg Building",
   "building_he": "פריבורג",
-  "name_he": null,
+  "name_he": "מעבדה 12",
   "lat": 31.905655,
   "lng": 34.802946,
   "source": "kml",
@@ -1724,13 +3201,19 @@
   ],
   "room_kind": "lab",
   "node": 1240,
-  "node_dist_m": 12.7
+  "node_dist_m": 12.7,
+  "nodes": [
+   [
+    1240,
+    12.7
+   ]
+  ]
  },
  {
   "building_id": "fribourg",
   "building_en": "Fribourg Building",
   "building_he": "פריבורג",
-  "name_he": null,
+  "name_he": "מעבדה 18",
   "lat": 31.905655,
   "lng": 34.802946,
   "source": "kml",
@@ -1747,13 +3230,19 @@
   ],
   "room_kind": "lab",
   "node": 1240,
-  "node_dist_m": 12.7
+  "node_dist_m": 12.7,
+  "nodes": [
+   [
+    1240,
+    12.7
+   ]
+  ]
  },
  {
   "building_id": "fribourg",
   "building_en": "Fribourg Building",
   "building_he": "פריבורג",
-  "name_he": null,
+  "name_he": "ביוכימיה",
   "lat": 31.905655,
   "lng": 34.802946,
   "source": "kml",
@@ -1768,7 +3257,13 @@
   "rooms": [],
   "room_kind": "unit",
   "node": 1240,
-  "node_dist_m": 12.7
+  "node_dist_m": 12.7,
+  "nodes": [
+   [
+    1240,
+    12.7
+   ]
+  ]
  },
  {
   "building_id": "lauterman",
@@ -1787,14 +3282,24 @@
   "name_en": "Lauterman Building",
   "name_en_raw": "Lauterman Building",
   "rooms": [],
-  "node": 1152,
-  "node_dist_m": 19.1
+  "node": 1250,
+  "node_dist_m": 25.9,
+  "nodes": [
+   [
+    1250,
+    25.9
+   ],
+   [
+    1229,
+    34.3
+   ]
+  ]
  },
  {
   "building_id": "lauterman",
   "building_en": "Lauterman Building",
   "building_he": "לאוטרמן",
-  "name_he": null,
+  "name_he": "מח״צ ומיקרו",
   "lat": 31.90464,
   "lng": 34.80449,
   "source": "kml",
@@ -1808,8 +3313,18 @@
   "name_en_raw": "Plant Pathology and Microbiology",
   "rooms": [],
   "room_kind": "unit",
-  "node": 1152,
-  "node_dist_m": 19.1
+  "node": 1250,
+  "node_dist_m": 25.9,
+  "nodes": [
+   [
+    1250,
+    25.9
+   ],
+   [
+    1229,
+    34.3
+   ]
+  ]
  },
  {
   "building_id": "eisenberg",
@@ -1829,13 +3344,19 @@
   "name_en_raw": "Eisenberg Building",
   "rooms": [],
   "node": 1150,
-  "node_dist_m": 20.4
+  "node_dist_m": 20.4,
+  "nodes": [
+   [
+    1150,
+    20.4
+   ]
+  ]
  },
  {
   "building_id": "eisenberg",
   "building_en": "Eisenberg Building",
   "building_he": "איזנברג",
-  "name_he": null,
+  "name_he": "אנטומולוגיה",
   "lat": 31.904758,
   "lng": 34.804949,
   "source": "kml",
@@ -1850,7 +3371,13 @@
   "rooms": [],
   "room_kind": "unit",
   "node": 1150,
-  "node_dist_m": 20.4
+  "node_dist_m": 20.4,
+  "nodes": [
+   [
+    1150,
+    20.4
+   ]
+  ]
  },
  {
   "building_id": "veterinary-school",
@@ -1872,13 +3399,19 @@
    "020"
   ],
   "node": 1831,
-  "node_dist_m": 9.8
+  "node_dist_m": 9.8,
+  "nodes": [
+   [
+    1831,
+    9.8
+   ]
+  ]
  },
  {
   "building_id": "veterinary-school",
   "building_en": "Veterinary School",
   "building_he": "וטרינריה",
-  "name_he": null,
+  "name_he": "חדר 020",
   "lat": 31.904649,
   "lng": 34.803877,
   "source": "kml-ambiguous",
@@ -1895,7 +3428,13 @@
   ],
   "room_kind": "classroom",
   "node": 1831,
-  "node_dist_m": 9.8
+  "node_dist_m": 9.8,
+  "nodes": [
+   [
+    1831,
+    9.8
+   ]
+  ]
  },
  {
   "building_id": "academon",
@@ -1915,40 +3454,78 @@
   "name_en_raw": "Academon",
   "rooms": [],
   "node": 1118,
-  "node_dist_m": 12.5
+  "node_dist_m": 12.5,
+  "nodes": [
+   [
+    1118,
+    12.5
+   ],
+   [
+    1135,
+    19.5
+   ],
+   [
+    224,
+    21.5
+   ],
+   [
+    1117,
+    24.3
+   ],
+   [
+    1136,
+    26.1
+   ],
+   [
+    1137,
+    26.4
+   ]
+  ]
  },
  {
   "building_id": "reisfeld-guest-house",
   "building_en": "Reisfeld Guest House",
-  "building_he": "בית רייספלד",
-  "name_he": "בית רייספלד",
+  "building_he": "מעונות בית ריזפלד",
+  "name_he": "מעונות בית ריזפלד",
   "lat": 31.902836,
   "lng": 34.80197,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "בית רייספלד",
+   "רייספלד"
+  ],
   "id": "b-reisfeld-guest-house",
   "kind": "building",
   "name_en": "Reisfeld Guest House",
   "name_en_raw": "Reisfeld Guest House",
   "rooms": [],
   "node": 1167,
-  "node_dist_m": 20.1
+  "node_dist_m": 20.1,
+  "nodes": [
+   [
+    1167,
+    20.1
+   ]
+  ]
  },
  {
   "building_id": "reisfeld-guest-house",
   "building_en": "Reisfeld Guest House",
-  "building_he": "בית רייספלד",
-  "name_he": null,
+  "building_he": "מעונות בית ריזפלד",
+  "name_he": "כיתה",
   "lat": 31.902836,
   "lng": 34.80197,
   "source": "kml-ambiguous",
   "confidence": "low",
   "ambiguous": true,
   "hidden": false,
-  "search_aliases": [],
+  "search_aliases": [
+   "בית רייספלד",
+   "רייספלד"
+  ],
   "id": "r-reisfeld-guest-house-0",
   "kind": "room",
   "name_en": "Classroom",
@@ -1956,13 +3533,19 @@
   "rooms": [],
   "room_kind": "classroom",
   "node": 1167,
-  "node_dist_m": 20.1
+  "node_dist_m": 20.1,
+  "nodes": [
+   [
+    1167,
+    20.1
+   ]
+  ]
  },
  {
   "building_id": "laboratory-teaching-building",
   "building_en": "Laboratory Teaching Building",
-  "building_he": "‎מעבדות הוראה",
-  "name_he": "‎מעבדות הוראה",
+  "building_he": "בניין מעבדות הוראה",
+  "name_he": "בניין מעבדות הוראה",
   "lat": 31.9059194,
   "lng": 34.8028656,
   "source": "kml-ambiguous",
@@ -1981,13 +3564,19 @@
    "22"
   ],
   "node": 266,
-  "node_dist_m": 17.2
+  "node_dist_m": 17.2,
+  "nodes": [
+   [
+    266,
+    17.2
+   ]
+  ]
  },
  {
   "building_id": "laboratory-teaching-building",
   "building_en": "Laboratory Teaching Building",
-  "building_he": "‎מעבדות הוראה",
-  "name_he": null,
+  "building_he": "בניין מעבדות הוראה",
+  "name_he": "מעבדה 11 (קומת כניסה)",
   "lat": 31.9059194,
   "lng": 34.8028656,
   "source": "kml-ambiguous",
@@ -2004,13 +3593,19 @@
   ],
   "room_kind": "lab",
   "node": 266,
-  "node_dist_m": 17.2
+  "node_dist_m": 17.2,
+  "nodes": [
+   [
+    266,
+    17.2
+   ]
+  ]
  },
  {
   "building_id": "laboratory-teaching-building",
   "building_en": "Laboratory Teaching Building",
-  "building_he": "‎מעבדות הוראה",
-  "name_he": null,
+  "building_he": "בניין מעבדות הוראה",
+  "name_he": "מעבדה 12 (קומת כניסה)",
   "lat": 31.9059194,
   "lng": 34.8028656,
   "source": "kml-ambiguous",
@@ -2027,13 +3622,19 @@
   ],
   "room_kind": "lab",
   "node": 266,
-  "node_dist_m": 17.2
+  "node_dist_m": 17.2,
+  "nodes": [
+   [
+    266,
+    17.2
+   ]
+  ]
  },
  {
   "building_id": "laboratory-teaching-building",
   "building_en": "Laboratory Teaching Building",
-  "building_he": "‎מעבדות הוראה",
-  "name_he": null,
+  "building_he": "בניין מעבדות הוראה",
+  "name_he": "מעבדה 21 (קומה 1)",
   "lat": 31.9059194,
   "lng": 34.8028656,
   "source": "kml-ambiguous",
@@ -2050,13 +3651,19 @@
   ],
   "room_kind": "lab",
   "node": 266,
-  "node_dist_m": 17.2
+  "node_dist_m": 17.2,
+  "nodes": [
+   [
+    266,
+    17.2
+   ]
+  ]
  },
  {
   "building_id": "laboratory-teaching-building",
   "building_en": "Laboratory Teaching Building",
-  "building_he": "‎מעבדות הוראה",
-  "name_he": null,
+  "building_he": "בניין מעבדות הוראה",
+  "name_he": "מעבדה 22 (קומה 1)",
   "lat": 31.9059194,
   "lng": 34.8028656,
   "source": "kml-ambiguous",
@@ -2073,13 +3680,19 @@
   ],
   "room_kind": "lab",
   "node": 266,
-  "node_dist_m": 17.2
+  "node_dist_m": 17.2,
+  "nodes": [
+   [
+    266,
+    17.2
+   ]
+  ]
  },
  {
   "building_id": "dean-of-student-affairs",
   "building_en": "Deanship of Student Affairs",
-  "building_he": null,
-  "name_he": null,
+  "building_he": "דיקנט הסטודנטים",
+  "name_he": "דיקנט הסטודנטים",
   "lat": 31.9039068,
   "lng": 34.8036975,
   "source": "override",
@@ -2093,6 +3706,32 @@
   "name_en_raw": "Deanship of Student Affairs",
   "rooms": [],
   "node": 1235,
-  "node_dist_m": 14.8
+  "node_dist_m": 14.8,
+  "nodes": [
+   [
+    1235,
+    14.8
+   ],
+   [
+    1244,
+    22.3
+   ],
+   [
+    1219,
+    24.6
+   ],
+   [
+    1245,
+    28.2
+   ],
+   [
+    1246,
+    35.8
+   ],
+   [
+    1247,
+    42.1
+   ]
+  ]
  }
 ]

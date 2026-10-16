@@ -13,7 +13,9 @@ type Props = {
   route: LatLng[] | null;
   target: LatLng | null;
   locateSignal: LocateSignal;
-  onMapTap: (p: LatLng) => void;
+  // Optional: when absent (the main app) tapping the map does nothing, so the user's
+  // position can only come from the GPS. /click passes a handler to set it by tap.
+  onMapTap?: (p: LatLng) => void;
 };
 
 // Leaflet is loaded only in the browser (it touches `window`).
@@ -68,7 +70,9 @@ export default function CampusMap({ overlayBounds, locale, userPos, route, targe
           }
         }
       });
-      map.on('click', (e: any) => tapRef.current([e.latlng.lat, e.latlng.lng]));
+      if (tapRef.current) {
+        map.on('click', (e: any) => tapRef.current?.([e.latlng.lat, e.latlng.lng]));
+      }
       mapRef.current = map;
       setMapReady(true);
     })();
