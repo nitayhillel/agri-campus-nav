@@ -18,10 +18,12 @@ This is a **v1 with known data-quality gaps**. Things to check before relying on
   does not agree with this scale, so treat distances with care.
 - **Routing goes to buildings, not rooms.** A room search routes to the building that holds it.
   Routing inside buildings is out of scope.
-- **Buildings and rooms come from `config/rooms.json`** (transcribed from the English legend;
-  65 rooms and units in 27 buildings). Only 23 buildings have a location. Four are unlocated
-  (Ariowitsch C, Plant Institute H, Laboratory Teaching Building, Deanship of Student Affairs),
-  and five have ambiguous matches (see `data/hierarchy.json`). Buildings with no location are not routable.
+- **Buildings and rooms come from `config/rooms.json`** (transcribed from the English legend,
+  plus the faculty's Hebrew room list). Every building is located: six are ambiguous matches
+  (several Google My Maps placemarks fit the keyword — see `data/hierarchy.json`), and the rest
+  are exact. Buildings with no location would not be routable; there are none right now.
+- **Location is GPS only.** "My location" comes from the browser's geolocation API and nothing
+  else: tapping the map does not move the marker. `/click` is the exception — see *Location* below.
 - **Kennedy-Leigh A** is entered from its west side (facing Koret Plaza, the usual way in) or
   from its east side (Brody Boulevard); the router picks whichever is cheaper from where you
   stand. A route from Franklin Alper now crosses Koret Plaza and enters the west side.
@@ -29,7 +31,8 @@ This is a **v1 with known data-quality gaps**. Things to check before relying on
   `buildings.abrahams-auditorium.same_as` (user-provided: the auditorium is inside Franklin
   Alper). The poster legend groups it elsewhere, so this is an override, not a data fix.
 - **Room numbers** are cross-checked against the OCR output (`data/hierarchy.json` lists any not
-  seen). Hebrew names for rooms are not yet available; only building names have Hebrew, taken from the KML.
+  seen). Buildings and rooms carry Hebrew names from the faculty's room list, with the Google My
+  Maps names kept as search aliases (see *Hebrew names* below).
 - Hebrew text in the poster comes **only from Tesseract OCR output**. No Hebrew was read by eye.
 - **Walkable ground is OSM-derived and unverified against imagery.** Routes may cut across lawns,
   plazas and other open ground inside the faculty (see *Walkable ground* below). The areas
@@ -189,6 +192,28 @@ every area and every added edge with its saving, for review; `data/_walkable-mas
 debug render (green = walkable) that is not committed.
 
 
+### Location
+
+The position shown on the map is the **GPS fix, and only that**: the app asks the browser for
+geolocation when you press the location button, keeps watching while tracking is on, and re-plans
+the route when you move (`REROUTE_OFF_M` / `MOVE_REPLAN_M` in `components/Navigator.tsx`). Tapping
+the map does nothing on the main page — it cannot set a position, so a route always starts from a
+real fix.
+
+`/click` is the same navigator with tap-to-set-location turned on: tapping the map puts "my
+location" at that point (no fix needed). It exists for testing on a desktop and for
+demonstrations, and it is the only route where the tap handler is wired:
+
+```
+components/Navigator.tsx    the app; `tapToSet` decides whether a tap may set the position
+app/page.tsx                /        -> <Navigator tapToSet={false} />
+app/click/page.tsx          /click   -> <Navigator tapToSet />      (screen note says "test mode")
+```
+
+`components/CampusMap.tsx` takes `onMapTap` as an optional prop and only binds the map click
+listener when it is given, so a page that does not pass it cannot be moved by tapping.
+`tests/location-mode.test.mjs` guards all of the above.
+
 ### Hebrew names for buildings and rooms
 
 `config/rooms.json` is the hierarchy (buildings and rooms) and the single place where the
@@ -247,6 +272,7 @@ lib/search.js        Bilingual search (niqqud-insensitive, prefix, room numbers,
 public/              manifest, service worker, icons, north-up poster overlay, data/*.json
 config/rooms.json    building/room hierarchy incl. the Hebrew names (see Hebrew names above)
 config/overrides.json  manual corrections (see above)
+app/click/           /click: same navigator with tap-to-set-location (testing/desktop only)
 app/walkability/     /walkability review page: ground check + polygon tracing on Esri imagery
 scripts/walkable.py  walkable-ground model: OSM pick, raster mask, shortcut search
 scripts/build_walkable.py  stage 2 of the data pipeline (shortcuts + walkable.json)

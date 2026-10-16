@@ -1,7 +1,7 @@
 // Service worker: precaches the app shell and campus data; runtime-caches the
 // Next.js bundles and basemap tiles the user has already loaded.
-const VERSION = 'campus-nav-v9';   // v9: official Hebrew names for buildings and rooms (+ stopwords, doors)
-const SHELL = ['/', '/manifest.webmanifest', '/poster-northup.png', '/poster-northup-he.png', '/data/destinations.json',
+const VERSION = 'campus-nav-v10';  // v10: GPS-only location on /, tap-to-set moved to /click
+const SHELL = ['/', '/click', '/manifest.webmanifest', '/poster-northup.png', '/poster-northup-he.png', '/data/destinations.json',
   '/data/graph.json', '/data/overlay.json', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
