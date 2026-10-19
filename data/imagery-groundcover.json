@@ -1,0 +1,43 @@
+{
+ "source": "Esri World Imagery tile service (Vantor/Vivid Advanced)",
+ "mosaic": {
+  "file": "campus-grid-z19.jpg",
+  "zoom": 19,
+  "fetched_utc": "2026-10-12T06:24:35Z"
+ },
+ "bbox": [
+  31.9022876,
+  34.7967593,
+  31.908371,
+  34.8068925
+ ],
+ "px_per_m": 1.0,
+ "width": 959,
+ "height": 679,
+ "classes": {
+  "0": "other",
+  "1": "paved",
+  "2": "grass",
+  "3": "tree"
+ },
+ "thresholds": {
+  "grass_exg": 0.04,
+  "grass_sat": 0.18,
+  "grass_min_val": 18,
+  "tree_texture": 26,
+  "tree_max_val": 120,
+  "paved_max_exg": 0.045,
+  "paved_max_sat": 0.3,
+  "paved_min_val": 55,
+  "closing_m": 3.0,
+  "opening_m": 1.0
+ },
+ "stats_m2_inside_campus": {
+  "other": 24438,
+  "paved": 60669,
+  "grass": 96223,
+  "tree": 30446
+ },
+ "generated_utc": "2026-10-19T20:25:12Z",
+ "note": "Derived classification, not imagery: no tile pixels are stored in the repo. 0=other 1=paved 2=grass 3=tree, one byte per pixel, row-major from the bbox north-west corner."
+}

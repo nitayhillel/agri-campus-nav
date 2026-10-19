@@ -44,9 +44,9 @@
     "block_ways": []
   },
   "walkable": {
-    "_comment": "Walkable ground = the areas you may legally cross anywhere, so routes may cut across them (e.g. Koret Plaza). Read by scripts/build_walkable.py. Polygons here are hand-drawn/verified (imagery or field survey) and win over OSM; OSM supplies the rest by tag.",
+    "_comment": "Walkable ground = the open areas OSM maps (leisure=park, highway=pedestrian, ...) plus polygons traced here. It is NOT all crossable: build_walkable.py removes whatever the aerial imagery shows as grass or tree (walkable.ground_cover), so a route follows pavement around a lawn instead of cutting over it - Koret Plaza is the example that started this. Polygons under include_areas are hand-verified and win over OSM; bypass_areas are exempt from the imagery decision.",
     "params": {
-      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles. end_free_m: at the ends of a crossing, ground this close to a walkway node may be non-walkable as long as nothing blocks it (nodes sit on footway lines, not inside area polygons). door_link_radius_m / max_door_links: how far a named entrance may reach for walkway nodes to link to, and how many links to keep. access_radius_m / max_access_nodes: how far from a destination a walkway node can be for the router to use it as an entrance (a destination reachable from several sides never forces a walk around the building).",
+      "_comment": "max_shortcut_m: longest straight cut added. off_path_penalty: routing cost = metres x this, so a mapped walkway wins when the options are close (1.25 = up to 25% further off-path is still preferred). min_saving_m / min_saving_frac: skip cuts that save less than this. max_edges_per_node: cap on cuts meeting at one node. obstacle_buffer_m: safety margin kept around obstacles. end_free_m: at the ends of a crossing, ground this close to a walkway node may be non-walkable as long as nothing blocks it (nodes sit on footway lines, not inside area polygons); it never excuses vegetation. door_link_radius_m / max_door_links: how far a named entrance may reach for walkway nodes to link to, and how many links to keep. access_radius_m / max_access_nodes: how far from a destination a walkway node can be for the router to use it as an entrance (a destination reachable from several sides never forces a walk around the building). final_leg_veg_m / door_leg_veg_m: how many metres of lawn the last leg into a destination, or a named door, may cross - a building's garden strip looks like that on the imagery, a 50 m lawn does not.",
       "enabled": true,
       "raster_px_m": 1.0,
       "max_shortcut_m": 140.0,
@@ -61,7 +61,9 @@
       "gap_bridge_m": 4.0,
       "end_free_m": 10.0,
       "door_link_radius_m": 60.0,
-      "max_door_links": 4
+      "max_door_links": 4,
+      "final_leg_veg_m": 10.0,
+      "door_leg_veg_m": 10.0
     },
     "campus_boundary": {
       "_comment": "Only ground inside these polygons may be walkable. Default: the faculty precinct polygon from OSM (amenity=university, 'הפקולטה לחקלאות...'). Add polygons or way ids if the boundary is wrong or a destination sits outside.",
@@ -107,6 +109,39 @@
         "man_made=bridge:railing",
         "power=portal"
       ]
+    },
+    "ground_cover": {
+      "enabled": true,
+      "mode": "remove",
+      "_comment": "Ground cover comes from aerial imagery, not OSM: scripts/imagery_groundcover.py classifies every pixel north-up inside params.bbox as paved / grass / tree (data/imagery-groundcover.json + .png, built from the Esri z19 mosaic; no tile pixels are stored in the repo). build_walkable.py then removes vegetated ground from the crossable raster, so a lawn, planting bed or tree row that OSM maps as leisure=park or highway=pedestrian stops being a crossing - the thing you notice when a route cuts over Koret Plaza's lawn instead of walking round it. Paved ground is unaffected. mode: 'remove' = only surfaces where the imagery says pavement (or a mapped walkway) stay walkable; 'obstacles-only' = the old OSM behaviour; enabled:false = skip the raster entirely. Refit the thresholds below if the imagery mosaic changes season or source.",
+      "thresholds": {
+        "_comment": "Excess-green (2G-R-B)/(R+G+B), HSV saturation 0..1, brightness 0..255 and 7x7 grey-level std. Values were fitted on the Esri z19 mosaic dated 2026-10-12; the classifier hold-out check in scripts/imagery_classify.py is NOT reliable here, so these are judged on the review image (data/_groundcover-review.png) instead.",
+        "grass_exg": 0.04,
+        "grass_sat": 0.18,
+        "grass_min_val": 18,
+        "tree_texture": 26,
+        "tree_max_val": 120,
+        "paved_max_exg": 0.045,
+        "paved_max_sat": 0.3,
+        "paved_min_val": 55,
+        "closing_m": 3.0,
+        "opening_m": 1.0
+      },
+      "paths": {
+        "_comment": "Ground next to mapped walkways is pavement in practice: a path is 2-3 m wide and the graph runs down its centre, while the classifier works at 1 m/px and reads the grass verge beside a path as lawn. Vegetation within paths.width_m of a walkway (OSM footway/pedestrian/path/steps lines and every graph edge) is therefore never removed.",
+        "width_m": 5.0,
+        "osm_ways": true
+      },
+      "remove_vegetation": [
+        "grass",
+        "tree"
+      ],
+      "bypass_areas": [],
+      "_bypass_areas_format": {
+        "name": "Koret Plaza (example)",
+        "polygon": "[[lat, lng], ...] closed ring",
+        "note": "ground here is walkable even though the imagery shows it as grass"
+      }
     },
     "include_areas": [
       {
@@ -202,19 +237,19 @@
     "exclude_osm_ways": [],
     "exclude_osm_names": [],
     "remove_areas": [],
-    "_include_areas_format": {
-      "name": "Koret Plaza (example)",
-      "kind": "lawn | paved-area | open-ground",
-      "source": "imagery-esri-z19 | survey | user",
-      "polygon": "[[lat, lng], ...] closed ring, >= 4 points",
-      "note": "why it is walkable"
-    },
     "_extra_obstacles_format": {
       "name": "Hedge along Hankin Rd (example)",
       "kind": "hedge | fence | bed | grove | water",
       "polygon": "[[lat, lng], ...] closed ring, or",
       "line": "[[lat, lng], ...] open polyline (stroked 0.6 m wide)",
       "note": "why it blocks"
+    },
+    "_include_areas_format": {
+      "name": "Koret Plaza (example)",
+      "kind": "lawn | paved-area | open-ground",
+      "source": "imagery-esri-z19 | survey | user",
+      "polygon": "[[lat, lng], ...] closed ring, >= 4 points",
+      "note": "why it is walkable"
     }
   },
   "entrances": {

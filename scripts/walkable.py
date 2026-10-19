@@ -17,7 +17,9 @@ Everything here works in a local equirectangular metric frame centred on the
 campus (metres east / metres north). Accurate to well under a metre over the
 precinct, and it keeps the raster indices trivial.
 """
+import json
 import math
+import os
 
 import numpy as np
 import cv2
@@ -258,6 +260,107 @@ class GroundMask:
         return out
 
 
+# ------------------------------------------------------------- ground cover
+
+GROUNDCOVER_CLASSES = {0: 'other', 1: 'paved', 2: 'grass', 3: 'tree'}
+_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+
+
+def load_ground_cover(meta_path=None):
+    """Read data/imagery-groundcover.json + .png into a class raster.
+
+    Returns None when the classifier has not been run (so the pipeline still
+    works OSM-only). Import is local because this module is also used by scripts
+    that never touch imagery.
+    """
+    meta_path = meta_path or os.path.join(_ROOT, 'data', 'imagery-groundcover.json')
+    if not os.path.exists(meta_path):
+        return None
+    with open(meta_path) as fh:
+        meta = json.load(fh)
+    from raster_png import read_gray_png          # noqa: WPS433 (local by design)
+    raster = read_gray_png(os.path.join(os.path.dirname(meta_path), 'imagery-groundcover.png'))
+    if raster.shape != (meta['height'], meta['width']):
+        raise SystemExit(f'ground-cover raster is {raster.shape}, metadata says '
+                         f'{(meta["height"], meta["width"])}')
+    return {'classes': raster, 'meta': meta}
+
+
+class VegetationMask:
+    """Vegetated ground (grass, tree) in the same frame as a GroundMask.
+
+    Built from the imagery classifier's class raster, then carved by the mapped
+    walkway network: a path is 2-3 m wide and the graph runs down its middle, so
+    vegetation within the configured path half-width of a walkway is pavement in reality.
+    """
+
+    def __init__(self, cover, ground, px_per_m, remove=('grass', 'tree')):
+        meta = cover['meta']
+        if (ground.cols, ground.rows) != (meta['width'], meta['height']):
+            raise SystemExit(f'ground-cover raster {meta["width"]}x{meta["height"]} does not '
+                             f'cover the walkability raster {ground.cols}x{ground.rows}')
+        want = {k for k, name in GROUNDCOVER_CLASSES.items() if name in set(remove)}
+        self.mask = np.where(np.isin(cover['classes'], sorted(want)), 255, 0).astype(np.uint8)
+        self.raw = self.mask.copy()      # before walkways are carved: what the imagery says
+        self.px_per_m = px_per_m
+        self.meta = meta
+        # Frame of the raster this mask lives in (same as the GroundMask it was made for).
+        self.x0 = ground.x0
+        self.y1 = ground.y1
+        self.res = ground.res
+
+    def carve(self, lines_ll, width_m):
+        """Clear mapped walkways (list of [lat, lng] polylines) out of the mask."""
+        if not lines_ll or width_m <= 0:
+            return
+        k = max(1, int(round(width_m * self.px_per_m))) * 2 + 1
+        cleared = np.zeros_like(self.mask)
+        # The masks share the GroundMask frame, so convert with the same helper.
+        for line in lines_ll:
+            pts = np.round(np.array(line, np.float32)).astype(np.int32)
+            if len(pts) >= 2:
+                cv2.polylines(cleared, [pts], False, 255, k)
+        self.mask[cleared > 0] = 0
+
+    def length_along(self, a_ll, b_ll, chunk=4000, near_a_m=None):
+        """Metres of each segment that run over vegetation.
+
+        near_a_m: only count the part within this many metres of the `a` end —
+        used to allow lawn right next to a building (its garden/forecourt) but
+        not a lawn somewhere on the way there.
+        """
+        n = len(a_ll)
+        out = np.zeros(n, np.float64)
+        if n == 0:
+            return out
+        A = np.array([raster_mask_xy(self, p) for p in a_ll], np.float64)
+        B = np.array([raster_mask_xy(self, p) for p in b_ll], np.float64)
+        for start in range(0, n, chunk):
+            sl = slice(start, min(start + chunk, n))
+            aa, bb = A[sl], B[sl]
+            d = np.hypot(bb[:, 0] - aa[:, 0], bb[:, 1] - aa[:, 1])
+            steps = np.maximum(1, np.ceil(d)).astype(int)
+            k = np.arange(int(steps.max()) + 1)[None, :]
+            frac = np.clip(k / np.maximum(steps[:, None], 1), 0, 1)
+            xs = aa[:, 0:1] + (bb[:, 0:1] - aa[:, 0:1]) * frac
+            ys = aa[:, 1:2] + (bb[:, 1:2] - aa[:, 1:2]) * frac
+            valid = k <= steps[:, None]
+            cols = np.clip(np.round(xs).astype(np.int64), 0, self.mask.shape[1] - 1)
+            rows = np.clip(np.round(ys).astype(np.int64), 0, self.mask.shape[0] - 1)
+            hit = (self.mask[rows, cols] > 0) & valid
+            if near_a_m is not None:
+                hit = hit & (frac * d[:, None] <= near_a_m)
+            out[sl] = hit.sum(axis=1) * (d * self.px_per_m / np.maximum(steps, 1))
+        return out
+
+
+def raster_mask_xy(raster_mask, latlng):
+    """(lat, lng) -> (col, row) in a GroundMask raster."""
+    lat, lng = latlng
+    x, y = to_xy(lat, lng)
+    return ((x - raster_mask.x0) * raster_mask.res, (raster_mask.y1 - y) * raster_mask.res)
+
+
 # ------------------------------------------------------- destination access
 
 # Obstacle kinds that must never be crossed by the straight leg from a walkway
@@ -269,7 +372,7 @@ HARD_BLOCK_KINDS = {'building', 'wall', 'fence', 'hedge', 'city_wall', 'retainin
 
 
 def access_nodes(nodes_ll, dest_ll, free_mask, radius_m=45.0, max_nodes=6,
-                 end_trim_m=6.0, hard_min_leg_m=12.0):
+                 end_trim_m=6.0, hard_min_leg_m=12.0, veg_mask=None, veg_allow_m=0.0):
     """Walkway nodes a destination can be entered from.
 
     Candidates are all graph nodes within radius_m whose straight line to the
@@ -277,6 +380,10 @@ def access_nodes(nodes_ll, dest_ll, free_mask, radius_m=45.0, max_nodes=6,
     the last `end_trim_m` metres are ignored because the destination point sits
     on or inside its own building. Legs this short (< hard_min_leg_m) are kept
     whatever they cross: that is a forecourt/doorway hop.
+
+    veg_mask / veg_allow_m: the leg may run over at most this many metres of
+    grass/tree (the last few metres up to a door are usually lawn). 0 means the
+    whole approach has to be paved.
 
     Returns [[node, leg_meters], ...] sorted by leg, closest first.
     """
@@ -298,6 +405,9 @@ def access_nodes(nodes_ll, dest_ll, free_mask, radius_m=45.0, max_nodes=6,
         keep = shorts + [c for c, good in zip(longs, ok) if good]
     else:
         keep = shorts
+    if veg_mask is not None:
+        over = veg_mask.length_along([(dl, dg)] * len(keep), [tuple(c[2]) for c in keep])
+        keep = [c for c, o in zip(keep, over) if o <= veg_allow_m or c[1] < hard_min_leg_m]
     keep.sort(key=lambda c: c[1])
     if not keep:                     # nothing connects cleanly: keep the nearest node
         keep = cands[:1]
