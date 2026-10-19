@@ -71,17 +71,19 @@ for bi, b in enumerate(hier['buildings']):
     if b['lat'] is None or b['lng'] is None:
         continue  # no location yet: listed in data/hierarchy.json, not routable
     conf = 'high' if b['location_source'] in ('kml', 'override') else 'low'
+    he_name = b.get('name_he') or b['kml_name']      # config/rooms.json wins, placemark falls back
+    he_aliases = list(b.get('name_he_aliases') or [])  # alternate Hebrew names stay searchable
     base = {
         'building_id': b['id'],
         'building_en': b['name_en'],
-        'building_he': b['kml_name'],
-        'name_he': b['kml_name'],
+        'building_he': he_name,
+        'name_he': he_name,
         'lat': b['lat'], 'lng': b['lng'],
         'source': b['location_source'],
         'confidence': conf,
         'ambiguous': b['location_source'] == 'kml-ambiguous',
         'hidden': False,
-        'search_aliases': [],
+        'search_aliases': list(he_aliases),
     }
     rooms_here = [r for r in b['rooms'] if r.get('room')]
     dests.append({**base, 'id': f'b-{b["id"]}', 'kind': 'building', 'name_en': b['name_en'],
@@ -89,7 +91,17 @@ for bi, b in enumerate(hier['buildings']):
     for ri, r in enumerate(b['rooms']):
         dests.append({**base, 'id': f'r-{b["id"]}-{ri}', 'kind': 'room', 'name_en': r['name_en'],
                       'name_en_raw': r['name_en'], 'name_he': r.get('name_he'), 'rooms': [r['room']] if r.get('room') else [],
+                      'search_aliases': he_aliases + list(r.get('name_he_aliases') or [])
+                                        + list(r.get('search_aliases') or []),
                       'room_kind': r['kind']})
+
+# a name that repeats (e.g. a building alias inherited by a room) is listed once
+for d in dests:
+    seen, uniq = set(), []
+    for a in d.get('search_aliases') or []:
+        if a and a not in seen:
+            seen.add(a); uniq.append(a)
+    d['search_aliases'] = uniq
 
 # apply overrides
 ov = CONF.get('destinations', {}).get('overrides', {})
