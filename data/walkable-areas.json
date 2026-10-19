@@ -19,6 +19,8 @@
   "max_access_nodes": 6,
   "gap_bridge_m": 4.0,
   "end_free_m": 10.0,
+  "final_leg_veg_m": 10.0,
+  "door_leg_veg_m": 10.0,
   "door_link_radius_m": 60.0,
   "max_door_links": 4
  },
@@ -10106,6 +10108,41 @@
  ],
  "stats": {
   "walkable_m2_before_obstacles": 35549,
-  "walkable_m2": 35215
+  "walkable_m2": 13392
+ },
+ "ground_cover": {
+  "source": "Esri World Imagery tile service (Vantor/Vivid Advanced)",
+  "mosaic": {
+   "file": "campus-grid-z19.jpg",
+   "zoom": 19,
+   "fetched_utc": "2026-10-12T06:24:35Z"
+  },
+  "thresholds": {
+   "grass_exg": 0.04,
+   "grass_sat": 0.18,
+   "grass_min_val": 18,
+   "tree_texture": 26,
+   "tree_max_val": 120,
+   "paved_max_exg": 0.045,
+   "paved_max_sat": 0.3,
+   "paved_min_val": 55,
+   "closing_m": 3.0,
+   "opening_m": 1.0
+  },
+  "veg_m2_in_crossable": 20486,
+  "crossable_m2_before": 35407,
+  "crossable_m2_after": 14921
+ },
+ "ground_mask": {
+  "image": "/data/groundcover.png",
+  "bbox": [
+   31.9022876,
+   34.7967593,
+   31.908371,
+   34.8068925
+  ],
+  "px_per_m": 1.0,
+  "width": 959,
+  "height": 679
  }
 }

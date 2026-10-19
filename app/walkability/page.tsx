@@ -29,6 +29,7 @@ export default function Walkability() {
   const [kind, setKind] = useState('lawn');
   const [shapes, setShapes] = useState<Shape[]>([]);
   const [info, setInfo] = useState<{ areas: number; m2: number; obstacles: number; shortcuts: number } | null>(null);
+  const [cover, setCover] = useState<{ source?: string; mosaic?: { zoom?: number }; veg_m2_in_crossable: number; crossable_m2_before: number; crossable_m2_after: number } | null>(null);
   const modeRef = useRef<typeof mode>(null);
   modeRef.current = mode;
 
@@ -73,6 +74,15 @@ export default function Walkability() {
       fetch('/data/graph.json').then((r) => r.json()).catch(() => null),
     ]).then(([w, g]) => {
       if (w) {
+        // Ground-cover raster: exactly what the router treats as crossable
+        // (green) and what the aerial imagery took away (red). One pixel per
+        // metre, reprojected by Leaflet as a simple image overlay.
+        const gm = w.ground_mask;
+        if (gm?.image) {
+          const [s, west, n, east] = gm.bbox;      // [south, west, north, east]
+          Lf.imageOverlay(gm.image, [[s, west], [n, east]], { opacity: 0.75, interactive: false })
+            .addTo(m);
+        }
         for (const a of w.areas || []) {
           Lf.polygon(a.polygon, { color: '#1f7a1f', weight: 1, fillColor: '#4caf50', fillOpacity: 0.25, interactive: false }).addTo(m);
         }
@@ -108,6 +118,7 @@ export default function Walkability() {
         obstacles: (w?.obstacles || []).length,
         shortcuts,
       });
+      setCover(w?.ground_cover || null);
     });
   }, [ready]);
 
@@ -151,11 +162,20 @@ export default function Walkability() {
         <h1 style={{ fontSize: 16, margin: '0 0 6px' }}>Walkability review</h1>
         <p style={{ opacity: 0.8, margin: '0 0 10px' }}>
           Green = walkable cut-across ground the router may use. Red dashed = obstacles. Blue = shortcut edges.
+          The tinted raster is the ground-cover decision: green = crossable, red = grass/tree removed after
+          checking the aerial imagery, grey = buildings and other obstacles.
           Basemap: Esri World Imagery (this page loads it from your browser; the data pipeline cannot).
         </p>
         {info && (
           <p style={{ opacity: 0.8 }}>
             {info.areas} areas · {info.m2.toLocaleString()} m² walkable · {info.obstacles} obstacles · {info.shortcuts} shortcuts
+          </p>
+        )}
+        {cover && (
+          <p style={{ opacity: 0.8 }}>
+            Ground cover from {cover.source}, z{cover.mosaic?.zoom}: {cover.veg_m2_in_crossable.toLocaleString()} m²
+            of grass/tree removed from crossable ground ({cover.crossable_m2_before.toLocaleString()} →{' '}
+            {cover.crossable_m2_after.toLocaleString()} m²).
           </p>
         )}
 

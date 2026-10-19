@@ -13,3 +13,8 @@ data/_*.txt
 data/ocr2-*-bin.png
 data/ocr-*-prep.png
 vendor/
+# Aerial-imagery tile mosaics are fetched outside the repo (scripts/tile_slice.py
+# reads them); only the derived classification in data/imagery-groundcover.* is
+# committed. Review crops are written next to them and ignored too.
+data/imagery/
+data/_imagery/

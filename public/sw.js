@@ -1,8 +1,9 @@
 // Service worker: precaches the app shell and campus data; runtime-caches the
 // Next.js bundles and basemap tiles the user has already loaded.
-const VERSION = 'campus-nav-v10';  // v10: GPS-only location on /, tap-to-set moved to /click
+const VERSION = 'campus-nav-v11';  // v11: imagery-gated walkable ground (lawns are not crossable)
 const SHELL = ['/', '/click', '/manifest.webmanifest', '/poster-northup.png', '/poster-northup-he.png', '/data/destinations.json',
-  '/data/graph.json', '/data/overlay.json', '/icons/icon-192.png', '/icons/icon-512.png'];
+  '/data/graph.json', '/data/overlay.json', '/data/walkable.json', '/data/groundcover.png',
+  '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

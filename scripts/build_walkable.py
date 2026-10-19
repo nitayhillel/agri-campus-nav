@@ -36,9 +36,10 @@ DATA = os.path.join(ROOT, 'data')
 PUB = os.path.join(ROOT, 'public')
 sys.path.insert(0, HERE)
 
-from walkable import (GroundMask, extract_osm, find_shortcuts, way_polygon,  # noqa: E402
-                      access_nodes, haversine, HARD_BLOCK_KINDS,
-                      DEFAULT_WALKABLE_RULES, DEFAULT_OBSTACLE_RULES)
+from walkable import (GroundMask, VegetationMask, extract_osm, find_shortcuts,  # noqa: E402
+                      load_ground_cover, way_polygon, access_nodes, haversine,
+                      HARD_BLOCK_KINDS, DEFAULT_WALKABLE_RULES, DEFAULT_OBSTACLE_RULES)
+from raster_png import write_rgba_png  # noqa: E402
 
 
 def hard_blocker_mask(obstacles, bbox, px_per_m):
@@ -88,6 +89,9 @@ def main():
         'max_access_nodes': 6,
         'gap_bridge_m': 4.0,
         'end_free_m': 10.0,
+        # Ground-cover (imagery) settings; see config/overrides.json -> walkable.ground_cover
+        'final_leg_veg_m': 10.0,    # lawn allowed on the final approach to a destination
+        'door_leg_veg_m': 10.0,     # same, for a named entrance (the door's own path)
     }
     # Only ground inside the faculty counts; the poster covers streets and
     # neighbours too, and those must not become cut-across areas.
@@ -188,9 +192,80 @@ def main():
     obstacles[:] = obst_mask.mask
     walkable_before = int((ground.mask > 0).sum())
     ground.subtract(obstacles, buffer_m=float(params['obstacle_buffer_m']))
+
+    # ---- imagery ground cover: lawns, beds and canopy are not crossable ----
+    # OSM's leisure=park / landuse=grass polygons say what the land is; the aerial
+    # imagery says which part of it is pavement. Everything classified as grass or
+    # tree is removed from the crossable raster, except where a mapped walkway runs
+    # (paths are narrower than the graph's pixel) and except ground listed in
+    # ground_cover.bypass_areas (purpose-built plazas the poster shows as open).
+    gc_conf = wconf.get('ground_cover', {}) or {}
+    gc_on = gc_conf.get('enabled', True) and gc_conf.get('mode', 'remove') == 'remove'
+    veg = None
+    cover = load_ground_cover() if gc_on else None
+    ground_cover_stats = None
+    if gc_on and cover is None:
+        print('ground cover: no data/imagery-groundcover.json, continuing OSM-only '
+              '(run scripts/imagery_groundcover.py to build it)')
+    if cover is not None:
+        veg = VegetationMask(cover, ground, float(params['raster_px_m']),
+                             remove=gc_conf.get('remove_vegetation', ['grass', 'tree']))
+        path_conf = gc_conf.get('paths', {}) or {}
+        width_m = float(path_conf.get('width_m', 5.0))
+        path_lines = []
+        if path_conf.get('osm_ways', True):
+            for el in core.get('elements', []):
+                t = el.get('tags', {})
+                if (el.get('type') == 'way' and el.get('geometry')
+                        and t.get('highway') in ('footway', 'pedestrian', 'path', 'steps', 'living_street')):
+                    path_lines.append([[p['lat'], p['lon']] for p in el['geometry']])
+        base_graph = load_json(os.path.join(PUB, 'data', 'graph.json'), {'nodes': [], 'edges': []})
+        if base_graph.get('nodes'):
+            # Shortcut lines run node to node down the middle of a path; keep that strip.
+            for e in base_graph.get('edges', []):
+                if len(e) == 3:
+                    path_lines.append([base_graph['nodes'][e[0]], base_graph['nodes'][e[1]]])
+        if path_lines:
+            veg.carve([[ground.px(la, lo) for la, lo in line] for line in path_lines], width_m)
+        for b in gc_conf.get('bypass_areas', []):
+            pts = np.round(np.array([ground.px(la, lo) for la, lo in b['polygon']], np.float32)).astype(np.int32)
+            cv2.fillPoly(veg.mask, [pts], 0)
+        before_veg = int((ground.mask > 0).sum())
+        n_veg = int(((veg.mask > 0) & (ground.mask > 0)).sum())
+        ground.mask[veg.mask > 0] = 0
+        zoom = (cover['meta'].get('mosaic') or {}).get('zoom')
+        print(f'ground cover (imagery{" z" + str(zoom) if zoom else ""}): {n_veg} m2 of grass/tree '
+              f'removed from crossable ground, {before_veg} -> {int((ground.mask > 0).sum())} m2 left')
+        ground_cover_stats = {
+            'source': cover['meta'].get('source'),
+            'mosaic': cover['meta'].get('mosaic'),
+            'thresholds': cover['meta'].get('thresholds'),
+            'veg_m2_in_crossable': n_veg,
+            'crossable_m2_before': before_veg,
+            'crossable_m2_after': int((ground.mask > 0).sum()),
+        }
+
     # Pointy polygon slivers and stray cells are not real ground.
     ground.mask = cv2.morphologyEx(ground.mask, cv2.MORPH_OPEN,
                                    np.ones((3, 3), np.uint8))
+
+    # App copy of the final decision: one RGBA pixel per raster cell so /walkability
+    # shows exactly what the router treats as crossable (green) and what the
+    # imagery took away (red). 1 m/px, ~30 KB.
+    groundcover_png = os.path.join(PUB, 'data', 'groundcover.png')
+    vis = np.zeros((ground.rows, ground.cols, 4), np.uint8)
+    area_mask = ground.mask > 0
+    if veg is not None:
+        # Post-carve: a pixel the walkway buffer already cleared is pavement for
+        # routing and must not be painted as "removed lawn" on the review map.
+        in_area = veg.mask > 0
+        if boundary.mask.any():
+            in_area &= boundary.mask > 0
+        vis[in_area] = (214, 86, 86, 150)                 # RGBA: grass/tree not crossable
+    vis[area_mask] = (46, 160, 86, 150)                   # crossable ground
+    vis[(obstacles > 0) & (ground.mask == 0)] = (120, 120, 120, 90)  # buildings/walls/water
+    write_rgba_png(groundcover_png, vis)
+    print('wrote', groundcover_png, f'{os.path.getsize(groundcover_png) / 1024:.0f} KB')
     walkable_after = int((ground.mask > 0).sum())
     print(f'walkable areas: {len(walk_areas)} polygons, {walkable_before} m2 before obstacles, '
           f'{walkable_after} m2 after ({100.0 * walkable_after / max(1, walkable_before):.0f}% left)')
@@ -211,6 +286,10 @@ def main():
         'obstacles': [slim(o) for o in obst_areas],
         'stats': {'walkable_m2_before_obstacles': walkable_before,
                   'walkable_m2': walkable_after},
+        'ground_cover': ground_cover_stats,
+        'ground_mask': {'image': '/data/groundcover.png', 'bbox': params['bbox'],
+                        'px_per_m': float(params['raster_px_m']),
+                        'width': ground.cols, 'height': ground.rows},
     }
     with open(os.path.join(DATA, 'walkable-areas.json'), 'w') as fh:
         json.dump(report, fh, ensure_ascii=False, indent=1)
@@ -230,6 +309,17 @@ def main():
     free = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
     free.mask[:] = 255
     free.subtract(hard.mask, buffer_m=0.5)
+    if veg is not None:
+        # `end_free_m` lets a shortcut start just off a mapped area (nodes sit on
+        # footway lines). It must never excuse a lawn: a cut shorter than the
+        # allowance would otherwise be allowed to cross grass end to end.
+        free.mask[veg.mask > 0] = 0
+    # Destination approaches: only hard blockers matter here; how much lawn a leg
+    # may cross is decided separately (walkable.params.final_leg_veg_m).
+    access_free = GroundMask(tuple(params['bbox']), px_per_m=float(params['raster_px_m']))
+    access_free.mask[:] = 255
+    access_free.subtract(hard.mask, buffer_m=0.5)
+
     shortcuts = find_shortcuts(nodes, base_edges, ground, params, free_mask=free)
 
     # provenance: which walkable polygon each shortcut crosses (majority vote)
@@ -272,8 +362,10 @@ def main():
     radius = float(params.get('access_radius_m', 45.0))
     max_nodes = int(params.get('max_access_nodes', 6))
     n_multi = 0
+    veg_allow = float(params.get('final_leg_veg_m', 0.0))
     for d in dests:
-        acc = access_nodes(nodes, (d['lat'], d['lng']), free, radius_m=radius, max_nodes=max_nodes)
+        acc = access_nodes(nodes, (d['lat'], d['lng']), access_free, radius_m=radius,
+                           max_nodes=max_nodes, veg_mask=veg, veg_allow_m=veg_allow)
         d['nodes'] = acc
         best = min(acc, key=lambda a: a[1])
         d['node'], d['node_dist_m'] = best[0], best[1]
@@ -300,8 +392,14 @@ def main():
                            if haversine(pt, tuple(n)) <= link_radius), key=lambda kv: kv[1])[:max_links]
             if not cand:
                 raise SystemExit(f'entrance {bid}.{label} has no walkway node within {link_radius:.0f} m')
-            ok = free.segments_ok([pt] * len(cand), [tuple(nodes[i]) for i, _ in cand], end_trim_m=2.0)
-            keep = [kv for kv, good in zip(cand, ok) if good] or cand[:1]
+            ok = access_free.segments_ok([pt] * len(cand), [tuple(nodes[i]) for i, _ in cand],
+                                         end_trim_m=2.0)
+            keep = [kv for kv, good in zip(cand, ok) if good]
+            if veg is not None and keep:
+                over = veg.length_along([pt] * len(keep), [tuple(nodes[i]) for i, _ in keep])
+                allowed = float(params.get('door_leg_veg_m', 10.0))
+                keep = [kv for kv, o in zip(keep, over) if o <= allowed]
+            keep = keep or cand[:1]
             idx = len(nodes)
             nodes.append([round(pt[0], 6), round(pt[1], 6)])
             for i, dist in keep:
